@@ -1,0 +1,83 @@
+## Interface: 16001
+## Title: |cff33ff99Adventure|r |cffffd100Guide|r
+## Notes: Adventure Guide for World of Warcraft: Forever (leveling routes, quest automation, navigation, narrative goals and knowledge base).
+## Notes-ruRU: Путеводитель для World of Warcraft: Forever (маршруты прокачки, автоматизация квестов, навигация, цели и база знаний).
+## Author: Adventure Guide contributors
+## Version: 0.6.1
+## Category: Quests
+## Category-ruRU: Задания
+## IconTexture: Interface\Icons\INV_Scroll_04
+## SavedVariables: AdventureGuideDB, AdventureGuideTelemetry, AdventureAtlasDB, AdventureAtlasTelemetry
+## SavedVariablesPerCharacter: AdventureGuideCharDB, AdventureAtlasCharDB
+## X-License: GPL-3.0-or-later
+## Dependencies: QuestieDB
+## X-QuestieDB-Contract: 4
+
+Locales\enUS.lua
+Locales\ruRU.lua
+Locales\UI_enUS.lua
+Locales\UI_ruRU.lua
+Core\Init.lua
+Core\Schema.lua
+Core\Compose.lua
+Core\Compat.lua
+Core\Registry.lua
+Core\Steps.lua
+Core\Engine.lua
+Core\Automation.lua
+Core\Waypoint.lua
+Core\QuestieDB.lua
+Core\Knowledge.lua
+Core\Narrative.lua
+Core\Telemetry.lua
+UI\StepFrame.lua
+UI\Arrow.lua
+UI\Options.lua
+UI\AtlasKnowledge.lua
+UI\AtlasNarrative.lua
+UI\AtlasBis.lua
+UI\Atlas.lua
+UI\MinimapButton.lua
+Data\Content.lua
+Guides\Data.lua
+Guides\Segments\Tirisfal\01_Deathknell.lua
+Guides\Segments\Tirisfal\02_Tirisfal.lua
+Guides\Segments\Zephras\01_Zephras_1_9.lua
+Guides\Segments\Zephras\02_Zephras_9_13.lua
+Guides\Segments\Zephras\03_ThunderBluff.lua
+Guides\Segments\Durotar\01_ValleyOfTrials.lua
+Guides\Segments\Durotar\02_Durotar.lua
+Guides\Segments\Mulgore\01_CampNarache.lua
+Guides\Segments\Mulgore\02_Mulgore.lua
+Guides\Segments\Mulgore\03_BarrensCrossing.lua
+Guides\Segments\Shared\12_Orgrimmar_Tirisfal.lua
+Guides\Segments\Shared\13_Silverpine.lua
+Guides\Segments\Shared\15_Barrens.lua
+Guides\Segments\Shared\18_Stonetalon_Ashenvale.lua
+Guides\Segments\Shared\22_Hillsbrad.lua
+Guides\Segments\Shared\24_Barrens_Stonetalon.lua
+Guides\Segments\Shared\27_Ashenvale_Needles.lua
+Guides\Segments\Shared\31_Hillsbrad_Arathi.lua
+Guides\Segments\Shared\34_Stranglethorn.lua
+Guides\Segments\Shared\37_Desolace_Dustwallow.lua
+Guides\Segments\Shared\41_Arathi_Badlands.lua
+Guides\Segments\Shared\44_Swamp_Stranglethorn.lua
+Guides\Segments\Shared\46_Tanaris_Feralas.lua
+Guides\Segments\Shared\50_Hinterlands_Searing_Steppes.lua
+Guides\Segments\Shared\53_Azshara_Ungoro_Silithus.lua
+Guides\Segments\Shared\56_Felwood_Winterspring_Plaguelands.lua
+Guides\Classes\Druid.lua
+Guides\Classes\Hunter.lua
+Guides\Classes\Mage.lua
+Guides\Classes\Paladin.lua
+Guides\Classes\Priest.lua
+Guides\Classes\Rogue.lua
+Guides\Classes\Shaman.lua
+Guides\Classes\Warlock.lua
+Guides\Classes\Warrior.lua
+Guides\Races\Orc.lua
+Guides\Races\Scourge.lua
+Guides\Races\Skyborne.lua
+Guides\Races\Tauren.lua
+Guides\Races\Troll.lua
+Guides\Route.lua
