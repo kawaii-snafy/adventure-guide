@@ -8,7 +8,7 @@
 --    -18   the main suggestion + Lead / Stop (Narrative:Lead(main, follow = true))
 --    -42   up to 4 detours of the other aspects (a click leads to it, without follow)
 --   -118   one row per aspect (5): label button (selects the list), progress bar, done/total and missed
---   -220   "hide done" (ns.db.narrative) + the captions of the two check box columns
+--   -220   "hide done", "only new in Forever" (ns.db.narrative) + the captions of the two check box columns
 --   -248   the goals of the selected aspect, a virtual list: ROWS pooled rows, zone header and goal rows; a
 --          goal row leads to the goal's best candidate on click, explains the goal in its tooltip (profession
 --          goals: skill, next rank, leveling brackets, camp blueprints; dungeons: blueprints for the character's

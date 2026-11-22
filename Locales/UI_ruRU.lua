@@ -278,7 +278,6 @@ L.UI_NO_ENGINE = "Движок маршрутов недоступен."
 -- окно атласа (UI/Atlas.lua) и кнопка на миникарте (UI/MinimapButton.lua)
 L.UI_ATLAS_TAB_ADVENTURE = "Твоё приключение"
 L.UI_ATLAS_TAB_KNOWLEDGE = "База знаний"
-L.UI_ATLAS_TAB_BIS = "БиС"
 L.UI_ATLAS_CHAPTERS = "Главы маршрута"
 L.UI_ATLAS_NO_ROUTE = "Для этого персонажа маршрута нет"
 L.UI_ATLAS_LEVEL_FMT = "Уровень %d"
