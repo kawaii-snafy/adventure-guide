@@ -274,6 +274,7 @@ L.UI_NO_ENGINE = "The route engine is not available."
 -- atlas window (UI/Atlas.lua) and minimap button (UI/MinimapButton.lua)
 L.UI_ATLAS_TAB_ADVENTURE = "Your adventure"
 L.UI_ATLAS_TAB_KNOWLEDGE = "Knowledge base"
+L.UI_ATLAS_TAB_BIS = "BiS"
 L.UI_ATLAS_CHAPTERS = "Chapters of the route"
 L.UI_ATLAS_NO_ROUTE = "No route for this character"
 L.UI_ATLAS_LEVEL_FMT = "Level %d"
