@@ -41,8 +41,7 @@ AdventureGuide.AddLibrarySegment({
     zone = "Zephras Isle",
     -- The base profile ends this segment at 9.9; the Skyborne shaman at 10.06 (the shaman letter 92484 and the
     -- Earth chain 92466 - 92468 of Classes/Shaman.lua are turned in here, Forever-new XP estimated). The planned
-    -- range stays 1-9 (title, level sync) and the WARN of that one route is acknowledged (phase R).
-    ok = "segment-level",
+    -- range stays 1-9 (title, level sync); the current simulated range remains inside the segment tolerance.
     levels = { 1, 9 },
     steps = {
         ---------------------------------------------------------------------
@@ -255,9 +254,10 @@ AdventureGuide.AddLibrarySegment({
         { id = "sd01-taleen", accept = 93951, npc = 251991, at = { 2521, 44.88, 44.18 } },
         { id = "sd01-zerril", complete = 96646, turnin = 96646, accept = 92553, npc = 251905, at = { 2521, 43.85, 43.84 },
           note = {
-              ru = "Повар Zerril: выучите кулинарию (это цель задания), сдайте и возьмите задание на мясо и яйца.",
+              ru = "Повар Zerril: выучите кулинарию (это цель задания), сдайте и возьмите задание на мясо и яйца. "
+                  .. "Готовьте мясо по пути и поддерживайте «Сытость» — в Forever она даёт +5% опыта за убийства.",
               en = "Cook Zerril: learn Cooking (that is the quest objective), turn it in and take the meat and eggs "
-                  .. "quest.",
+                  .. "quest. Cook meat as you go and maintain Well Fed - in Forever it gives +5% kill XP.",
           } },
         { id = "sd01-zerril-2", complete = 92553, turnin = 92553, npc = 251905, at = { 2521, 43.85, 43.84 },
           note = {

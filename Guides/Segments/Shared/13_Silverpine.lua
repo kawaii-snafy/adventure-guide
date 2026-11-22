@@ -191,6 +191,7 @@ AdventureGuide.AddLibrarySegment({
                    en = "Deliver to Quinn Yorick (same house at the Ivar Patch). Rane Yorick next: Ivar the Foul." } },
         { id = "h13-rane-425", accept = 425, npc = 1950, at = { 1421, 53.46, 13.43 } },
         { id = "h13-ivar", complete = 425, npc = 1971, at = { 1421, 51.52, 13.90 },
+          ok = "travel-revisit", -- since 2026-11-21, 425 requires the 91921 delivery on this second visit
           note = { ru = "Ивар Мерзкий (13) в сарае к западу, с ним два раба Когтя Ворона. Выманивайте по одному.",
                    en = "Ivar the Foul (13) in the barn to the west with two Ravenclaw Slaves. Pull them one "
                        .. "at a time." } },

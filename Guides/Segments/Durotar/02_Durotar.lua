@@ -122,9 +122,10 @@ AdventureGuide.AddLibrarySegment({
         { id = "dur02-torka", complete = 96655, turnin = 96655, accept = { 96825, 815 }, npc = 3191,
           at = { 1411, 51.11, 42.45 },
           note = { ru = "Повар Торка у таверны: выучите кулинарию, сдайте задание и возьмите два новых "
-                       .. "(яйца нужны с 6-го уровня).",
+                       .. "(яйца нужны с 6-го уровня). Готовьте мясо по пути и поддерживайте «Сытость»: в Forever она "
+                       .. "даёт +5% опыта за убийства.",
                    en = "Cook Torka by the inn: learn Cooking, turn in and take two new quests (the eggs need "
-                       .. "level 6)." } },
+                       .. "level 6). Cook meat as you go and maintain Well Fed: in Forever it gives +5% kill XP." } },
         { id = "dur02-furl", accept = 791, npc = 3147, at = { 1411, 49.88, 40.39 },
           note = { ru = "Фурл Надменный в северо-западной части Колючего Холма.",
                    en = "Furl Scornbrow in the north-west part of Razor Hill." } },

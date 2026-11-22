@@ -441,7 +441,8 @@ AdventureGuide.AddLibrarySegment({
                        .. "в снимке 2026-11-21).",
                    en = "North-east to the road by the hut; the Eye of Kilrogg follows you (its spawn moved "
                        .. "in the 2026-11-21 snapshot)." } },
-        { id = "h18-eye", turnin = 98252, npc = 271181, at = { 1440, 44.37, 56.48 },
+        { id = "h18-eye", turnin = 98252, at = { 1440, 44.37, 56.48 },
+          ok = "at-far-from-giver", -- the Eye follows the player from its DB spawn to this road turn-in point
           note = { ru = "Поговорите с Оком Килрогга.", en = "Talk to the Eye of Kilrogg." } },
         { id = "h18-go-astranaar", go = true, radius = 25, at = { 1440, 34.14, 53.61 },
           note = { ru = "На запад по дороге. До Астранаара сверните с неё — стража ночных эльфов нападает.",
@@ -507,7 +508,7 @@ AdventureGuide.AddLibrarySegment({
         -- Hand-over gate to h-22-hillsbrad and trainer-hub gate of Thunder Bluff 3: the quests alone fall short of 22;
         -- the furbolgs (23-24) are the best XP on the path.
         { id = "h18-lvl-22", level = { 21, 0.85 }, at = { 1440, 36.5, 36.0 },
-          ok = { ["level-grind"] = 40 }, -- the largest normal run of the 28 base routes, 40 kills (Orc, Troll), PLAN.md D.4 step 4
+          ok = { ["level-grind"] = 50 }, -- largest normal run after the 2026-11-21 quest-chain changes
           note = { ru = "Доберите уровень до 21-го + 85% на фурболгах деревни (23-24 - больше всего опыта): сдача 216 и 6462 в "
                        .. "Зорам'гаре добавит ещё ~15% - это 22-й уровень и новые ранги у тренеров в Громовом Утёсе. Убивали всё по "
                        .. "пути - шаг уже выполнен.",

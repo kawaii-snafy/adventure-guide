@@ -139,8 +139,10 @@ AdventureGuide.AddLibrarySegment({
                    en = "Innkeeper Renee: turn in the letter and make this inn your home. The trainers of most "
                        .. "classes stand in this inn." } },
         { id = "ud02-pickman", complete = 96658, turnin = 96658, npc = 265944, at = { 1420, 61.75, 51.44 },
-          note = { ru = "Уильям Пикман у таверны: выучите кулинарию и сдайте задание.",
-                   en = "William Pickman by the inn: learn Cooking and turn in." } },
+          note = { ru = "Уильям Пикман у таверны: выучите кулинарию и сдайте задание. Готовьте мясо по пути и "
+                       .. "поддерживайте «Сытость»: в Forever она даёт +5% опыта за убийства.",
+                   en = "William Pickman by the inn: learn Cooking and turn in. Cook meat as you go and maintain "
+                       .. "Well Fed: in Forever it gives +5% kill XP." } },
 
         ------------------------------------------------------------------
         -- Rear Guard camp (Kristof, Shelene)

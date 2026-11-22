@@ -519,7 +519,7 @@ AdventureGuide.AddLibrarySegment({
           note = { ru = "Там же: скорпиды-разорители (31-32) — 6 ядов.",
                    en = "Same area: Scorpid Reavers (31-32) - 6 venoms." } },
         { id = "h-27-ashenvale-needles-level-gate", level = { 30, 0.53 },
-          ok = { ["level-grind"] = 130 }, -- end-of-segment gate: 122 kills in the normal run of a base profile
+          ok = { ["level-grind"] = 170 }, -- end-of-segment gate: up to ~160 kills after the 2026-11-21 quest changes
           -- (no class quests; paladin 84, druid 82)
           at = { 1441, 75.50, 60.00 },
           note = { ru = "Бейте мобов севера здесь же (черепахи, скорпиды, василиски 30-32 — плотно, лучший опыт рядом) "

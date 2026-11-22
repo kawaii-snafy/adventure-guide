@@ -46,17 +46,19 @@
 --         Withering 5235 > 5236; hearth Undercity 5023 > 5049 > 5050; Bulwark 5236, 5238; Felstone 5050 > 5051.
 --   EPL : Tirion 5542 + 5543 + 5544; runts on the way south (5542); Nathanos 5961 > 6022 + 6042 + 6133; bats / grubs
 --         at Marris Stead (5543, 5544); central Noxious Plaguebats / hounds (6042, 5542), Corin's Crossing 6022 (timed,
---         last before the chapel); Light's Hope fp, 5241 + 5210 > 5211 + 5181, 6030, (optional Stratholme: 5251, 5212,
+--         last before the chapel); Light's Hope fp, 5241 + 5210 > 5211 + 5181 + 5168, 6030, (optional Stratholme: 5251, 5212,
 --         5243, 5214), 6021 + 5281; north field: frenzied hounds (5542) + monstrous bats (6042), lodge 6133, spirits
 --         5211 (Scourge kills from the chapel on, finished on the Cannibal Ghouls);
 --         Augustus 6164, Egan 5281 (optional 5282 + Stratholme); Tirion 5542-5544 > 5742 > 5781; Nathanos 6022 + 6042 +
 --         6133; Undercroft 5781 + 6021; Tirion 5781; Horgus' Skull + Marduk's Sword (5181); Light's Hope 5211 + 5181
---         (optional Stratholme turn-ins); level gate at the Diseased Flayers north of the chapel; Alen 6021 (end, 60).
+--         + 5168 > 5206; Resonating Skulls with the final field grind, then 5206; level gate at the Diseased Flayers
+--         north of the chapel; Alen 6021 (end, 60).
 -- XP (validator from ~55.0, Classic quest XP + objective kills, optional steps counted): Felwood + Winterspring
 --   questing reaches ~56.3; h57-winterspring-grind (now mandatory, level 57 at the Ice Thistle matriarchs / patriarchs
---   / yetis 55-58, ~590 same-level kills) sets up the Plaguelands (quests 55-60); the rest is the end gate (59 + 98% at
+--   / yetis 55-58, about 550-590 same-level kills depending on class and optional turn-ins) sets up the Plaguelands
+--   (quests 55-60); the rest is the end gate (59 + 95% at
 --   the Diseased Flayers 57-59 right north of Light's Hope Chapel, after the chapel turn-ins; Alen's turn-in makes 60;
---   ~725 kills, ~860 without the optional steps). Incidental kills and rested XP are not modelled, so the real gates
+--   ~700-725 kills, ~840-860 without the optional steps). Incidental kills and rested XP are not modelled, so the real gates
 --   are shorter.
 -- Deviations from the plan (documented in the handoff):
 --   * 3541 / 3507 were turned in by h-53, so Orgrimmar only takes 4300; the start uses the Gadgetzan hearth.
@@ -81,7 +83,8 @@
 --   * Densify pass (r3): added 8460 Timbermaw Ally > 8462 Speak to Nafien (Grazle; Deadwood Village next to Ror),
 --     4102 Cleansing Felwood (Maybess; Blood Amber from the Irontree Warpwoods next to the Toxic Horrors), 81952
 --     (library book looted in Azshara; Owen Thadd offers and takes the quest at once, XP unknown), 5094 (moved here
---     from the Undercity of h-50), the Redpath chain 5152 >
+--     from the Undercity of h-50), 5168 > 5206 (the libram at Marris Stead, the shield in Darrowshire between
+--     Nathanos and the Undercroft, and Resonating Skulls during the final grind), the Redpath chain 5152 >
 --     5153 > 5154 > 5210 > 5181 (the Pamela visit, same id h-58-pamela-redpath, moved into the Western Plaguelands loop
 --     4 as an excursion to Darrowshire; Marlene, Joseph's monument, Chromie and the Andorhal tome on the way back;
 --     Carlin's villains on the way from Tirion to the chapel), an optional Stratholme block (5251, 5212, 5243, 5214 at
@@ -698,7 +701,8 @@ AdventureGuide.AddLibrarySegment({
         { id = "h-59-lightshope-arrive", fp = "Light's Hope Chapel", npc = 12636, at = { 1423, 70.53, 47.55 },
           note = { ru = "На восток к Часовне Последней Надежды: Георгия — точка полёта.",
                    en = "East to Light's Hope Chapel: Georgia - learn the flight point." } },
-        { id = "h56-q5241-turnin", turnin = { 5241, 5210 }, accept = { 5211, 5181 }, npc = 11063, at = { 1423, 71.70, 50.04 },
+        { id = "h56-q5241-turnin", turnin = { 5241, 5210 }, accept = { 5211, 5181, 5168 }, npc = 11063,
+          at = { 1423, 71.70, 50.04 },
           note = { ru = "Карлин Редпат: «Дядюшка Карлин» и «Брат Карлин»; возьмите «Защитники Дарроушира» и «Злодеи "
                        .. "Дарроушира».",
                    en = "Carlin Redpath: Uncle Carlin and Brother Carlin; take Defenders of Darrowshire and Villains of "
@@ -779,6 +783,12 @@ AdventureGuide.AddLibrarySegment({
         { id = "h56-q6022-turnin", turnin = { 6022, 6042, 6133 }, npc = 11878, at = { 1423, 22.23, 63.51 },
           note = { ru = "На юг к Натаносу: три задания. «Проклятый Тенекрыл» и «Огромный червь» (элита) не берите.",
                    en = "South to Nathanos: the three quests. Skip Duskwing and The Corpulent One (elites)." } },
+        { id = "h56-q5168-libram", complete = { [5168] = { 1 } }, at = { 1423, 22.23, 63.51 }, radius = 60,
+          note = { ru = "В имении Марриса: «Манускрипт Давила» для «Героев Дарроушира».",
+                   en = "At Marris Stead: Davil's Libram for Heroes of Darrowshire." } },
+        { id = "h56-q5168-shield", complete = { [5168] = { 2 } }, at = { 1423, 33.39, 78.77 }, radius = 80,
+          note = { ru = "По пути в Крипту зайдите в Дарроушир: «Щит Редпата» в одном из домов деревни.",
+                   en = "On the way to the Undercroft, stop in Darrowshire: Redpath's Shield." } },
         { id = "h56-q5781-complete", complete = 5781, at = { 1423, 23.85, 74.22 },
           note = { ru = "Дальше на юг, Крипта: у могилы появится Меркуцио Грязежор (57) с помощниками — молот Таэлана.",
                    en = "Further south, the Undercroft: Mercutio Filthgorger (57) appears at the grave with helpers - "
@@ -793,9 +803,17 @@ AdventureGuide.AddLibrarySegment({
                    en = "East through the centre: Horgus' Skull lies by the road (44.3,41.2)." } },
         { id = "h56-q5181-complete-2", complete = 5181, at = { 1423, 46.86, 55.43 },
           note = { ru = "Южнее (46.9,55.4): сломанный меч Мардука.", en = "South of it (46.9,55.4): the Shattered Sword of Marduk." } },
-        { id = "h56-q5211-turnin", turnin = { 5211, 5181 }, npc = 11063, at = { 1423, 71.70, 50.04 },
-          note = { ru = "Часовня Последней Надежды, Карлин: духи и злодеи Дарроушира.",
-                   en = "Light's Hope Chapel, Carlin: the spirits and the villains of Darrowshire." } },
+        { id = "h56-q5211-turnin", turnin = { 5211, 5181, 5168 }, accept = 5206, npc = 11063,
+          at = { 1423, 71.70, 50.04 },
+          note = { ru = "Часовня Последней Надежды, Карлин: духи, злодеи и герои Дарроушира; возьмите «Мародеры "
+                       .. "Дарроушира». Мистическим кристаллом извлеките 5 резонирующих черепов у финального гейта.",
+                   en = "Light's Hope Chapel, Carlin: the spirits, villains and heroes of Darrowshire; take Marauders "
+                       .. "of Darrowshire. Use the Mystic Crystal for 5 Resonating Skulls at the final gate." } },
+        { id = "h56-q5206-complete", complete = 5206, at = { 1423, 70.85, 37.95 },
+          note = { ru = "К северу от часовни: нежить Плети и мистический кристалл — 5 резонирующих черепов. Попутно "
+                       .. "гриндите до гейта ниже.",
+                   en = "North of the chapel: Scourge and the Mystic Crystal - 5 Resonating Skulls while grinding "
+                       .. "towards the gate below." } },
         { id = "h56-q5251-turnin", turnin = 5251, npc = 11039, optional = true, at = { 1423, 71.63, 50.09 },
           note = { ru = "По желанию (после Стратхольма): герцог — архив.", en = "Optional (after Stratholme): the Duke - the archive." } },
         { id = "h56-q5212-turnin", turnin = 5212, npc = 11035, optional = true, at = { 1423, 71.66, 49.94 },
@@ -804,13 +822,19 @@ AdventureGuide.AddLibrarySegment({
           note = { ru = "По желанию: Леонид — святая вода.", en = "Optional: Leonid - the holy water." } },
         { id = "h56-q5214-turnin", turnin = 5214, npc = 11033, optional = true, at = { 1423, 70.88, 48.43 },
           note = { ru = "По желанию: Смоки — табак.", en = "Optional: Smokey - the tobacco." } },
-        { id = "h-56-felwood-winterspring-plaguelands-level-gate", level = { 59, 0.98 },
+        { id = "h-56-felwood-winterspring-plaguelands-level-gate", level = { 59, 0.95 },
           ok = { ["level-grind"] = 725 }, -- end gate of the route: 721 kills in the normal run
           at = { 1423, 70.85, 37.95 },
           note = { ru = "Сразу к северу от часовни: зараженные свежеватели (57-59, плотно, лучший лагерь рядом с "
-                       .. "часовней). До 59-го + 98%: сдача Алену даёт 60-й. В группе — Стратхольм (выше).",
+                       .. "часовней). До 59-го + 95%: сдачи черепов Карлину и головы Алену дают 60-й. В группе — "
+                       .. "Стратхольм (выше).",
                    en = "Just north of the chapel: Diseased Flayers (57-59, dense - the best camp next to the chapel). Up "
-                       .. "to 59 + 98%: the turn-in to Alen makes 60. In a group: Stratholme (above)." } },
+                       .. "to 59 + 95%: the skull turn-in to Carlin and Zaeldarr's head to Alen make 60. In a group: "
+                       .. "Stratholme (above)." } },
+        { id = "h56-q5206-turnin", turnin = 5206, npc = 11063, at = { 1423, 71.70, 50.04 },
+          ok = "travel-trip", -- the skulls only exist after the final field; this is the first possible turn-in
+          note = { ru = "Карлин: резонирующие черепа. «Возвращение к Хроми» не берите — это отдельный обратный путь.",
+                   en = "Carlin: the Resonating Skulls. Skip Return to Chromie - it is a separate trip back." } },
         { id = "h-60-end", turnin = 6021, npc = 11038, at = { 1423, 69.93, 53.72 },
           note = { ru = "Ален: голова Зельдарра. 60-й уровень!", en = "Alen: Zaeldarr's head. Level 60!" } },
     },

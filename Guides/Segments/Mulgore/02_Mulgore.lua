@@ -142,8 +142,10 @@ AdventureGuide.AddLibrarySegment({
           } },
         { id = "mul02-pyall", complete = 96661, turnin = 96661, npc = 3067, at = { 1412, 44.90, 61.70 },
           note = {
-              ru = "Pyall Silentstride у западного края деревни, по пути на запад.",
-              en = "Pyall Silentstride at the west edge of the village, on the way west.",
+              ru = "Pyall Silentstride у западного края деревни, по пути на запад: выучите кулинарию. Готовьте мясо "
+                  .. "по пути и поддерживайте «Сытость» — в Forever она даёт +5% опыта за убийства.",
+              en = "Pyall Silentstride at the west edge of the village, on the way west: learn Cooking. Cook meat "
+                  .. "as you go and maintain Well Fed - in Forever it gives +5% kill XP.",
           } },
 
         ------------------------------------------------------------------

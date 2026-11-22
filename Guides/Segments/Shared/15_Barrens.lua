@@ -104,8 +104,10 @@ AdventureGuide.AddLibrarySegment({
           note = { ru = "Из Оргриммара через главные ворота на юг и дальше по дороге в Колючий Холм.",
                    en = "Leave Orgrimmar through the main gate (south) and follow the road to Razor Hill." } },
         { id = "h15-razor-hill", accept = 840, npc = 3336, at = { 1411, 50.84, 43.59 },
-          note = { ru = "Колючий Холм: Такрин Следопыт у входа в казарму. По дороге на юг от Оргриммара.",
-                   en = "Razor Hill: Takrin Pathseeker by the barracks. South along the road from Orgrimmar." } },
+          note = { ru = "Колючий Холм: Такрин Следопыт у входа в казарму. Если глашатай у сторожевой башни даёт "
+                       .. "«Благословение вождя», возьмите его без отклонения от пути; после смерти бафф исчезает.",
+                   en = "Razor Hill: Takrin Pathseeker by the barracks. If the herald at the guard tower offers "
+                       .. "Warchief's Blessing, take it without leaving the path; death now removes the buff." } },
         { id = "h15-far-watch", turnin = 840, accept = 842, npc = 3337, at = { 1413, 62.26, 19.38 },
           note = { ru = "Дорога на запад через мост над рекой Строптивой к Дальнему Дозору: Каргал Боевой Шрам "
                        .. "на башне.",

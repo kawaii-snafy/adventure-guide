@@ -83,10 +83,9 @@ AdventureGuide.AddLibrarySegment({
               ru = "Talaanis Shadowsong наверху башни - поднимайтесь по спиральному пандусу.",
               en = "Talaanis Shadowsong is at the top of the tower - take the spiral ramp up.",
           } },
-        -- CONFIRM: 92700 The Grand Skyseer turned Tauren-only in the 2026-11-21 snapshot; the override in
-        -- tools/overrides/skyborne.lua keeps it open for the Skyborne (the whole Skydocks chain hangs on it)
+        -- CONFIRM in game: 92700 The Grand Skyseer was Tauren-only in the 2026-11-21 snapshot; the current
+        -- QuestieDB data offers it to the Skyborne again, so the Skydocks chain remains available.
         { id = "sd02-valennia", turnin = 92579, accept = 92700, npc = 252383, at = { 2521, 66.14, 76.67 },
-          ok = "db-override-unverified",
           note = {
               ru = "Valennia Stormfist рядом.",
               en = "Valennia Stormfist next to her.",
@@ -96,8 +95,7 @@ AdventureGuide.AddLibrarySegment({
               ru = "Прыгайте с башни на запад и планируйте «Шагом по воздуху» к Небесным докам.",
               en = "Jump off the tower westwards and glide with Walk on Air towards the Skydocks.",
           } },
-        { id = "sd02-ayessa", turnin = 92700, accept = 93735, npc = 251968, at = { 2521, 59.15, 79.78 },
-          ok = "db-override-unverified" },
+        { id = "sd02-ayessa", turnin = 92700, accept = 93735, npc = 251968, at = { 2521, 59.15, 79.78 } },
         { id = "sd02-endaria", accept = 93736, npc = 254344, at = { 2521, 58.13, 78.32 },
           note = {
               ru = "Endaria Mistgaze рядом с Ayessa.",

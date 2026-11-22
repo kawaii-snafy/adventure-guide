@@ -58,9 +58,10 @@
 --     4507 Pawn Captures Queen (needs a second Gadgetzan trip after 4496) and 4244 / 4245 (Mithril Casing from
 --     Searing Gorge / Badlands; escort) skipped.
 --   * 3520 Screecher Spirits is optional (750 XP at 53: grey-ish quest, detour to Steamwheedle Port).
---   * Silithus: 8279 The Twilight Lexicon / 8287 skipped (three level 60 keepers inside 57-60 Twilight camps);
---     8307 > 8313 > 8317 skipped (Cooking 285: Calandrath / the Sandy Cookbook do not offer them without it; the plan
---     anchor h-54-sandy-cookbook now sits on the 8281 Dredge Crusher step next to the cookbook's place).
+--   * Silithus: 8279 The Twilight Lexicon / 8287 skipped (three level 60 keepers inside 57-60 Twilight camps).
+--     With Cooking 285, 8307 > 8313 > 8317 is an optional on-route block: Calandrath -> the Sandy Cookbook ->
+--     Calandrath, 12,000 XP plus Smoked Desert Dumplings cooked from the Dredge Crushers the route already kills.
+--     Without the skill all four steps are skipped.
 --   * Hearth: Orgrimmar for Azshara (used from Loh'atu), Gadgetzan for Un'Goro (used from Torwa at the end).
 --   * Densify pass (r3): the segment starts at ~52.6 (h-50 end gate lowered). Added: the library book turn-ins at Owen
 --     Thadd (Undercity, Forever-new, XP unknown), 4494 March of the Silithid accepted in Orgrimmar (moved from h-50;
@@ -509,6 +510,11 @@ AdventureGuide.AddLibrarySegment({
           note = { ru = "Битисса Шаткобрус: «Смертельный яд».", en = "Beetix Ficklespragg: Deadly Desert Venom." } },
         { id = "h53-q8284-accept", accept = 8284, npc = 15183, at = { 1451, 49.67, 37.46 },
           note = { ru = "Геолог Ехидная: «Сумеречная тайна».", en = "Geologist Larksbane: The Twilight Mystery." } },
+        { id = "h53-q8307-accept", accept = 8307, npc = 15174, optional = true, at = { 1451, 51.89, 39.16 },
+          note = { ru = "Если Кулинария 285: Каландрат в таверне — «Пустынный рецепт». Эта короткая цепочка на пути "
+                       .. "даёт 12 тыс. опыта; без навыка — «Вперёд».",
+                   en = "With Cooking 285: Calandrath at the inn - Desert Recipe. This short on-route chain gives "
+                       .. "12k XP; without the skill, press Forward." } },
         { id = "h-54-silithus-field-loop", complete = { 8277, 8280 }, at = { 1451, 58.43, 22.93 },
           note = { ru = "На северо-восток от крепости: камнехвостые скорпиды (жала), песчаные пауки-быстроноги (клыки) — "
                        .. "по 8, 15 землечерпов (54-56).",
@@ -538,11 +544,17 @@ AdventureGuide.AddLibrarySegment({
         { id = "h53-q8284-turnin", turnin = 8284, accept = 8285, npc = 15183, at = { 1451, 49.67, 37.46 },
           note = { ru = "Ехидная: «Дезертир» (табличку — отшельнику Ортеллу).",
                    en = "Larksbane: The Deserter (the tablet goes to Hermit Ortell)." } },
+        { id = "h53-q8307-turnin", turnin = 8307, accept = 8313, optional = true, at = { 1451, 37.94, 45.31 },
+          note = { ru = "По пути на юго-запад, Песчаная поваренная книга (37.9,45.3): сдайте рецепт и возьмите "
+                       .. "«Поделиться знаниями».",
+                   en = "On the way south-west, the Sandy Cookbook (37.9,45.3): hand in the recipe and take Sharing "
+                       .. "the Knowledge." } },
         { id = "h-54-sandy-cookbook", complete = 8281, at = { 1451, 38.50, 56.20 },
           note = { ru = "На юго-запад: 20 земляных сокрушителей (57-58). Камнехвостые клешневики (56) там же — их жала на "
-                       .. "следующем шаге.",
+                       .. "следующем шаге. При Кулинарии 285 сохраните 10 Мяса песчаного червя и приготовьте 10 Копченых "
+                       .. "пустынных клецек.",
                    en = "South-west: 20 Dredge Crushers (57-58). Stonelash Pincers (56) there too - their stingers are the "
-                       .. "next step." } },
+                       .. "next step. With Cooking 285, keep 10 Sandworm Meat and cook 10 Smoked Desert Dumplings." } },
         { id = "h55-silithus-pincers", complete = { [8278] = { 2 } }, at = { 1451, 38.30, 56.90 },
           note = { ru = "Там же камнехвостые клешневики (56): 3 жала для «Последней надежды Ноггла».",
                    en = "Right there, Stonelash Pincers (56): 3 Pincer Stingers for Noggle's Last Hope." } },
@@ -560,6 +572,12 @@ AdventureGuide.AddLibrarySegment({
           note = { ru = "Ноггл Шаткобрус: «Потерянная сумка Ноггла».", en = "Noggle Ficklespragg: Noggle's Lost Satchel." } },
         { id = "h53-q8281-turnin", turnin = 8281, npc = 15191, at = { 1451, 51.15, 38.29 },
           note = { ru = "Гордый Рог.", en = "Proudhorn." } },
+        { id = "h53-q8313-turnin", turnin = { 8313, 8317 }, accept = 8317, collect = { [20452] = 10 },
+          complete = 8317, npc = 15174, optional = true, at = { 1451, 51.89, 39.16 },
+          note = { ru = "Каландрат: рецепт; возьмите «Помощь на кухне», приготовьте из мяса сокрушителей и сразу "
+                       .. "сдайте 10 Копченых пустынных клецек.",
+                   en = "Calandrath: the recipe; take Kitchen Assistance, cook the crusher meat and immediately "
+                       .. "hand in 10 Smoked Desert Dumplings." } },
         { id = "h53-q8282-complete", complete = 8282, at = { 1451, 44.56, 91.38 },
           note = { ru = "Далеко на юг: сумка Ноггла на земле (44.6,91.4). Рядом бродит Смертехват (59, элитный "
                        .. "скорпид) — дождитесь, пока отойдёт.",

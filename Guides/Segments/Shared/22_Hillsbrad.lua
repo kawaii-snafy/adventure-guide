@@ -174,7 +174,7 @@ AdventureGuide.AddLibrarySegment({
         -- Forever-new pair at the Offering Stone, 150 yd west of the road (XP unknown). Since the 2026-11-21
         -- snapshot 95883 needs 95884 first: a Note Scrap from the Ravenclaw undead starts it, its turn-in at
         -- the stone opens 95883.
-        { id = "h22-note-scrap", collect = { [271343] = 1 }, accept = 95884,
+        { id = "h22-note-scrap", collect = { [271343] = 1 }, accept = 95884, complete = 95884,
           at = { 1421, 58.70, 71.15 },
           note = { ru = "Нежить Когтя Ворона (19-21) у пещеры Погибели Берена: с одной из них падает Клочок "
                        .. "записки — подберите и щёлкните (задание выполнено сразу).",
@@ -192,12 +192,9 @@ AdventureGuide.AddLibrarySegment({
                    en = "Hand in the soul at the stone and take The Offering of Blood." } },
         -- Since the 2026-11-21 snapshot 95885 has real objectives: summon/kill the Tortured Soul (20,
         -- rank 1) right at the stone, then use it there
-        { id = "h22-offering-stone-3", complete = 95885, npc = 212753, at = { 1421, 58.19, 69.83 },
-          note = { ru = "Терзаемая душа (20) у камня: убейте её.",
-                   en = "The Tortured Soul (20) at the stone: kill it." } },
-        { id = "h22-offering-stone-4", turnin = 95885, at = { 1421, 58.12, 69.77 },
-          note = { ru = "Используйте душу у камня и сдайте задание.",
-                   en = "Use the soul at the stone and hand the quest in." } },
+        { id = "h22-offering-stone-3", complete = 95885, turnin = 95885, object = 645153, at = { 1421, 58.19, 69.83 },
+          note = { ru = "Используйте душу у камня, убейте Терзаемую душу (20) и сдайте задание.",
+                   en = "Use the soul at the stone, kill the Tortured Soul (20) and hand the quest in." } },
         { id = "h22-go-hillsbrad", go = true, radius = 40, at = { 1421, 67.14, 79.06 },
           note = { ru = "Дальше по дороге на юго-восток к границе Хилсбрада.",
                    en = "On along the road south-east to the Hillsbrad border." } },

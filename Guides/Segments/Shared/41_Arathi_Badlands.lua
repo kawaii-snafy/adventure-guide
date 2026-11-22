@@ -62,8 +62,11 @@
 --     (needs 506 Blackmoore's Legacy, which h-31 turns in only on its optional Strahnbrad trip: required here it would
 --     be an optional-dependency ERROR) and the next Crown of Will 518 (14 elite Crushridge Maulers 36-37); 519-521
 --     (elite ogre chiefs 39-43) are not taken.
---   * Badlands: 713 / 714 / 716 need crafted items (Frost Oil - alchemy, Gyrochronatom - engineering, Patterned
---     Bronze Bracers - blacksmithing) and are not taken; Lotwil gives 710 > 711 > 712 only. Added 703 Barbecued
+--   * Badlands: 713 / 714 / 715 / 716 need crafted items (Frost Oil, a Gyrochronatom, two potions and Patterned
+--     Bronze Bracers). They are optional one-stop turn-ins for players who bought the items in advance; 713 > 714
+--     also opens the optional group finale 734 > 777 > 778 at the same camp (4,850 XP and the Nifty Stopwatch).
+--     Without the items every one of these steps is skipped and the solo route is unchanged. Lotwil's required
+--     710 > 711 > 712 chain is unchanged. Added 703 Barbecued
 --     Buzzard Wings (Rigglefuzz, on the road; the wings drop from the Giant Buzzards of 2258). 709 Solution to Doom
 --     (Theldurin, far south, chest at the Uldaman excavation in the north) is skipped and 2418 Power Stones (elite
 --     Shadowforge) is an optional Uldaman group block (entrance 680 yards north of Rigglefuzz); Theldurin is not
@@ -77,7 +80,8 @@
 -- XP (validator, Classic quest XP + objective kills with the DB counts; a route that enters at 40.85): required quests
 --   ~56 k (was ~38 k; + ~11 k optional), objective kills ~31 k. The level gate in the south-west (Dustbelcher ogres
 --   40-43 and Greater Rock Elementals 42-44, the best non-elite camp for 42-44 near Kargath) covers the rest: 43 + 80%
---   (~750 same-level kills normal, ~920 worst case, from 41.0), set so the required turn-ins after it
+--   (~700-750 same-level kills normal depending on profile, ~920 without optional steps; pre-bought crafted turn-ins
+--   reduce it further), set so the required turn-ins after it
 --   (Caught! needs 43) make 44.0 at h-44-uc-arrive (paladin and druid training at 44) even with every optional step
 --   skipped. Group alternatives: the Scarlet Monastery and Uldaman blocks.
 -- Automation notes: accepts at one NPC sit in one step; transient steps (fp, sethearth) come before the quest steps of
@@ -337,12 +341,26 @@ AdventureGuide.AddLibrarySegment({
           note = { ru = "Обратно к Мартеку: возьмите «Новости для Физзла» (Мерцающая равнина, по пути в Танарис, h-46).",
                    en = "Back to Martek: take News for Fizzle (Shimmering Flats, on the way to Tanaris, h-46)." } },
         { id = "h-41-lotwil-veriatus-lucien", accept = 710, npc = 2921, at = { 1418, 25.95, 44.87 },
-          note = { ru = "На запад по дороге: Лотвиль Вериатус - «Изучение стихий: Камень». «Охлаждение горячих голов», "
-                       .. "«Гиро...чего?» и «Камень — лучшая одежка!» не берите (нужны изделия алхимика, инженера и "
-                       .. "кузнеца).",
-                   en = "West along the road: Lotwil Veriatus - Study of the Elements: Rock. Skip Coolant Heads "
-                       .. "Prevail, Gyro... What? and Stone Is Better than Cloth (they need alchemy, engineering and "
-                       .. "blacksmithing items)." } },
+          note = { ru = "На запад по дороге: Лотвиль Вериатус - «Изучение стихий: Камень». Если заранее купили "
+                       .. "изделия для следующих четырёх необязательных шагов, сдайте их здесь же: это быстрее гринда.",
+                   en = "West along the road: Lotwil Veriatus - Study of the Elements: Rock. If you bought the crafted "
+                       .. "items for the next four optional steps, hand them in here: they beat grinding." } },
+        { id = "h41-q713-crafted", accept = 713, collect = { [3829] = 1 }, complete = 713, turnin = 713, npc = 2921,
+          optional = true, at = { 1418, 25.95, 44.87 },
+          note = { ru = "Если купили заранее: «Охлаждение горячих голов» — 1 Масло холода. Нет предмета — «Вперёд».",
+                   en = "If bought in advance: Coolant Heads Prevail - 1 Frost Oil. No item: press Forward." } },
+        { id = "h41-q714-crafted", accept = 714, collect = { [4389] = 1 }, complete = 714, turnin = 714, npc = 2921,
+          optional = true, at = { 1418, 25.95, 44.87 },
+          note = { ru = "Если купили заранее: «Гиро...чего?» — 1 Гирохронатом. Открывает необязательное «Это будет "
+                       .. "непросто» после третьего «Изучения стихий».",
+                   en = "If bought in advance: Gyro... What? - 1 Gyrochronatom. Opens the optional This Is Going to "
+                       .. "Be Hard after the third Study of the Elements." } },
+        { id = "h41-q715-crafted", accept = 715, collect = { [929] = 1, [3823] = 1 }, complete = 715, turnin = 715, npc = 2920,
+          optional = true, at = { 1418, 25.82, 44.24 },
+          note = { ru = "Люсьен рядом, если купили заранее: «Жидкий камень» — 1 Лечебное зелье и 1 Слабое зелье "
+                       .. "невидимости.",
+                   en = "Lucien next to him, if bought in advance: Liquid Stone - 1 Healing Potion and 1 Lesser "
+                       .. "Invisibility Potion." } },
         { id = "h41-q710-complete", complete = 710, at = { 1418, 21.13, 45.46 },
           note = { ru = "Сразу западнее лагеря: младшие каменные элементали (37-39) - 10 маленьких осколков камня.",
                    en = "Just west of the camp: Lesser Rock Elementals (37-39) - 10 Small Stone Shards." } },
@@ -420,8 +438,30 @@ AdventureGuide.AddLibrarySegment({
         { id = "h-41-theldurin-the-lost", turnin = 703, npc = 2817, at = { 1418, 42.39, 52.93 },
           note = { ru = "На восток к Ригглфаззу.", en = "East to Rigglefuzz." } },
         { id = "h41-q712-turnin", turnin = 712, npc = 2921, at = { 1418, 25.95, 44.87 },
-          note = { ru = "Лотвиль. «Это будет непросто» не откроется (нужен «Гиро...чего?»).",
-                   en = "Lotwil. This Is Going to Be Hard does not open (it needs Gyro... What?)." } },
+          note = { ru = "Лотвиль: третье «Изучение стихий». Если сдавали «Гиро...чего?», доступна необязательная "
+                       .. "групповая концовка с секундомером.",
+                   en = "Lotwil: the third Study of the Elements. If you turned in Gyro... What?, the optional group "
+                       .. "finale awards the Nifty Stopwatch." } },
+        { id = "h41-q716-crafted", accept = 716, collect = { [2868] = 1 }, complete = 716, turnin = 716, npc = 2920,
+          optional = true, at = { 1418, 25.82, 44.24 },
+          note = { ru = "После третьего «Изучения стихий», если купили заранее: «Камень — лучшая одежка!» — "
+                       .. "1 Узорчатые бронзовые наручи.",
+                   en = "After the third Study of the Elements, if bought in advance: Stone Is Better than Cloth - "
+                       .. "1 Patterned Bronze Bracers." } },
+        { id = "h41-q734-accept", accept = 734, npc = 2921, optional = true, at = { 1418, 25.95, 44.87 },
+          note = { ru = "Только после «Гиро...чего?»: «Это будет непросто» — поговорите с Люсьеном.",
+                   en = "Only after Gyro... What?: This Is Going to Be Hard - speak to Lucien." } },
+        { id = "h41-q734-turnin", turnin = 734, accept = 777, npc = 2920, optional = true, at = { 1418, 25.82, 44.24 },
+          note = { ru = "Люсьен: зубчатое колесо №5.", en = "Lucien: cog #5." } },
+        { id = "h41-q777-turnin", turnin = 777, accept = 778, npc = 2921, optional = true, at = { 1418, 25.95, 44.87 },
+          note = { ru = "Лотвиль призывает стража Фам'ретора (элита 45); лучше в группе. Награда — Хитрый секундомер.",
+                   en = "Lotwil summons the Fam'retor Guardian (elite 45); best with a group. The reward is the Nifty "
+                       .. "Stopwatch." } },
+        { id = "h41-q778-complete", complete = 778, optional = true, at = { 1418, 25.95, 44.87 },
+          note = { ru = "Убейте стража Фам'ретора и заберите оковы Лотвиля.",
+                   en = "Defeat the Fam'retor Guardian and loot Lotwil's Shackles of Elemental Binding." } },
+        { id = "h41-q778-turnin", turnin = 778, npc = 2921, optional = true, at = { 1418, 25.95, 44.87 },
+          note = { ru = "Лотвиль: оковы; получите Хитрый секундомер.", en = "Lotwil: the shackles and the Nifty Stopwatch." } },
         { id = "h41-q1419-turnin", turnin = 1419, npc = 5394, at = { 1418, 6.49, 47.20 },
           note = { ru = "Каргат: Ника.", en = "Kargath: Neeka." } },
         { id = "h41-q782-turnin", turnin = 782, npc = 1068, at = { 1418, 2.91, 45.60 },

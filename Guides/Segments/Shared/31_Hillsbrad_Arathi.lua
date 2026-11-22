@@ -340,7 +340,7 @@ AdventureGuide.AddLibrarySegment({
                    en = "On south to Witherbark Village: 10 Axe Throwers, 10 Headhunters, 8 Witch Doctors (32-35). Nimar "
                        .. "the Slayer (37) walks the village." } },
         { id = "h-31-hillsbrad-arathi-level-gate", level = { 33, 0.43 }, at = { 1417, 67.54, 67.88 },
-          ok = { ["level-grind"] = 280 }, -- end-of-segment gate: 269-271 kills in the normal run (by profile)
+          ok = { ["level-grind"] = 310 }, -- end-of-segment gate: up to ~300 kills after the 2026-11-21 quest changes
           note = { ru = "Бейте троллей деревни (32-35, плотно, лучший опыт рядом) до 33-го + 43%: оставшиеся задания "
                        .. "Арати дают ~0,5 уровня — 34-й к Тернистой долине. Сытная еда даёт +5% за убийства.",
                    en = "Keep killing the village trolls (32-35: dense, the best XP nearby) up to level 33 + 43%: the "
