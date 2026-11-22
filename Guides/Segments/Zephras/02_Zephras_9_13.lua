@@ -132,7 +132,7 @@ AdventureGuide.AddLibrarySegment({
               ru = "Malfunctioning Cyclone Construct к северо-востоку от сада.",
               en = "Malfunctioning Cyclone Construct north-east of the orchard.",
           } },
-        { id = "sd02-dust", complete = { 92683, 92684 }, use = 253666, at = { 2521, 50.3, 78.7 },
+        { id = "sd02-dust", complete = { 92683, 92684 }, at = { 2521, 50.3, 78.7 },
           note = {
               ru = "К востоку от сада доберите 5 пыльцы (прихлопните Flutterfly «Мухобойкой» и подберите её) и "
                   .. "7 вырезок с Ornery Galestrider.",
@@ -141,7 +141,7 @@ AdventureGuide.AddLibrarySegment({
           } },
         { id = "sd02-aamelia-2", turnin = { 92682, 92684, 92698, 92683 }, accept = 92685, npc = 252800,
           at = { 2521, 46.70, 81.95 } },
-        { id = "sd02-bandit-hill", complete = { 92685, [93737] = { 4 } }, object = 616467, at = { 2521, 44.5, 74.5 },
+        { id = "sd02-bandit-hill", complete = { 92685, [93737] = { 4 } }, at = { 2521, 44.5, 74.5 },
           note = {
               ru = "Холм бандитов к северо-западу: маски с Bandit Highwayman (7, есть "
                   .. "невидимые) и Construct Parts на холме (ядро конструкта).",
@@ -179,7 +179,7 @@ AdventureGuide.AddLibrarySegment({
                   .. "rogue and warrior at the west entrance, shaman at the Skydocks, druid in the east of the "
                   .. "village.",
           } },
-        { id = "sd02-parts-lightning", complete = { [93737] = { 2 } }, object = 616468, at = { 2521, 52.07, 66.45 },
+        { id = "sd02-parts-lightning", complete = { [93737] = { 2 } }, at = { 2521, 52.07, 66.45 },
           note = {
               ru = "Из Валанаара на северо-запад, тем же путём, что пришли: Construct Parts (кристаллизованная "
                   .. "молния) у 52,66. Медведица Ur'endra (10 ур.) бродит рядом, у 54,65.",
@@ -202,7 +202,7 @@ AdventureGuide.AddLibrarySegment({
         ---------------------------------------------------------------------
         -- North: Windsong Lake, Shadowwind Forest (11-12)
         ---------------------------------------------------------------------
-        { id = "sd02-parts-gyrozephyr", complete = { [93737] = { 3 } }, object = 616466, at = { 2521, 53.2, 50.2 },
+        { id = "sd02-parts-gyrozephyr", complete = { [93737] = { 3 } }, at = { 2521, 53.2, 50.2 },
           note = {
               ru = "На север, к восточному берегу озера Виндсонг (лагерь Al'Aketh восточнее - не заходите): "
                   .. "Construct Parts (зачарованный гирозефир).",
@@ -264,7 +264,7 @@ AdventureGuide.AddLibrarySegment({
                   .. "Ripped Missive.",
               en = "Commander Haalien (level 10) to the east: his head. He also drops the Ripped Missive.",
           } },
-        { id = "sd02-missive", accept = 94490, use = 265476, at = { 2521, 65.53, 36.32 },
+        { id = "sd02-missive", accept = 94490, at = { 2521, 65.53, 36.32 },
           note = {
               ru = "Прочитайте Ripped Missive (сумка) и возьмите задание.",
               en = "Read the Ripped Missive from your bags and accept the quest.",

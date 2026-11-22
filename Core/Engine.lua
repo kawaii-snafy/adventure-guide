@@ -79,7 +79,7 @@
 --     nor turned in -- the player never took it:
 --       - gray (settings.skipGray): an `accept` of a quest that is trivial for the player's level
 --         (Compat.IsQuestGray: the client's C_QuestLog.IsQuestTrivial, else the FrameXML rule with
---         route data questMeta level), unless the quest is "protected": a prerequisite (questMeta
+--         the quest level from QuestieDB), unless the quest is "protected": a prerequisite (QuestieDB
 --         preAll / preAny) of a later route quest that is neither turned in nor in the log, that
 --         the route still leads to (not every accept of it is "not taken" for another reason, see
 --         below: marked, below the sync floor, `optional` and passed, given up -- a quest the
@@ -171,7 +171,7 @@ local Engine = {
     segRunOf = {},       -- [index] = index into segRuns
     dependents = {},     -- [questID] = { questID, ... } route quests accepted later that need it (questMeta)
     itemQuests = {},     -- [itemID] = { questID, ... } route quests with the item as an objective (questMeta items)
-    questMeta = {},      -- route data questMeta (level, reqLevel, preAll, preAny, items)
+    questMeta = {},      -- cached QuestieDB projection (level, preAll, preAny, items)
     grayCache = {},      -- [questID] = bool for grayLevel
     syncSuggestion = nil, -- current level-sync suggestion (GetSyncSuggestion)
     lastSync = nil,      -- { at = GetTime(), record = cdb.syncFloor } of the last ApplySync (UI undo link)
@@ -309,29 +309,6 @@ function Engine:GetUpcoming(n)
     return out
 end
 
---- Chapters of the active route for the atlas overview: one entry per segment run of the filtered
--- steps (UI/Atlas.lua), in route order. Entry: { id, seg (the segment table: title, zone, levels),
--- total (steps that are not background goals), done (of them, in the last evaluation), current
--- (the run of the first not-done step) }. Empty without a route; no entry is current once the route
--- is finished.
-function Engine:GetChapters()
-    local out = {}
-    local steps, done = self.steps, self.done
-    if not self.route or not steps then return out end
-    local currentRun = self.natural and self.segRunOf[self.natural]
-    for r, run in ipairs(self.segRuns) do
-        local total, n = 0, 0
-        for i = run.first, run.last do
-            if not steps[i].bg then
-                total = total + 1
-                if done[i] then n = n + 1 end
-            end
-        end
-        out[#out + 1] = { id = run.id, seg = run.seg, total = total, done = n, current = r == currentRun }
-    end
-    return out
-end
-
 --- Index into GetSteps() of a step (object or id), nil when filtered out.
 function Engine:IndexOf(step)
     if type(step) == "table" then step = step.id end
@@ -454,7 +431,7 @@ function Engine:BuildSteps()
     self.turninAt = turninAt
     self.done, self.bg = {}, {}
     self:BuildSegments(steps, route)
-    self:BuildDependents(route, acceptAt)
+    self:BuildDependents(acceptAt)
     self.void, self.floor, self.floorKeep, self.keepUntil = {}, 0, {}, nil
     clear(self.grayCache)
     -- evaluation buffers (Engine:Evaluate) start empty for the new step list
@@ -480,10 +457,13 @@ function Engine:BuildSegments(steps, route)
 end
 
 -- dependents[p] = route quests r (accepted in the route, first accept after p's first accept) whose
--- questMeta preAll / preAny lists p (p a route quest): the chains the gray skip keeps.
-function Engine:BuildDependents(route, acceptAt)
-    local meta = route and route.data and route.data.questMeta
-    if type(meta) ~= "table" then meta = EMPTY end
+-- QuestieDB preAll / preAny lists p (p a route quest): the chains the gray skip keeps.
+function Engine:BuildDependents(acceptAt)
+    local provider = ns.QuestieDB
+    local meta = {}
+    for q in pairs(acceptAt) do
+        if provider then meta[q] = provider:QuestMeta(q) end
+    end
     self.questMeta = meta
     local deps = {}
     for r, list in pairs(acceptAt) do
@@ -526,12 +506,10 @@ function Engine:BuildDependents(route, acceptAt)
 end
 
 --- Route for this character: the saved choice (cdb.route, a route id or a former id of a
--- route: Registry:Get resolves `aliases`) if registered, else ns.Registry:Select(facts). None in
--- narrative mode (Core/Narrative.lua): no route, so no route state is written and the automation rests.
+-- route: Registry:Get resolves `aliases`) if registered, else ns.Registry:Select(facts).
 function Engine:SelectRoute()
     local facts = ns.Compat.PlayerFacts()
     self.facts = facts
-    if ns.IsNarrative() then return nil end
     local id = ns.cdb.route
     local route = id and ns.Registry:Get(id) or nil
     if not route then route = ns.Registry:Select(facts) end
@@ -578,7 +556,7 @@ function Engine:ActivateRoute(route, force)
     if self.started then
         if route then
             ns.Print(L().MSG_ROUTE_SELECTED, ns.Schema.Text(route.title, ns.locale) or tostring(route.id))
-        elseif #ns.Registry.order > 0 and not ns.IsNarrative() then
+        elseif #ns.Registry.order > 0 then
             ns.Print(L().MSG_NO_ROUTE)
         end
     end
@@ -2130,12 +2108,6 @@ ns:Listen("DB_READY", function()
     if not Engine.started and IsLoggedIn and IsLoggedIn() then
         Engine:Start()
     end
-end)
-
--- speedrun <-> narrative (Narrative:SetMode): drop / restore the route; the high-water mark is kept, so the
--- route resumes where it was
-ns:Listen("MODE_CHANGED", function()
-    if Engine.started then Engine:ActivateRoute(Engine:SelectRoute(), true) end
 end)
 
 ns:Listen("ROUTES_CHANGED", function(_, routeId)

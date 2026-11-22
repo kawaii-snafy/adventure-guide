@@ -117,12 +117,12 @@ AdventureGuide.AddLibrarySegment({
         { id = "h53-zeppelin-org", go = true, radius = 15, npc = 9566, at = { 1420, 60.74, 58.87 },
           note = { ru = "Из Подгорода к башне дирижаблей (Запетта): дирижабль в Оргриммар.",
                    en = "Out of Undercity to the zeppelin tower (Zapetta): zeppelin to Orgrimmar." } },
-        { go = true, radius = 40, npc = 9564, at = { 1411, 50.82, 13.54 },
+        { id = "h53-go-1411-50-82-13-54", go = true, radius = 40, npc = 9564, at = { 1411, 50.82, 13.54 },
           note = { ru = "Прибытие в Дуротар (Фрезза), дальше в Оргриммар.",
                    en = "Arrival in Durotar (Frezza), then into Orgrimmar." } },
         { id = "h-53-org-arrive", turnin = 81, npc = 6986, at = { 1454, 59.49, 36.57 },
           note = { ru = "Дран Дрофферс: «Груз медовухи».", en = "Dran Droffers: Ripple Delivery." } },
-        { accept = 4494, npc = 7010, at = { 1454, 56.26, 46.68 },
+        { id = "h53-q4494-accept", accept = 4494, npc = 7010, at = { 1454, 56.26, 46.68 },
           note = { ru = "Аллея Мудрости, Зилзибин Барабанный Бой: «Нашествие силитидов» (50+; сдача в Прибамбасске, позже).",
                    en = "Valley of Wisdom, Zilzibin Drumlore: March of the Silithid (50+; turned in at Gadgetzan, "
                        .. "later)." } },
@@ -141,13 +141,13 @@ AdventureGuide.AddLibrarySegment({
                        .. "«Земли, полные ненависти».",
                    en = "East along the road into Azshara: Loh'atu by the road just past the border - Spiritual Unrest "
                        .. "and A Land Filled with Hatred." } },
-        { complete = 5535, at = { 1447, 16.37, 70.04 },
+        { id = "h53-q5535-complete", complete = 5535, at = { 1447, 16.37, 70.04 },
           note = { ru = "На северо-восток: тени и призраки высокорожденных (45-47) — по 6.",
                    en = "North-east: Highborne Apparitions and Lichlings (45-47) - 6 of each." } },
-        { complete = 5536, at = { 1447, 20.09, 61.79 },
+        { id = "h53-q5536-complete", complete = 5536, at = { 1447, 20.09, 61.79 },
           note = { ru = "Дальше на север, лагерь Халдарр: 6 сатиров, 2 плута, 2 скверноподданных.",
                    en = "Further north, the Haldarr camp: 6 Satyrs, 2 Tricksters, 2 Felsworn." } },
-        { collect = { [220348] = 1 }, object = 441250, at = { 1447, 20.70, 62.00 },
+        { id = "h53-collect-i220348", collect = { [220348] = 1 }, at = { 1447, 20.70, 62.00 },
           note = { ru = "В лагере же (20.7,62.0): книга «Этикет на каждый день» — заберите её (контейнер; задание даст "
                        .. "Оуэн Тэдд в Подгороде, когда книга в сумках, следующий сегмент).",
                    en = "In the same camp (20.7,62.0): the book Everyday Etiquette - loot it (a container; Owen Thadd in "
@@ -155,40 +155,40 @@ AdventureGuide.AddLibrarySegment({
         { id = "h-53-azshara-arrive", fp = "Valormok", npc = 8610, at = { 1447, 21.96, 49.62 },
           note = { ru = "Лагерь Орды на севере: Кроум — откройте точку полёта.",
                    en = "The Horde camp to the north (Valormok): Kroum - learn the flight point." } },
-        { turnin = 3504, accept = 3505, npc = 8576, at = { 1447, 22.26, 51.48 },
+        { id = "h53-q3504-turnin", turnin = 3504, accept = 3505, npc = 8576, at = { 1447, 22.26, 51.48 },
           note = { ru = "Аг'тор Кровопал: «Предательница», возьмите следующую часть.",
                    en = "Ag'tor Bloodfist: Betrayed; take the next part." } },
-        { accept = 3517, npc = 8587, at = { 1447, 22.56, 51.42 },
+        { id = "h53-q3517-accept", accept = 3517, npc = 8587, at = { 1447, 22.56, 51.42 },
           note = { ru = "Джедига: «Тайненькое знаньице» (4 таблички в руинах Эльдарата).",
                    en = "Jediga: Stealing Knowledge (4 tablets in the Ruins of Eldarath)." } },
         { id = "h-53-kim-jael", accept = 3601, npc = 8420, at = { 1447, 53.45, 21.82 },
           note = { ru = "Далеко на северо-восток по дороге: Ким'джаель на холме — «Оскорбленный Ким'джаель».",
                    en = "Far north-east along the road: Kim'jael on the hill - Kim'jael Indeed!" } },
-        { complete = 3601, at = { 1447, 57.33, 28.30 },
+        { id = "h53-q3601-complete", complete = 3601, at = { 1447, 57.33, 28.30 },
           note = { ru = "Юго-восточнее, лагерь эльфов крови: его компас, прицел, плюшевый цыпленок и центробежный "
                        .. "растягиватель лежат по лагерю (оборудование Ким'джаеля).",
                    en = "South-east of him, the blood elf camp: his Compass, Scope, Stuffed Chicken and "
                        .. "Wizzlegoober lie around the camp (Kim'jael's Equipment)." } },
-        { complete = { [3505] = { 1, 2 } }, at = { 1447, 57.33, 28.30 },
+        { id = "h53-q3505-complete", complete = { [3505] = { 1, 2 } }, at = { 1447, 57.33, 28.30 },
           note = { ru = "Там же: 10 эльфов крови-землемеров и 10 геодезистов (51-53).",
                    en = "Same camp: 10 Blood Elf Reclaimers and 10 Surveyors (51-53)." } },
-        { turnin = 3601, accept = 5534, npc = 8420, at = { 1447, 53.45, 21.82 },
+        { id = "h53-q3601-turnin", turnin = 3601, accept = 5534, npc = 8420, at = { 1447, 53.45, 21.82 },
           note = { ru = "Ким'джаель: возьмите «\"Пропавшее\" оборудование Ким'джаеля» (руна у наг).",
                    en = "Kim'jael: take Kim'jael's \"Missing\" Equipment (a rune from the naga)." } },
-        { complete = 3505, at = { 1447, 59.51, 31.30 },
+        { id = "h53-q3505-complete-2", complete = 3505, at = { 1447, 59.51, 31.30 },
           note = { ru = "На юго-восток к лагерю волхва Римтори: найдите его (там лежит фолиант).",
                    en = "South-east to Magus Rimtori's camp: find it (the tome lies there)." } },
-        { id = "h-53-kaldorei-tome-of", turnin = 3505, accept = 3506, object = 151286, at = { 1447, 59.51, 31.30 },
+        { id = "h-53-kaldorei-tome-of", turnin = 3505, accept = 3506, at = { 1447, 59.51, 31.30 },
           note = { ru = "Кальдорайский фолиант Призыва: сдайте «Предательницу» и возьмите следующую.",
                    en = "Kaldorei Tome of Summoning: turn in Betrayed and take the next part." } },
-        { complete = 3506, at = { 1447, 59.51, 31.37 },
+        { id = "h53-q3506-complete", complete = 3506, at = { 1447, 59.51, 31.37 },
           note = { ru = "Разбейте кристалл-фокусатор рядом, затем убейте волхва Римтори (55) — голова.",
                    en = "Destroy the arcane focusing crystal next to her, then kill Magus Rimtori (55) - her head." } },
         -- The rune first: the Spitelash naga stand all over central Azshara (on the way from Rimtori and in the
         -- ruins), so it often drops before the ruins; an optional class step between the first naga and the 5534
         -- step would then be fast-forwarded (the hunter / priest Ogtinc visits come before Kim'jael and after the
         -- field loop).
-        { complete = 5534, at = { 1447, 38.50, 55.76 },
+        { id = "h53-q5534-complete", complete = 5534, at = { 1447, 38.50, 55.76 },
           note = { ru = "На юго-запад к руинам Эльдарата: наги из клана Бича Злобы (50-52) по пути и на восточном краю "
                        .. "руин — «Некая руна» (с сирен и мирмидонов).",
                    en = "South-west to the Ruins of Eldarath: Spitelash naga (50-52) on the way and at the east edge of "
@@ -197,22 +197,22 @@ AdventureGuide.AddLibrarySegment({
           note = { ru = "Руины Эльдарата: таблички Бет'Амары, Джин'яэль, Маркри и Саэль'хай лежат на земле среди руин.",
                    en = "The Ruins of Eldarath: the tablets of Beth'Amara, Jin'yael, Markri and Sael'hai lie on the "
                        .. "ground among the ruins." } },
-        { complete = 3568, at = { 1447, 48.00, 51.80 },
+        { id = "h53-q3568-complete", complete = 3568, at = { 1447, 48.00, 51.80 },
           note = { ru = "На восток к берегу: откройте коробку с флаконами и наберите воду в 4 приливных прудах: "
                        .. "48.0,61.0; 47.8,51.4; 48.7,48.5; 47.4,46.2.",
                    en = "East to the shore: open the Box of Empty Vials and fill the 4 tide pools: 48.0,61.0; "
                        .. "47.8,51.4; 48.7,48.5; 47.4,46.2." } },
-        { turnin = 5534, npc = 8420, at = { 1447, 53.45, 21.82 },
+        { id = "h53-q5534-turnin", turnin = 5534, npc = 8420, at = { 1447, 53.45, 21.82 },
           note = { ru = "На север к Ким'джаелю: руна.", en = "North to Kim'jael: the rune." } },
-        { turnin = 3517, accept = { 3561, 3541, 3542 }, npc = 8587, at = { 1447, 22.56, 51.42 },
+        { id = "h53-q3517-turnin", turnin = 3517, accept = { 3561, 3541, 3542 }, npc = 8587, at = { 1447, 22.56, 51.42 },
           note = { ru = "Назад на запад к Джедиге: три доставки (Ксилем здесь, Джес'римон — Оргриммар, Андрон Гант — "
                        .. "Подгород, позже).",
                    en = "Back west to Jediga: three deliveries (Xylem here, Jes'rimon - Orgrimmar, Andron Gant - "
                        .. "Undercity, later)." } },
-        { turnin = 3506, accept = 3507, npc = 8576, at = { 1447, 22.26, 51.48 },
+        { id = "h53-q3506-turnin", turnin = 3506, accept = 3507, npc = 8576, at = { 1447, 22.26, 51.48 },
           note = { ru = "Аг'тор: голова Римтори; последняя «Предательница» — Белгрому в Оргриммар.",
                    en = "Ag'tor: Rimtori's head; the last Betrayed goes to Belgrom in Orgrimmar." } },
-        { go = true, radius = 10, npc = 8395, at = { 1447, 28.11, 50.09 },
+        { id = "h53-go-1447-28-11-50-09", go = true, radius = 10, npc = 8395, at = { 1447, 28.11, 50.09 },
           note = { ru = "Восточнее лагеря Санат Лим-Йо: возьмите и сдайте «Встреча с господином» — он телепортирует "
                        .. "в башню.",
                    en = "East of the camp, Sanath Lim-yo: accept and finish Meeting with the Master - he teleports "
@@ -222,7 +222,7 @@ AdventureGuide.AddLibrarySegment({
                    en = "Archmage Xylem: the tablet; take his payment for Jediga. Back down: Nyrill, Return Trip." } },
         { id = "h-54-azshara-end", turnin = 3565, npc = 8587, at = { 1447, 22.56, 51.42 },
           note = { ru = "Джедига: «Плата Ксилема Джедиге».", en = "Jediga: Xylem's Payment to Jediga." } },
-        { turnin = { 5535, 5536 }, npc = 11548, at = { 1447, 11.37, 78.17 },
+        { id = "h53-q5535-turnin", turnin = { 5535, 5536 }, npc = 11548, at = { 1447, 11.37, 78.17 },
           note = { ru = "На юго-запад к Ло'хату.", en = "South-west to Loh'atu." } },
         { id = "h54-hearth-org", hearth = "Orgrimmar", at = { 1454, 54.10, 68.41 },
           note = { ru = "Камень возвращения в Оргриммар.", en = "Hearth to Orgrimmar." } },
@@ -241,15 +241,15 @@ AdventureGuide.AddLibrarySegment({
         { id = "h54-gadgetzan-hearth", sethearth = "Gadgetzan", npc = 7733, at = { 1446, 52.51, 27.91 },
           note = { ru = "Хозяин таверны Ворчунелло: привяжите камень (вернётесь им из Ун'Горо).",
                    en = "Innkeeper Fizzgrimble: bind the hearthstone (you hearth back from Un'Goro)." } },
-        { turnin = 2641, accept = 2661, npc = 7583, at = { 1446, 51.06, 26.87 },
+        { id = "h53-q2641-turnin", turnin = 2641, accept = 2661, npc = 7583, at = { 1446, 51.06, 26.87 },
           note = { ru = "Поливалка: «Маленький секрет Поливалки», возьмите «Посылку для Синя».",
                    en = "Sprinkle: Sprinkle's Secret Ingredient; take Delivery for Marin." } },
-        { turnin = 4494, accept = 4496, npc = 5594, at = { 1446, 50.89, 26.96 },
+        { id = "h53-q4494-turnin", turnin = 4494, accept = 4496, npc = 5594, at = { 1446, 50.89, 26.96 },
           note = { ru = "Алхимик Пестычинс: «Нашествие силитидов», возьмите «Путаница в джунглях» (Ун'Горо).",
                    en = "Alchemist Pestlezugg: March of the Silithid; take Bungle in the Jungle (Un'Goro)." } },
-        { accept = 4504, npc = 7876, at = { 1446, 51.57, 26.76 },
+        { id = "h53-q4504-accept", accept = 4504, npc = 7876, at = { 1446, 51.57, 26.76 },
           note = { ru = "Тран'рек: «Суперлипучка» (смола в Ун'Горо).", en = "Tran'rek: Super Sticky (tar in Un'Goro)." } },
-        { turnin = 2661, npc = 7564, at = { 1446, 51.81, 28.66 },
+        { id = "h53-q2661-turnin", turnin = 2661, npc = 7564, at = { 1446, 51.81, 28.66 },
           note = { ru = "Синь Гогельмогель: посылка. Его эликсир — по желанию.",
                    en = "Marin Noggenfogger: the delivery. His elixir quest is up to you." } },
         { id = "h-53-steamwheedle-port", turnin = 3520, npc = 8579, optional = true, at = { 1446, 66.99, 22.36 },
@@ -266,7 +266,7 @@ AdventureGuide.AddLibrarySegment({
                        .. "«Обезьяны Ун'Горо» и «Добыча Лар'корви».",
                    en = "From Gadgetzan west-south-west to the ramp down into Un'Goro Crater: Torwa Pathfinder at the "
                        .. "bottom - The Apes of Un'Goro and The Fare of Lar'korwi." } },
-        { complete = 4290, at = { 1449, 68.74, 56.71 },
+        { id = "h53-q4290-complete", complete = 4290, at = { 1449, 68.74, 56.71 },
           note = { ru = "На север: свежий труп жесткозуба (68.7,56.7) — возьмите кусок. По пути и вокруг равазавры "
                        .. "(48-51): бейте их — 8 белых когтей для Джес'римона (доберёте у самок Лар'корви, позже).",
                    en = "North: the fresh threshadon carcass (68.7,56.7) - take a piece. Ravasaurs (48-51) on the way and "
@@ -278,27 +278,27 @@ AdventureGuide.AddLibrarySegment({
                        .. "обходите.",
                    en = "North along the east side, then north-west to Marshal's Refuge (the gorilla caves come later, in "
                        .. "loop 1): Gryfe - learn the flight point. Devilsaurs (elite) roam the crater - avoid them." } },
-        { accept = 4284, npc = 9117, at = { 1449, 41.92, 2.70 },
+        { id = "h53-q4284-accept", accept = 4284, npc = 9117, at = { 1449, 41.92, 2.70 },
           note = { ru = "Джей Ди Колли в пещере на севере: «Кристаллы Силы».",
                    en = "J.D. Collie in the cave to the north: Crystals of Power." } },
-        { accept = 3881, npc = 9270, at = { 1449, 43.95, 7.14 },
+        { id = "h53-q3881-accept", accept = 3881, npc = 9270, at = { 1449, 43.95, 7.14 },
           note = { ru = "Виллиден Маршал: «Спасение экспедиции».", en = "Williden Marshal: Expedition Salvation." } },
-        { accept = 3883, npc = 9271, at = { 1449, 43.89, 7.24 },
+        { id = "h53-q3883-accept", accept = 3883, npc = 9271, at = { 1449, 43.89, 7.24 },
           note = { ru = "Холания Маршал: «Экология чужих».", en = "Hol'anyee Marshal: Alien Ecology." } },
-        { accept = 3882, npc = 9272, at = { 1449, 43.50, 7.42 },
+        { id = "h53-q3882-accept", accept = 3882, npc = 9272, at = { 1449, 43.50, 7.42 },
           note = { ru = "Искр Пустокоп: «Игра в кости».", en = "Spark Nilminer: Roll the Bones." } },
-        { accept = 4501, object = 174682, at = { 1449, 43.53, 8.44 },
+        { id = "h53-q4501-accept", accept = 4501, at = { 1449, 43.53, 8.44 },
           note = { ru = "Объявление «Осторожно, злой жутедактиль»: 10 жутедактилей и 15 бесноватых жутедактилей.",
                    en = "The sign: Beware of Pterrordax - 10 Pterrordax and 15 Frenzied Pterrordax." } },
-        { accept = 4492, npc = 9997, at = { 1449, 43.62, 8.50 },
+        { id = "h53-q4492-accept", accept = 4492, npc = 9997, at = { 1449, 43.62, 8.50 },
           note = { ru = "Муча Кусора: «Потерялся!» (Ринго на Вулкане Огненного Венца).",
                    en = "Spraggle Frock: Lost! (Ringo on Fire Plume Ridge)." } },
-        { accept = 4145, npc = 9118, at = { 1449, 45.54, 8.72 },
+        { id = "h53-q4145-accept", accept = 4145, npc = 9118, at = { 1449, 45.54, 8.72 },
           note = { ru = "Ларион: «Ларион и Майджин» (по 5 кровоцветов четырёх видов).",
                    en = "Larion: Larion and Muigin (5 bloodpetals of each of four kinds)." } },
-        { accept = 4503, npc = 9998, at = { 1449, 44.23, 11.59 },
+        { id = "h53-q4503-accept", accept = 4503, npc = 9998, at = { 1449, 44.23, 11.59 },
           note = { ru = "Шиззл: «Крылолет Шиззла».", en = "Shizzle: Shizzle's Flyer." } },
-        { accept = 4243, npc = 9618, at = { 1449, 46.38, 13.44 },
+        { id = "h53-q4243-accept", accept = 4243, npc = 9618, at = { 1449, 46.38, 13.44 },
           note = { ru = "Карна Сомнамбулер: «В поисках Чи-Та 3».", en = "Karna Remtravel: Chasing A-Me 01." } },
 
         ------------------------------------------------------------------
@@ -316,7 +316,7 @@ AdventureGuide.AddLibrarySegment({
                        .. "way: power crystals on the ground (7 of each colour; thickest in the east, finished by the lake "
                        .. "before the third Torwa visit) and Un'Goro Soil from the dirt piles (5, finished at the Gorishi "
                        .. "hive)." } },
-        { complete = 4289, at = { 1449, 66.09, 16.13 },
+        { id = "h53-q4289-complete", complete = 4289, at = { 1449, 66.09, 16.13 },
           note = { ru = "На восток к пещерам горилл (севернее пути кружат жутедактили, 50-58, 7-13: бейте их для "
                        .. "объявления, 10; добор — у улья Гориши): по 2 шкуры горилл, топотунов и рокотунов (50-53).",
                    en = "East to the gorilla caves (Pterrordax circle north of the way, 50-58, 7-13: kill them for the "
@@ -330,7 +330,7 @@ AdventureGuide.AddLibrarySegment({
                        .. "деметродоны тут же: бейте по пути — чешуя (Шиззлу) и кости (Искру).",
                    en = "South along the east side: Bloodpetal Lashers and Threshers (48-50) - 5 each. Young "
                        .. "Diemetradons right there: kill them on the way - scales (Shizzle) and bones (Spark)." } },
-        { complete = { [3881] = { 1 } }, object = 161526, at = { 1449, 68.54, 36.54 },
+        { id = "h53-q3881-complete", complete = { [3881] = { 1 } }, at = { 1449, 68.54, 36.54 },
           note = { ru = "Рядом: ящик с провизией (68.5,36.5) среди кровоцветов. Птенцы жутедактилей восточнее (77-81, "
                        .. "38-42) — тоже чешуя.",
                    en = "Nearby: the Crate of Foodstuffs (68.5,36.5) among the bloodpetals. Fledgling Pterrordax further "
@@ -343,17 +343,17 @@ AdventureGuide.AddLibrarySegment({
         -- 4300 is finished together with 4291 (accepted at Torwa 2): a separate "complete 4300" step would be done as
         -- soon as the claws killed on the way are in the bags and would forward (skip) the Marshal's Refuge flight point
         -- step
-        { complete = { 4291, 4300 }, at = { 1449, 64.92, 68.25 },
+        { id = "h53-q4291-complete", complete = { 4291, 4300 }, at = { 1449, 64.92, 68.25 },
           note = { ru = "Западнее: самки Лар'корви (49-50) — 2 половые железы. Равазавры и бегуны вокруг (48-50): "
                        .. "добейте когти.",
                    en = "West of him: Lar'korwi Mates (49-50) - 2 Ravasaur Pheromone Glands. Ravasaurs and Runners "
                        .. "around (48-50): finish the claws." } },
-        { id = "h-53-wrecked-raft-small", accept = 3844, object = 161505, at = { 1449, 63.02, 68.60 },
+        { id = "h-53-wrecked-raft-small", accept = 3844, at = { 1449, 63.02, 68.60 },
           note = { ru = "На берегу озера рядом: разбитый плот — «Тайна, покрытая мраком».",
                    en = "On the lake shore nearby: A Wrecked Raft - It's a Secret to Everybody." } },
-        { turnin = 3844, accept = 3845, object = 161504, at = { 1449, 63.11, 69.06 },
+        { id = "h53-q3844-turnin", turnin = 3844, accept = 3845, at = { 1449, 63.11, 69.06 },
           note = { ru = "Небольшая сумка рядом с плотом.", en = "The Small Pack next to the raft." } },
-        { complete = 3845, use = 11107, at = { 1449, 63.11, 69.06 },
+        { id = "h53-q3845-complete", complete = 3845, at = { 1449, 63.11, 69.06 },
           note = { ru = "Откройте сумку (компас, карта, ключ) — для Линкена в Укрытии Маршалла.",
                    en = "Open the pack (compass, map, key) - for Linken at Marshal's Refuge." } },
         { id = "h54-ungoro-crystals", complete = 4284, at = { 1449, 65.30, 73.30 },
@@ -373,20 +373,20 @@ AdventureGuide.AddLibrarySegment({
                        .. "85-93) — добейте 10 (с них и чешуя).",
                    en = "West to the Gorishi hive (south of the crater): Pterrordax (50-52) circle over its south edge "
                        .. "(43-58, 85-93) - finish 10 (scales from them too)." } },
-        { complete = 3883, use = 11132, at = { 1449, 48.69, 85.32 },
+        { id = "h53-q3883-complete", complete = 3883, at = { 1449, 48.69, 85.32 },
           note = { ru = "Улей Гориши: у инкубатория внутри соскоблите образец стены улья.",
                    en = "The Gorishi hive: scrape a Hive Wall Sample near the hatchery inside." } },
-        { complete = 4496, at = { 1449, 48.36, 81.56 },
+        { id = "h53-q4496-complete", complete = 4496, at = { 1449, 48.36, 81.56 },
           note = { ru = "Осы, рабочие и разорители Гориши (51-53) — ароматическая железа; горсти земли доберите из куч "
                        .. "земли вокруг улья (всего 5).",
                    en = "Gorishi Wasps, Workers and Reavers (51-53) - a Gorishi Scent Gland; finish the soil from the dirt "
                        .. "piles around the hive (5 in all)." } },
-        { complete = 3881, at = { 1449, 38.45, 66.06 },
+        { id = "h53-q3881-complete-2", complete = 3881, at = { 1449, 38.45, 66.06 },
           note = { ru = "На северо-запад: исследовательское оборудование (38.5,66.1). По пути деметродоны (51-52) — "
                        .. "чешуя и кости.",
                    en = "North-west: the Research Equipment (38.5,66.1). Diemetradons (51-52) on the way - scales and "
                        .. "bones." } },
-        { complete = 3882, at = { 1449, 33.29, 73.19 },
+        { id = "h53-q3882-complete", complete = 3882, at = { 1449, 33.29, 73.19 },
           note = { ru = "Юго-западнее кости динозавров лежат на земле (около 33,73) — доберите 8. Стегодоны здесь — "
                        .. "элита, не трогайте.",
                    en = "South-west, dinosaur bones lie on the ground (around 33,73) - finish the 8. The Stegodons here "
@@ -401,41 +401,41 @@ AdventureGuide.AddLibrarySegment({
                        .. "5); старые деметродоны тут же — добейте жутедактилей, чешую и кровоцветы.",
                    en = "North of the springs: Frenzied Pterrordax (51-54, 15 in all) and Bloodpetal Trappers (52-53, 5); "
                        .. "Elder Diemetradons right there - finish the pterrordax, the scales and the bloodpetals." } },
-        { complete = 974, use = 12472, at = { 1449, 49.69, 45.64 },
+        { id = "h53-q974-complete", complete = 974, at = { 1449, 49.69, 45.64 },
           note = { ru = "На восток на Вулкан Огненного Венца: термометр у горячих точек; самая горячая — 49.7,45.6.",
                    en = "East up Fire Plume Ridge: use the thermometer at the hot spots; the hottest is at 49.7,45.6." } },
         { id = "h-53-ringo", complete = 4492, turnin = 4492, accept = 4491, npc = 9999, at = { 1449, 51.90, 49.85 },
           note = { ru = "Ринго у подножия вулкана: «Дружеская помощь» (сопровождение).",
                    en = "Ringo at the foot of the ridge: A Little Help From My Friends (escort)." } },
-        { complete = 4491, use = 11804, at = { 1449, 43.62, 8.50 },
+        { id = "h53-q4491-complete", complete = 4491, at = { 1449, 43.62, 8.50 },
           note = { ru = "Ведите Ринго на север в Укрытие Маршалла; упал без сил — плесните на него из фляги Спрэггл.",
                    en = "Lead Ringo north to Marshal's Refuge; when he faints, use Spraggle's Canteen on him." } },
 
         ------------------------------------------------------------------
         -- Marshal's Refuge turn-ins (level 55)
         ------------------------------------------------------------------
-        { turnin = { 4491, 4501 }, npc = 9997, at = { 1449, 43.62, 8.50 },
+        { id = "h53-q4491-turnin", turnin = { 4491, 4501 }, npc = 9997, at = { 1449, 43.62, 8.50 },
           note = { ru = "Муча Кусора: Ринго и жутедактили.", en = "Spraggle Frock: Ringo and the pterrordax." } },
-        { accept = 3884, use = 11116, optional = true, at = { 1449, 43.95, 7.14 },
+        { id = "h53-q3884-accept", accept = 3884, optional = true, at = { 1449, 43.95, 7.14 },
           note = { ru = "Выпал изорванный дневник — возьмите «Дневник Вилидена».",
                    en = "Got A Mangled Journal (random drop) - start Williden's Journal." } },
-        { turnin = 3884, npc = 9270, optional = true, at = { 1449, 43.95, 7.14 },
+        { id = "h53-q3884-turnin", turnin = 3884, npc = 9270, optional = true, at = { 1449, 43.95, 7.14 },
           note = { ru = "Виллиден: дневник.", en = "Williden: the journal." } },
-        { turnin = 3881, npc = 9270, at = { 1449, 43.95, 7.14 },
+        { id = "h53-q3881-turnin", turnin = 3881, npc = 9270, at = { 1449, 43.95, 7.14 },
           note = { ru = "Виллиден Маршал: «Спасение экспедиции».", en = "Williden Marshal: Expedition Salvation." } },
-        { turnin = 3883, npc = 9271, at = { 1449, 43.89, 7.24 },
+        { id = "h53-q3883-turnin", turnin = 3883, npc = 9271, at = { 1449, 43.89, 7.24 },
           note = { ru = "Холания Маршал: образец стены улья.", en = "Hol'anyee Marshal: the hive wall sample." } },
-        { turnin = 3882, npc = 9272, at = { 1449, 43.50, 7.42 },
+        { id = "h53-q3882-turnin", turnin = 3882, npc = 9272, at = { 1449, 43.50, 7.42 },
           note = { ru = "Искр Пустокоп: кости.", en = "Spark Nilminer: the bones." } },
-        { turnin = 3845, accept = 3908, npc = 8737, at = { 1449, 44.66, 8.10 },
+        { id = "h53-q3845-turnin", turnin = 3845, accept = 3908, npc = 8737, at = { 1449, 44.66, 8.10 },
           note = { ru = "Линкен: вещи из сумки; возьмите продолжение (Донова в Зимних Ключах, позже).",
                    en = "Linken: the pack's contents; take the follow-up (Donova in Winterspring, later)." } },
-        { turnin = 4145, npc = 9118, at = { 1449, 45.54, 8.72 },
+        { id = "h53-q4145-turnin", turnin = 4145, npc = 9118, at = { 1449, 45.54, 8.72 },
           note = { ru = "Ларион: кровоцветы. Мастерскую Марвона (Кабестан) не берите.",
                    en = "Larion: the bloodpetals. Skip Marvon's Workshop (Ratchet)." } },
-        { turnin = 4503, npc = 9998, at = { 1449, 44.23, 11.59 },
+        { id = "h53-q4503-turnin", turnin = 4503, npc = 9998, at = { 1449, 44.23, 11.59 },
           note = { ru = "Шиззл: чешуя.", en = "Shizzle: the scales." } },
-        { turnin = 4284, accept = { 4285, 4287, 4288 }, npc = 9117, at = { 1449, 41.92, 2.70 },
+        { id = "h53-q4284-turnin", turnin = 4284, accept = { 4285, 4287, 4288 }, npc = 9117, at = { 1449, 41.92, 2.70 },
           note = { ru = "Джей Ди Колли: кристаллы; возьмите все три пилона (западный — в конце Ун'Горо, перед тропой в "
                        .. "Силитус).",
                    en = "J.D. Collie: the crystals; take all three pylons (the western one at the end of Un'Goro, before "
@@ -444,16 +444,16 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Un'Goro loop 3: north-east, east, Torwa (level 55)
         ------------------------------------------------------------------
-        { complete = 4285, at = { 1449, 56.52, 12.54 },
+        { id = "h53-q4285-complete", complete = 4285, at = { 1449, 56.52, 12.54 },
           note = { ru = "На восток: северный хрустальный пилон на уступе (56.5,12.5).",
                    en = "East: the Northern Crystal Pylon on the ledge (56.5,12.5)." } },
-        { complete = 4301, at = { 1449, 68.14, 12.56 },
+        { id = "h53-q4301-complete", complete = 4301, at = { 1449, 68.14, 12.56 },
           note = { ru = "Пещеры горилл: У'ча (55) в глубине пещеры — шкура.",
                    en = "Gorilla caves: U'cha (55) at the back of the cave - his pelt." } },
-        { complete = 4287, at = { 1449, 77.16, 49.98 },
+        { id = "h53-q4287-complete", complete = 4287, at = { 1449, 77.16, 49.98 },
           note = { ru = "Вдоль восточного края на юг: восточный хрустальный пилон.",
                    en = "South along the east side: the Eastern Crystal Pylon." } },
-        { complete = 4292, use = 11569, at = { 1449, 79.65, 49.83 },
+        { id = "h53-q4292-complete", complete = 4292, at = { 1449, 79.65, 49.83 },
           note = { ru = "Логово Лар'корви рядом: откройте мешочек Торвы, положите мясо на плоский камень, полейте его "
                        .. "смесью феромонов; убейте Лар'корви (56) — голова.",
                    en = "Lar'korwi's lair next to it: open Torwa's Pouch, put the meat on the flat rock and apply the "
@@ -462,19 +462,19 @@ AdventureGuide.AddLibrarySegment({
           note = { ru = "На юг к Торве: Лар'корви и У'ча.", en = "South to Torwa: Lar'korwi and U'cha." } },
         { id = "h55-hearth-gadgetzan", hearth = "Gadgetzan", at = { 1446, 52.51, 27.91 },
           note = { ru = "Камень возвращения в Прибамбасск.", en = "Hearth to Gadgetzan." } },
-        { turnin = 4496, npc = 5594, at = { 1446, 50.89, 26.96 },
+        { id = "h53-q4496-turnin", turnin = 4496, npc = 5594, at = { 1446, 50.89, 26.96 },
           note = { ru = "Пестычинс: железа и земля. Продолжение («Пешка берет королеву») не берите.",
                    en = "Pestlezugg: the gland and the soil. Skip the follow-up (Pawn Captures Queen)." } },
-        { turnin = 4504, npc = 7876, at = { 1446, 51.57, 26.76 },
+        { id = "h53-q4504-turnin", turnin = 4504, npc = 7876, at = { 1446, 51.57, 26.76 },
           note = { ru = "Тран'рек: смола.", en = "Tran'rek: the tar." } },
         { id = "h53-fly-marshal", fly = "Marshal's Refuge", npc = 10583, at = { 1449, 45.23, 5.83 },
           note = { ru = "Булкрек: летите в Укрытие Маршалла.", en = "Bulkrek: fly to Marshal's Refuge." } },
-        { turnin = 974, accept = 980, npc = 10302, at = { 1449, 30.93, 50.44 },
+        { id = "h53-q974-turnin", turnin = 974, accept = 980, npc = 10302, at = { 1449, 30.93, 50.44 },
           note = { ru = "На юго-запад к горячим источникам, Кракл: «Найти источник»; возьмите «Новые источники» (Донова в "
                        .. "Зимних Ключах, позже).",
                    en = "South-west to the hot springs, Krakle: Finding the Source; take The New Springs (Donova in "
                        .. "Winterspring, later)." } },
-        { complete = 4288, at = { 1449, 23.86, 59.19 },
+        { id = "h53-q4288-complete", complete = 4288, at = { 1449, 23.86, 59.19 },
           note = { ru = "Дальше на юго-запад вдоль западного края: западный хрустальный пилон (23.9,59.2).",
                    en = "Further south-west along the west side: the Western Crystal Pylon (23.9,59.2)." } },
         { id = "h-55-marshal-end", turnin = { 4285, 4287, 4288, 4321 }, accept = 4321, npc = 9117,
@@ -502,12 +502,12 @@ AdventureGuide.AddLibrarySegment({
         { id = "h-55-cenarionhold-arrive", fp = "Cenarion Hold", npc = 15178, at = { 1451, 48.68, 36.67 },
           note = { ru = "На запад в крепость Кенария: Рунк Покоритель Ветров — точка полёта.",
                    en = "West to Cenarion Hold: Runk Windtamer - learn the flight point." } },
-        { accept = 8280, npc = 15191, at = { 1451, 51.15, 38.29 },
+        { id = "h53-q8280-accept", accept = 8280, npc = 15191, at = { 1451, 51.15, 38.29 },
           note = { ru = "Призывательница ветров Гордый Рог: «Надежные поставки».",
                    en = "Windcaller Proudhorn: Securing the Supply Lines." } },
-        { accept = 8277, npc = 15189, at = { 1451, 51.61, 38.63 },
+        { id = "h53-q8277-accept", accept = 8277, npc = 15189, at = { 1451, 51.61, 38.63 },
           note = { ru = "Битисса Шаткобрус: «Смертельный яд».", en = "Beetix Ficklespragg: Deadly Desert Venom." } },
-        { accept = 8284, npc = 15183, at = { 1451, 49.67, 37.46 },
+        { id = "h53-q8284-accept", accept = 8284, npc = 15183, at = { 1451, 49.67, 37.46 },
           note = { ru = "Геолог Ехидная: «Сумеречная тайна».", en = "Geologist Larksbane: The Twilight Mystery." } },
         { id = "h-54-silithus-field-loop", complete = { 8277, 8280 }, at = { 1451, 58.43, 22.93 },
           note = { ru = "На северо-восток от крепости: камнехвостые скорпиды (жала), песчаные пауки-быстроноги (клыки) — "
@@ -525,17 +525,17 @@ AdventureGuide.AddLibrarySegment({
                    en = "Grind right here up to 54 + 74%: Scorpids 54-55, Skitterers and Strikers 55-56 - the densest "
                        .. "own-level mobs in Silithus. The other Silithus quests (mobs 56-59) go easier at this level, "
                        .. "and the level 55 gate at the end is then nearly free." } },
-        { complete = 8284, at = { 1451, 23.29, 12.11 },
+        { id = "h53-q8284-complete", complete = 8284, at = { 1451, 23.29, 12.11 },
           note = { ru = "Вдоль северного края на запад: 8 фрагментов Сумеречной таблички на земле (20-28, 8-22); вокруг "
                        .. "пустынные грохотуны (56-58).",
                    en = "West along the northern edge: 8 Twilight Tablet Fragments on the ground (20-28, 8-22); "
                        .. "Desert Rumblers (56-58) around." } },
-        { turnin = 8280, accept = 8281, npc = 15191, at = { 1451, 51.15, 38.29 },
+        { id = "h53-q8280-turnin", turnin = 8280, accept = 8281, npc = 15191, at = { 1451, 51.15, 38.29 },
           note = { ru = "Назад в крепость. Гордый Рог: «Обеспечение безопасности».",
                    en = "Back to the hold. Proudhorn: Stepping Up Security." } },
-        { turnin = 8277, accept = 8278, npc = 15189, at = { 1451, 51.61, 38.63 },
+        { id = "h53-q8277-turnin", turnin = 8277, accept = 8278, npc = 15189, at = { 1451, 51.61, 38.63 },
           note = { ru = "Битисса: «Последняя надежда Ноггла».", en = "Beetix: Noggle's Last Hope." } },
-        { turnin = 8284, accept = 8285, npc = 15183, at = { 1451, 49.67, 37.46 },
+        { id = "h53-q8284-turnin", turnin = 8284, accept = 8285, npc = 15183, at = { 1451, 49.67, 37.46 },
           note = { ru = "Ехидная: «Дезертир» (табличку — отшельнику Ортеллу).",
                    en = "Larksbane: The Deserter (the tablet goes to Hermit Ortell)." } },
         { id = "h-54-sandy-cookbook", complete = 8281, at = { 1451, 38.50, 56.20 },
@@ -546,7 +546,7 @@ AdventureGuide.AddLibrarySegment({
         { id = "h55-silithus-pincers", complete = { [8278] = { 2 } }, at = { 1451, 38.30, 56.90 },
           note = { ru = "Там же камнехвостые клешневики (56): 3 жала для «Последней надежды Ноггла».",
                    en = "Right there, Stonelash Pincers (56): 3 Pincer Stingers for Noggle's Last Hope." } },
-        { complete = 8278, at = { 1451, 38.93, 78.27 },
+        { id = "h53-q8278-complete", complete = 8278, at = { 1451, 38.93, 78.27 },
           note = { ru = "Дальше на юг: камнехвостые живодеры и скальные пауки-скакуны (57-59) — по 3 жала и клыка.",
                    en = "Further south: Stonelash Flayers and Rock Stalkers (57-59) - 3 stingers and 3 fangs." } },
         { id = "h-54-hermit-ortell", turnin = 8285, npc = 15194, at = { 1451, 67.19, 69.76 },
@@ -554,13 +554,13 @@ AdventureGuide.AddLibrarySegment({
                        .. "в лагерях Сумеречного Молота).",
                    en = "East to Hermit Ortell: the tablet. Skip The Twilight Lexicon (three level 60 keepers in "
                        .. "Twilight camps)." } },
-        { turnin = 8278, npc = 15189, at = { 1451, 51.61, 38.63 },
+        { id = "h53-q8278-turnin", turnin = 8278, npc = 15189, at = { 1451, 51.61, 38.63 },
           note = { ru = "Назад в крепость, Битисса.", en = "Back to the hold, Beetix." } },
-        { accept = 8282, npc = 15190, at = { 1451, 51.63, 38.50 },
+        { id = "h53-q8282-accept", accept = 8282, npc = 15190, at = { 1451, 51.63, 38.50 },
           note = { ru = "Ноггл Шаткобрус: «Потерянная сумка Ноггла».", en = "Noggle Ficklespragg: Noggle's Lost Satchel." } },
-        { turnin = 8281, npc = 15191, at = { 1451, 51.15, 38.29 },
+        { id = "h53-q8281-turnin", turnin = 8281, npc = 15191, at = { 1451, 51.15, 38.29 },
           note = { ru = "Гордый Рог.", en = "Proudhorn." } },
-        { complete = 8282, at = { 1451, 44.56, 91.38 },
+        { id = "h53-q8282-complete", complete = 8282, at = { 1451, 44.56, 91.38 },
           note = { ru = "Далеко на юг: сумка Ноггла на земле (44.6,91.4). Рядом бродит Смертехват (59, элитный "
                        .. "скорпид) — дождитесь, пока отойдёт.",
                    en = "Far south: Noggle's Satchel on the ground (44.6,91.4). Deathclasp (59, elite scorpid) "

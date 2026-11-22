@@ -101,19 +101,19 @@ AdventureGuide.AddLibrarySegment({
         { id = "h46-shimmering-flats", go = true, radius = 60, at = { 1441, 78.14, 77.12 },
           note = { ru = "На лифте вниз и на юго-восток через Мерцающую равнину к гоночной трассе.",
                    en = "Take the lift down and ride south-east across the Shimmering Flats to the Mirage Raceway." } },
-        { turnin = 1137, npc = 4454, at = { 1441, 78.06, 77.13 },
+        { id = "h46-q1137-turnin", turnin = 1137, npc = 4454, at = { 1441, 78.06, 77.13 },
           note = { ru = "Физзл: «Новости для Физзла» (от Мартека).", en = "Fizzle: News for Fizzle (from Martek)." } },
-        { accept = 1190, npc = 4630, at = { 1441, 80.18, 75.88 },
+        { id = "h46-q1190-accept", accept = 1190, npc = 4630, at = { 1441, 80.18, 75.88 },
           note = { ru = "Поззик: «Держать темп» - Замек отвлечёт Риззла, а вы украдёте его чертежи.",
                    en = "Pozzik: Keeping Pace - Zamek distracts Rizzle while you steal his plans." } },
-        { turnin = 1190, accept = 1194, object = 20805, at = { 1441, 77.21, 77.39 },
+        { id = "h46-q1190-turnin", turnin = 1190, accept = 1194, at = { 1441, 77.21, 77.39 },
           note = { ru = "Сначала поговорите с Замеком (79.8,77.0): примите и сдайте «Отвлекающий маневр Замека» - он "
                        .. "убегает устраивать взрыв, Риззл бежит за ним. Пока его нет - чертежи Риззла (77.2,77.4): "
                        .. "сдайте «Держать темп», возьмите «Чертежи Риззла».",
                    en = "Talk to Zamek first (79.8,77.0): accept and complete Zamek's Distraction - he runs off to set "
                        .. "off a blast and Rizzle chases him. While Rizzle is away - Rizzle's Unguarded Plans "
                        .. "(77.2,77.4): turn in Keeping Pace, take Rizzle's Schematics." } },
-        { turnin = 1194, npc = 4630, at = { 1441, 80.18, 75.88 },
+        { id = "h46-q1194-turnin", turnin = 1194, npc = 4630, at = { 1441, 80.18, 75.88 },
           note = { ru = "Поззик: образец индуриевой руды. Продолжение не берите.",
                    en = "Pozzik: the Sample of Indurium Ore. Skip the follow-up." } },
         { id = "h-46-gadgetzan-arrive", fp = "Gadgetzan", npc = 7824, at = { 1446, 51.60, 25.44 },
@@ -124,36 +124,36 @@ AdventureGuide.AddLibrarySegment({
         { id = "h46-gadgetzan-hearth", sethearth = "Gadgetzan", npc = 7733, at = { 1446, 52.51, 27.91 },
           note = { ru = "Хозяин таверны Ворчунелло: привяжите камень (вернётесь им с запада Танариса).",
                    en = "Innkeeper Fizzgrimble: bind the hearthstone (you hearth back from western Tanaris)." } },
-        { accept = 5863, npc = 11758, at = { 1446, 52.82, 27.40 },
+        { id = "h46-q5863-accept", accept = 5863, npc = 11758, at = { 1446, 52.82, 27.40 },
           note = { ru = "Анди Линн: «Поселение Песчаного Молота».", en = "Andi Lynn: The Dunemaul Compound." } },
-        { turnin = 243, accept = { 379, 1690 }, npc = 7407, at = { 1446, 52.46, 28.51 },
+        { id = "h46-q243-turnin", turnin = 243, accept = { 379, 1690 }, npc = 7407, at = { 1446, 52.46, 28.51 },
           note = { ru = "Главный инженер Чепухастер у водокачки: «Поход в пустыню»; «Утолить жажду» и «Расправа над "
                        .. "Скитальцами Пустыни».",
                    en = "Chief Engineer Bilgewhizzle at the water tower: Into the Field; Slake That Thirst and Wastewander "
                        .. "Justice." } },
-        { accept = 1707, npc = 7408, at = { 1446, 52.49, 28.45 },
+        { id = "h46-q1707-accept", accept = 1707, npc = 7408, at = { 1446, 52.49, 28.45 },
           note = { ru = "Оператор крана Тормозиллер рядом: «Награда за воду».",
                    en = "Spigot Operator Luglunket next to him: Water Pouch Bounty." } },
-        { accept = 2605, npc = 7564, at = { 1446, 51.81, 28.66 },
+        { id = "h46-q2605-accept", accept = 2605, npc = 7564, at = { 1446, 51.81, 28.66 },
           note = { ru = "Синь Гогельмогель: «Жаждущий гоблин».", en = "Marin Noggenfogger: The Thirsty Goblin." } },
-        { accept = { 2781, 2875 }, object = 150075, at = { 1446, 51.83, 27.04 },
+        { id = "h46-q2781-accept", accept = { 2781, 2875 }, at = { 1446, 51.83, 27.04 },
           note = { ru = "Плакат «Разыскивается»: Калиф Жало Скорпида и Андре Огнебородый.",
                    en = "Wanted Poster: Caliph Scorpidsting and Andre Firebeard." } },
-        { accept = 3362, npc = 7876, at = { 1446, 51.57, 26.76 },
+        { id = "h46-q3362-accept", accept = 3362, npc = 7876, at = { 1446, 51.57, 26.76 },
           note = { ru = "Тран'рек: «Долина Кактусов».", en = "Tran'rek: Thistleshrub Valley." } },
-        { accept = 992, npc = 7724, at = { 1446, 50.21, 27.48 },
+        { id = "h46-q992-accept", accept = 992, npc = 7724, at = { 1446, 50.21, 27.48 },
           note = { ru = "Старший геодезист Рудознатец у западных ворот: «Исследование воды».",
                    en = "Senior Surveyor Fizzledowser by the west gate: Gadgetzan Water Survey." } },
 
         ------------------------------------------------------------------
         -- Sandsorrow Watch and back (level 46)
         ------------------------------------------------------------------
-        { complete = 992, use = 8584, at = { 1446, 39.00, 29.00 },
+        { id = "h46-q992-complete", complete = 992, at = { 1446, 39.00, 29.00 },
           note = { ru = "На запад к Заставе Скорбных Песков: используйте нетронутое устройство у пруда. Тролли "
                        .. "Песчаной Бури к северу (Зул'Фаррак) — элита, к ним не подходите.",
                    en = "West to Sandsorrow Watch: use the Untapped Dowsing Widget at the pond. The Sandfury trolls to "
                        .. "the north (Zul'Farrak) are elite: keep away." } },
-        { turnin = 992, accept = 82, npc = 7724, at = { 1446, 50.21, 27.48 },
+        { id = "h46-q992-turnin", turnin = 992, accept = 82, npc = 7724, at = { 1446, 50.21, 27.48 },
           note = { ru = "Рудознатец: «Исследование Ядовитого улья» (улей — в конце большой западной петли).",
                    en = "Fizzledowser: Noxious Lair Investigation (the lair ends the big western loop)." } },
 
@@ -173,56 +173,56 @@ AdventureGuide.AddLibrarySegment({
         { id = "h-46-steamwheedle-port", turnin = 2872, accept = 2873, npc = 7881, at = { 1446, 67.11, 23.98 },
           note = { ru = "На северо-восток в Порт Картеля: Столи — «Долг Столи», «Посылка Столи».",
                    en = "North-east to Steamwheedle Port: Stoley - Stoley's Debt, Stoley's Shipment." } },
-        { accept = 8366, npc = 7882, at = { 1446, 67.06, 23.89 },
+        { id = "h46-q8366-accept", accept = 8366, npc = 7882, at = { 1446, 67.06, 23.89 },
           note = { ru = "Начальник отдела безопасности Чепухастер: «Покажи этим пиратам».",
                    en = "Security Chief Bilgewhizzle: Southsea Shakedown." } },
-        { accept = 3520, npc = 8579, at = { 1446, 66.99, 22.36 },
+        { id = "h46-q3520-accept", accept = 3520, npc = 8579, at = { 1446, 66.99, 22.36 },
           note = { ru = "Йе'кинья: «Духи крикунов» — это в Фераласе, сдача при следующем визите в Танарис.",
                    en = "Yeh'kinya: Screecher Spirits - done in Feralas, turned in on the next Tanaris visit." } },
-        { accept = 8365, npc = 15165, at = { 1446, 66.56, 22.27 },
+        { id = "h46-q8365-accept", accept = 8365, npc = 15165, at = { 1446, 66.56, 22.27 },
           note = { ru = "Отти Кутюри: «Пиратские шляпы».", en = "Haughty Modiste: Pirate Hats Ahoy!" } },
-        { complete = { 8366, 8365, 2873, 2875 }, at = { 1446, 73.70, 46.40 },
+        { id = "h46-q8366-complete", complete = { 8366, 8365, 2873, 2875 }, at = { 1446, 73.70, 46.40 },
           note = { ru = "Вдоль берега на юг в бухту пиратов Южных морей: по 10 пиратов, флибустьеров, "
                        .. "рабочих, висельников (44-45) и 20 шляп; краденый груз — ящики на земле (72,47); Андре "
                        .. "Огнебородый — в бухте (73,47).",
                    en = "South along the coast to Lost Rigger Cove: 10 of each Southsea Pirate, Freebooter, Dock Worker, "
                        .. "Swashbuckler (44-45) and 20 hats; the Stolen Cargo crates lie on the ground (72,47); Andre "
                        .. "Firebeard is in the cove (73,47)." } },
-        { collect = { [220346] = 1 }, object = 441248, at = { 1446, 72.60, 47.80 },
+        { id = "h46-collect-i220346", collect = { [220346] = 1 }, at = { 1446, 72.60, 47.80 },
           note = { ru = "В бухте же (72.6,47.8) лежит книга «Легенды о волнопевах» — заберите её (это контейнер: задание "
                        .. "у книги не берётся). Задание даст и сразу примет Оуэн Тэдд в Подгороде, когда книга в сумках "
                        .. "(следующий сегмент; новое задание Forever, опыт неизвестен).",
                    en = "In the cove (72.6,47.8) lies the book Legends of the Tidesages - loot it (a container: the quest "
                        .. "is not offered at the book). Owen Thadd in Undercity offers and takes the quest when the book "
                        .. "is in your bags (next segment; a Forever-new quest, XP unknown)." } },
-        { turnin = 2873, npc = 7881, at = { 1446, 67.11, 23.98 },
+        { id = "h46-q2873-turnin", turnin = 2873, npc = 7881, at = { 1446, 67.11, 23.98 },
           note = { ru = "Вдоль берега обратно на север в Порт Картеля: Столи. «Доставку МакКинли» не берите (ведёт в "
                        .. "Пиратскую Бухту).",
                    en = "Back north along the coast to Steamwheedle Port: Stoley. Skip Deliver to MacKinley (it leads "
                        .. "to Booty Bay)." } },
-        { accept = 2876, use = 9250, optional = true, at = { 1446, 67.06, 23.89 },
+        { id = "h46-q2876-accept", accept = 2876, optional = true, at = { 1446, 67.06, 23.89 },
           note = { ru = "По желанию: с пиратов выпал «Пиратский сундучок» с «Корабельным расписанием» — кликните "
                        .. "расписание.",
                    en = "Optional: a pirate dropped a Pirate's Footlocker with a Ship Schedule - right-click the "
                        .. "schedule." } },
-        { turnin = 2876, npc = 7882, optional = true, at = { 1446, 67.06, 23.89 },
+        { id = "h46-q2876-turnin", turnin = 2876, npc = 7882, optional = true, at = { 1446, 67.06, 23.89 },
           note = { ru = "По желанию: «Корабельное расписание» — начальнику Чепухастеру.",
                    en = "Optional: Ship Schedules - to Security Chief Bilgewhizzle." } },
-        { turnin = { 2875, 8366 }, npc = 7882, at = { 1446, 67.06, 23.89 },
+        { id = "h46-q2875-turnin", turnin = { 2875, 8366 }, npc = 7882, at = { 1446, 67.06, 23.89 },
           note = { ru = "Начальник Чепухастер.", en = "Security Chief Bilgewhizzle." } },
-        { turnin = 8365, npc = 15165, at = { 1446, 66.56, 22.27 },
+        { id = "h46-q8365-turnin", turnin = 8365, npc = 15165, at = { 1446, 66.56, 22.27 },
           note = { ru = "Отти Кутюри.", en = "Haughty Modiste." } },
 
         ------------------------------------------------------------------
         -- Gadgetzan, second visit (level 47)
         ------------------------------------------------------------------
-        { turnin = { 1690, 379 }, accept = 1691, npc = 7407, at = { 1446, 52.46, 28.51 },
+        { id = "h46-q1690-turnin", turnin = { 1690, 379 }, accept = 1691, npc = 7407, at = { 1446, 52.46, 28.51 },
           note = { ru = "Прибамбасск, Чепухастер: «Ещё одна расправа над Скитальцами Пустыни» (южный лагерь, там же "
                        .. "Калиф).",
                    en = "Gadgetzan, Bilgewhizzle: More Wastewander Justice (the southern camp, where Caliph is too)." } },
-        { turnin = 1707, npc = 7408, at = { 1446, 52.49, 28.45 },
+        { id = "h46-q1707-turnin", turnin = 1707, npc = 7408, at = { 1446, 52.49, 28.45 },
           note = { ru = "Тормозиллер.", en = "Luglunket." } },
-        { accept = 654, use = 8524, at = { 1446, 52.46, 28.51 },
+        { id = "h46-q654-accept", accept = 654, at = { 1446, 52.46, 28.51 },
           note = { ru = "Кликните «Источник питания, модель 4711-ФТЗ» (награда «Утолить жажду»): «Полевые испытания в "
                        .. "Танарисе». Таймер 2 ч — хватит на западную петлю. Уже за воротами василиски, гиены и скорпиды "
                        .. "роняют непроверенные препараты — кликайте каждый (нужно по 8 приемлемых), доберёте к северу "
@@ -235,7 +235,7 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Big loop: Waterspring Field -> Gahz'ridian -> Dunemaul -> Thistleshrub -> Noxious Lair (level 47)
         ------------------------------------------------------------------
-        { complete = { 1691, 2781 }, at = { 1446, 62.09, 37.89 },
+        { id = "h46-q1691-complete", complete = { 1691, 2781 }, at = { 1446, 62.09, 37.89 },
           note = { ru = "Южный лагерь Скитальцев: 8 разбойников, 6 убийц, 10 тёмных магов (41-45) и Калиф Жало Скорпида "
                        .. "(46) в центре лагеря. По пути и дальше по петле бейте василисков, гиен и скорпидов на "
                        .. "препараты.",
@@ -247,17 +247,17 @@ AdventureGuide.AddLibrarySegment({
                        .. "«Обнаружитель газ'риллия».",
                    en = "South-west to Marvon Rivetseeker: Gahz'ridian. Put on the Gahz'ridian Detector helmet he gives "
                        .. "you." } },
-        { complete = 3161, at = { 1446, 46.75, 54.10 },
+        { id = "h46-q3161-complete", complete = 3161, at = { 1446, 46.75, 54.10 },
           note = { ru = "Газ'ридиан к юго-западу: 30 украшений (шлем показывает их на мини-карте); гиен и василисков "
                        .. "здесь же бейте на препараты.",
                    en = "Gahz'ridian to the south-west: 30 ornaments (the helmet shows them on the minimap); the hyenas "
                        .. "and basilisks here give samples." } },
-        { complete = 5863, at = { 1446, 39.98, 55.63 },
+        { id = "h46-q5863-complete", complete = 5863, at = { 1446, 39.98, 55.63 },
           note = { ru = "Поселение Песчаного Молота: 10 громил и 10 головорезов (46-48) и Гор'марок Опустошитель (49, "
                        .. "41.5,57.8).",
                    en = "Dunemaul Compound: 10 Brutes and 10 Enforcers (46-48) and Gor'marok the Ravager (49, "
                        .. "41.5,57.8)." } },
-        { complete = { 2605, 3362 }, at = { 1446, 29.29, 65.70 },
+        { id = "h46-q2605-complete", complete = { 2605, 3362 }, at = { 1446, 29.29, 65.70 },
           note = { ru = "Далеко на юго-запад, долина Кактусов: 8 бугристых шипошкуров и 8 корнеплетов (48-50); "
                        .. "насыщенная влагой железа — с собирателей росы (47-48).",
                    en = "Far south-west, Thistleshrub Valley: 8 Gnarled Thistleshrubs and 8 Rootshapers (48-50); the "
@@ -269,7 +269,7 @@ AdventureGuide.AddLibrarySegment({
                    en = "North of Thistleshrub Valley: Glasshide Petrifiers, Rabid Blisterpaws and Scorpid Dunestalkers "
                        .. "(46-49) - the last ones before the hearth. Finish 8 acceptable samples of each kind "
                        .. "(right-click the untested ones)." } },
-        { complete = 82, at = { 1446, 33.58, 44.23 },
+        { id = "h46-q82-complete", complete = 82, at = { 1446, 33.58, 44.23 },
           note = { ru = "На север к Ядовитому улью: 5 частей тел насекомых с силитидов Сентипаар у входа (47-50).",
                    en = "North to the Noxious Lair: 5 Centipaar Insect Parts from the silithids outside the hive "
                        .. "(47-50)." } },
@@ -279,32 +279,32 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Gadgetzan, third visit (level 47-48)
         ------------------------------------------------------------------
-        { turnin = { 1691, 654, 2781 }, accept = 864, npc = 7407, at = { 1446, 52.46, 28.51 },
+        { id = "h46-q1691-turnin", turnin = { 1691, 654, 2781 }, accept = 864, npc = 7407, at = { 1446, 52.46, 28.51 },
           note = { ru = "Чепухастер (и голова Калифа): «Возвращение к аптекарю Зинг» (Подгород, следующий сегмент).",
                    en = "Bilgewhizzle (and Caliph's head): Return to Apothecary Zinge (Undercity, next segment)." } },
-        { turnin = 5863, npc = 11758, at = { 1446, 52.82, 27.40 },
+        { id = "h46-q5863-turnin", turnin = 5863, npc = 11758, at = { 1446, 52.82, 27.40 },
           note = { ru = "Анди Линн.", en = "Andi Lynn." } },
-        { turnin = 2605, accept = 2606, npc = 7564, at = { 1446, 51.81, 28.66 },
+        { id = "h46-q2605-turnin", turnin = 2605, accept = 2606, npc = 7564, at = { 1446, 51.81, 28.66 },
           note = { ru = "Гогельмогель: «Хороший вкус».", en = "Noggenfogger: In Good Taste." } },
-        { turnin = 3362, npc = 7876, at = { 1446, 51.57, 26.76 },
+        { id = "h46-q3362-turnin", turnin = 3362, npc = 7876, at = { 1446, 51.57, 26.76 },
           note = { ru = "Тран'рек.", en = "Tran'rek." } },
-        { turnin = 2606, accept = 2641, npc = 7583, at = { 1446, 51.06, 26.87 },
+        { id = "h46-q2606-turnin", turnin = 2606, accept = 2641, npc = 7583, at = { 1446, 51.06, 26.87 },
           note = { ru = "Поливалка: «Маленький секрет Поливалки» (фиалковый траган — во Внутренних землях, следующий "
                        .. "сегмент).",
                    en = "Sprinkle: Sprinkle's Secret Ingredient (the Violet Tragan grows in the Hinterlands, next "
                        .. "segment)." } },
-        { turnin = 82, npc = 5594, at = { 1446, 50.89, 26.96 },
+        { id = "h46-q82-turnin", turnin = 82, npc = 5594, at = { 1446, 50.89, 26.96 },
           note = { ru = "Алхимик Пестычинс: части насекомых.", en = "Alchemist Pestlezugg: the insect parts." } },
-        { accept = 10, npc = 7724, at = { 1446, 50.21, 27.48 },
+        { id = "h46-q10-accept", accept = 10, npc = 7724, at = { 1446, 50.21, 27.48 },
           note = { ru = "Рудознатец: «Спасение Холстомера».",
                    en = "Fizzledowser: The Scrimshank Redemption." } },
 
         ------------------------------------------------------------------
         -- South: Marvon, Hazzali hive, OOX-17/TN (level 48)
         ------------------------------------------------------------------
-        { turnin = 3161, npc = 7771, at = { 1446, 52.71, 45.92 },
+        { id = "h46-q3161-turnin", turnin = 3161, npc = 7771, at = { 1446, 52.71, 45.92 },
           note = { ru = "На юг к Марвону: 30 украшений.", en = "South to Marvon: the 30 ornaments." } },
-        { complete = 10, object = 144053, at = { 1446, 55.96, 71.17 },
+        { id = "h46-q10-complete", complete = 10, at = { 1446, 55.96, 71.17 },
           note = { ru = "Дальше на юг в улей Хаззали: обозревательное устройство Холстомера (56,71) среди ос (47-50).",
                    en = "On south into the Hazzali hive: Scrimshank's Surveying Gear (56,71) among the wasps (47-50)." } },
         -- level-grind: 29 / 28 kills in the normal run (druid / paladin), INFO up to 30 kills (no `ok`: a route that
@@ -315,7 +315,7 @@ AdventureGuide.AddLibrarySegment({
                    en = "Optional (no Zul'Farrak): if you are short of 47, top up on the Hazzali wasps (47-50, the densest "
                        .. "camp nearby). Do not grind more here: the main grind is at the Feralas harpies at the end of the "
                        .. "segment." } },
-        { accept = 351, use = 8623, optional = true, at = { 1446, 60.23, 64.72 },
+        { id = "h46-q351-accept", accept = 351, optional = true, at = { 1446, 60.23, 64.72 },
           note = { ru = "По желанию: с мобов Танариса выпал аварийный маяк КПХ-17/TN — кликните его.",
                    en = "Optional: an OOX-17/TN Distress Beacon dropped from a Tanaris mob - right-click it." } },
         { id = "h-46-homing-robot-oox", turnin = 351, npc = 7784, optional = true, at = { 1446, 60.23, 64.72 },
@@ -325,9 +325,9 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Gadgetzan, last visit (level 48)
         ------------------------------------------------------------------
-        { turnin = 10, accept = 110, npc = 7724, at = { 1446, 50.21, 27.48 },
+        { id = "h46-q10-turnin", turnin = 10, accept = 110, npc = 7724, at = { 1446, 50.21, 27.48 },
           note = { ru = "Обратно в Прибамбасск: Рудознатец.", en = "Back to Gadgetzan: Fizzledowser." } },
-        { turnin = 110, accept = 113, npc = 5594, at = { 1446, 50.89, 26.96 },
+        { id = "h46-q110-turnin", turnin = 110, accept = 113, npc = 5594, at = { 1446, 50.89, 26.96 },
           note = { ru = "Пестычинс.", en = "Pestlezugg." } },
         -- Optional group content: Zul'Farrak (44-54), quests of Gadgetzan.
         { id = "h48-zf-divino", accept = 2768, npc = 7407, optional = true, at = { 1446, 52.46, 28.51 },
@@ -335,20 +335,20 @@ AdventureGuide.AddLibrarySegment({
                        .. "Без группы — сразу к Рудознатцу (эти шаги пропустятся сами).",
                    en = "Optional, with a group - Zul'Farrak (entrance 38.7,20.1): Bilgewhizzle - Divino-matic Rod. No "
                        .. "group: go straight on to Fizzledowser (these steps skip themselves)." } },
-        { accept = 3042, npc = 7804, optional = true, at = { 1446, 51.41, 28.75 },
+        { id = "h46-q3042-accept", accept = 3042, npc = 7804, optional = true, at = { 1446, 51.41, 28.75 },
           note = { ru = "Трентон Молот Света: «Троллье месиво».", en = "Trenton Lighthammer: Troll Temper." } },
-        { accept = 2865, npc = 7876, optional = true, at = { 1446, 51.57, 26.76 },
+        { id = "h46-q2865-accept", accept = 2865, npc = 7876, optional = true, at = { 1446, 51.57, 26.76 },
           note = { ru = "Тран'рек: «Панцири скарабеев».", en = "Tran'rek: Scarab Shells." } },
-        { complete = { 2768, 3042, 2865 }, optional = true, at = { 1446, 38.70, 20.10 },
+        { id = "h46-q2768-complete", complete = { 2768, 3042, 2865 }, optional = true, at = { 1446, 38.70, 20.10 },
           note = { ru = "Зул'Фаррак: стержень у сержанта Блая (после боя на лестнице), 20 «Тролльего месива» с троллей, 5 "
                        .. "нерасколотых панцирей со скарабеев.",
                    en = "Zul'Farrak: the rod from Sergeant Bly (after the stairs event), 20 Troll Temper from the "
                        .. "trolls, 5 Uncracked Scarab Shells from the scarabs." } },
-        { turnin = 2768, npc = 7407, optional = true, at = { 1446, 52.46, 28.51 },
+        { id = "h46-q2768-turnin", turnin = 2768, npc = 7407, optional = true, at = { 1446, 52.46, 28.51 },
           note = { ru = "Чепухастер.", en = "Bilgewhizzle." } },
-        { turnin = 3042, npc = 7804, optional = true, at = { 1446, 51.41, 28.75 },
+        { id = "h46-q3042-turnin", turnin = 3042, npc = 7804, optional = true, at = { 1446, 51.41, 28.75 },
           note = { ru = "Трентон Молот Света.", en = "Trenton Lighthammer." } },
-        { turnin = 2865, npc = 7876, optional = true, at = { 1446, 51.57, 26.76 },
+        { id = "h46-q2865-turnin", turnin = 2865, npc = 7876, optional = true, at = { 1446, 51.57, 26.76 },
           note = { ru = "Тран'рек.", en = "Tran'rek." } },
         { id = "h-48-gadgetzan-end", turnin = 113, accept = 32, npc = 7724, at = { 1446, 50.21, 27.48 },
           note = { ru = "Рудознатец: «Восхождение силитидов» (Оргриммар, следующий сегмент).",
@@ -371,24 +371,24 @@ AdventureGuide.AddLibrarySegment({
                    en = "Camp Mojache: Shyn - learn the flight point." } },
         { id = "h48-mojache-hearth", sethearth = "Camp Mojache", npc = 7737, at = { 1444, 74.80, 45.18 },
           note = { ru = "Хозяйка таверны Греула: привяжите камень.", en = "Innkeeper Greul: bind the hearthstone." } },
-        { accept = 2987, npc = 8021, at = { 1444, 75.70, 44.31 },
+        { id = "h46-q2987-accept", accept = 2987, npc = 8021, at = { 1444, 75.70, 44.31 },
           note = { ru = "Орвин Гиззмик: «Кобальт Гордунни».", en = "Orwin Gizzmick: Gordunni Cobalt." } },
-        { accept = 2975, npc = 7777, at = { 1444, 75.80, 43.58 },
+        { id = "h46-q2975-accept", accept = 2975, npc = 7777, at = { 1444, 75.80, 43.58 },
           note = { ru = "Рока Орхан: «Огры Фераласа».", en = "Rok Orhan: The Ogres of Feralas." } },
         { id = "h48-mojache-3063", accept = 3063, npc = 7776, at = { 1444, 76.18, 43.83 },
           note = { ru = "Тало Терновое Копыто рядом: «Месть стае Студеных Ключей» (гарпии на северо-западе - в конце "
                        .. "Фераласа).",
                    en = "Talo Thornhoof next to him: Vengeance on the Northspring (the harpies in the north-west - at the "
                        .. "end of Feralas)." } },
-        { accept = 3062, npc = 7776, optional = true, at = { 1444, 76.18, 43.83 },
+        { id = "h46-q3062-accept", accept = 3062, npc = 7776, optional = true, at = { 1444, 76.18, 43.83 },
           note = { ru = "По желанию: «Тёмное сердце» — Эдана Коготь Ненависти элитная (50), соло только уверенно.",
                    en = "Optional: Dark Heart - Edana Hatetalon is an ELITE 50: solo only if you are confident." } },
-        { accept = 2973, npc = 4544, at = { 1444, 75.94, 42.74 },
+        { id = "h46-q2973-accept", accept = 2973, npc = 4544, at = { 1444, 75.94, 42.74 },
           note = { ru = "Криг Головоруб: «Новый сверкающий плащ».", en = "Krueg Skullsplitter: A New Cloak's Sheen." } },
-        { accept = 2862, npc = 7875, at = { 1444, 74.91, 42.46 },
+        { id = "h46-q2862-accept", accept = 2862, npc = 7875, at = { 1444, 74.91, 42.46 },
           note = { ru = "Хадокен Быстрый Странник: «Война с племенем Древолапов».",
                    en = "Hadoken Swiftstrider: War on the Woodpaw." } },
-        { accept = 2822, npc = 7854, at = { 1444, 74.43, 42.91 },
+        { id = "h46-q2822-accept", accept = 2822, npc = 7854, at = { 1444, 74.43, 42.91 },
           note = { ru = "Джангор Быстрый Странник: «Знак качества» (шкуры — позже, в Долине Свирепого Утеса).",
                    en = "Jangdor Swiftstrider: The Mark of Quality (the hides come later, Feral Scar Vale)." } },
         { id = "h48-mojache-3121", accept = 3121, npc = 8115, at = { 1444, 74.42, 43.36 },
@@ -403,14 +403,14 @@ AdventureGuide.AddLibrarySegment({
         { id = "h-47-feralas-field-loop", complete = 2973, at = { 1444, 67.49, 47.28 },
           note = { ru = "К западу от лагеря: 10 радужных крыльев с летучих хамелеонов (43-45).",
                    en = "West of the camp: 10 Iridescent Sprite Darter Wings (43-45)." } },
-        { complete = 2862, at = { 1444, 72.55, 37.72 },
+        { id = "h46-q2862-complete", complete = 2862, at = { 1444, 72.55, 37.72 },
           note = { ru = "На север, лагерь Древолапов: 10 грив (40-42).",
                    en = "North to the Woodpaw camp: 10 Woodpaw Gnoll Manes (40-42)." } },
-        { accept = 2978, use = 9370, at = { 1444, 75.13, 29.73 },
+        { id = "h46-q2978-accept", accept = 2978, at = { 1444, 75.13, 29.73 },
           note = { ru = "Лагерь Гордунни на северо-востоке: поднимите свиток Гордунни с земли и кликните его.",
                    en = "Gordunni Outpost to the north-east: pick up a Gordunni Scroll from the ground and right-click "
                        .. "it." } },
-        { complete = { 2975, 2987 }, at = { 1444, 76.39, 31.20 },
+        { id = "h46-q2975-complete", complete = { 2975, 2987 }, at = { 1444, 76.39, 31.20 },
           note = { ru = "10 огров, 10 огров-магов, 5 громил (40-43); 12 кобальта из куч земли (77,33).",
                    en = "10 Ogres, 10 Ogre Mages, 5 Brutes (40-43); 12 Gordunni Cobalt from the dirt mounds (77,33)." } },
 
@@ -431,10 +431,10 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Feralas loop 2: Grimtotem Compound, Woodpaw south camp (level 48)
         ------------------------------------------------------------------
-        { complete = 2974, at = { 1444, 67.85, 42.42 },
+        { id = "h46-q2974-complete", complete = 2974, at = { 1444, 67.85, 42.42 },
           note = { ru = "Лагерь Зловещего Тотема к западу: 20 рогов (41-44).",
                    en = "Grimtotem Compound to the west: 20 Grimtotem Horns (41-44)." } },
-        { complete = 2863, at = { 1444, 69.74, 54.54 },
+        { id = "h46-q2863-complete", complete = 2863, at = { 1444, 69.74, 54.54 },
           note = { ru = "На юг к лагерям Древолапов: 5 вожаков стаи (43-44).",
                    en = "South to the Woodpaw camps: 5 Woodpaw Alphas (43-44)." } },
         { id = "h47-mojache-2863", turnin = 2863, accept = 2902, npc = 7875, at = { 1444, 74.91, 42.46 },
@@ -446,40 +446,40 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Feralas loop 3: battle map, Zukk'ash hive, Gordunni south, Feral Scar Vale (level 48-49)
         ------------------------------------------------------------------
-        { id = "h-47-woodpaw-battle-map", turnin = 2902, accept = 2903, object = 142195, at = { 1444, 71.63, 55.92 },
+        { id = "h-47-woodpaw-battle-map", turnin = 2902, accept = 2903, at = { 1444, 71.63, 55.92 },
           note = { ru = "Тактическая карта Древолапов в южном лагере: «Планы битвы».",
                    en = "Woodpaw Battle Map in the southern camp: The Battle Plans." } },
         { id = "h47-mojache-2903", turnin = 2903, accept = { 7730, 7731 }, npc = 7875, at = { 1444, 74.91, 42.46 },
           note = { ru = "Хадокен: «Вторжение улья Цуккаш» и «Жалохвост».",
                    en = "Hadoken: Zukk'ash Infestation and Stinglasher." } },
-        { complete = { 7730, 7731 }, at = { 1444, 75.44, 63.15 },
+        { id = "h46-q7730-complete", complete = { 7730, 7731 }, at = { 1444, 75.44, 63.15 },
           note = { ru = "На юг в Гудящую Бездну: 20 панцирей Цуккаш (44-46); Жалохвост (47) — у северного входа "
                        .. "(75.6,60.9).",
                    en = "South to the Zukk'ash hive: 20 Zukk'ash Carapaces (44-46); Stinglasher (47) is by the north "
                        .. "entrance (75.6,60.9)." } },
-        { complete = { 2980, 2979 }, at = { 1444, 60.32, 65.51 },
+        { id = "h46-q2980-complete", complete = { 2980, 2979 }, at = { 1444, 60.32, 65.51 },
           note = { ru = "На запад к лагерю Гордунни: 10 шаманов и 10 чернокнижников (юг лагеря), 5 извергов (север); "
                        .. "сфера — с магов-лордов (45-46, юг). Над лагерем уже летают дольные крикуны (для «Духов "
                        .. "крикунов», шаг ниже) - можно начать здесь.",
                    en = "West to the Gordunni camp: 10 Shamans and 10 Warlocks (south end), 5 Maulers (north end); the "
                        .. "Gordunni Orb drops from the Mage-Lords (45-46, south). Vale Screechers already fly over the "
                        .. "camp (Screecher Spirits, next step) - you can start here." } },
-        { id = "h48-screecher-spirits", complete = 3520, use = 10699, at = { 1444, 57.50, 57.00 },
+        { id = "h48-screecher-spirits", complete = 3520, at = { 1444, 57.50, 57.00 },
           note = { ru = "На северо-запад к Долине Свирепого Утеса: дольные крикуны летают между лагерем Гордунни и "
                        .. "долиной (57,55 - 60,62). Убейте крикуна, используйте колючку Йе'кинья на трупе и кликните "
                        .. "духа — 3 раза.",
                    en = "North-west towards Feral Scar Vale: Vale Screechers fly between the Gordunni camp and the vale "
                        .. "(57,55 - 60,62). Kill a screecher, use Yeh'kinya's Bramble on the corpse and click the spirit - "
                        .. "3 times." } },
-        { complete = 2822, at = { 1444, 52.96, 58.04 },
+        { id = "h46-q2822-complete", complete = 2822, at = { 1444, 52.96, 58.04 },
           note = { ru = "Долина Свирепого Утеса: 10 толстых шкур йети (43-46).",
                    en = "Feral Scar Vale: 10 Thick Yeti Hides (43-46)." } },
         -- The OOX-22/FE steps after the hides: the yetis stand on the way to the robot's cave, so the hides are
         -- often done before it, and an optional step before the 2822 step would then be fast-forwarded.
-        { accept = 2766, use = 8705, optional = true, at = { 1444, 53.35, 55.70 },
+        { id = "h46-q2766-accept", accept = 2766, optional = true, at = { 1444, 53.35, 55.70 },
           note = { ru = "По желанию: выпал аварийный маяк OOX-22/FE — кликните его.",
                    en = "Optional: an OOX-22/FE Distress Beacon dropped - right-click it." } },
-        { turnin = 2766, npc = 7807, optional = true, at = { 1444, 53.35, 55.70 },
+        { id = "h46-q2766-turnin", turnin = 2766, npc = 7807, optional = true, at = { 1444, 53.35, 55.70 },
           note = { ru = "Робот OOX-22/FE в пещере у Долины Свирепого Утеса, по пути обратно в лагерь. "
                        .. "Сопровождение не берите.",
                    en = "Homing Robot OOX-22/FE in the cave by Feral Scar Vale, on the way back to camp. Skip the "
@@ -499,7 +499,7 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Feralas loop 5: Rage Scar Hold, Zorbin, Northspring harpies (level 49-50)
         ------------------------------------------------------------------
-        { complete = 7734, at = { 1444, 53.95, 32.11 },
+        { id = "h46-q7734-complete", complete = 7734, at = { 1444, 53.95, 32.11 },
           note = { ru = "На северо-запад к пещере Бешеного оврага: 10 шкур йети (46-49).",
                    en = "North-west to Rage Scar Hold: 10 Rage Scar Yeti Hides (46-49)." } },
         { id = "h-47-zorbin-fandazzle", accept = { 7003, 7721 }, npc = 14637, at = { 1444, 44.81, 43.42 },
@@ -507,14 +507,14 @@ AdventureGuide.AddLibrarySegment({
                        .. "для уменьшения».",
                    en = "South-west to the Forgotten Coast pier: Zorbin Fandazzle - Zapped Giants and Fuel for the "
                        .. "Zapping." } },
-        { complete = { 7003, 7721 }, use = 18904, at = { 1444, 46.38, 52.18 },
+        { id = "h46-q7003-complete", complete = { 7003, 7721 }, at = { 1444, 46.38, 52.18 },
           note = { ru = "Берег к югу: элитных странников (47-49) сначала уменьшите ультрасжимателем, потом бейте — 15 "
                        .. "остатков; 10 ядер с морских элементалей и валов (47-49).",
                    en = "The shore to the south: zap the elite striders (47-49) with the Ultra-Shrinker first, then kill "
                        .. "them - 15 residues; 10 cores from the Sea Elementals and Sea Sprays (47-49)." } },
-        { turnin = { 7003, 7721 }, npc = 14637, at = { 1444, 44.81, 43.42 },
+        { id = "h46-q7003-turnin", turnin = { 7003, 7721 }, npc = 14637, at = { 1444, 44.81, 43.42 },
           note = { ru = "Зорбин.", en = "Zorbin." } },
-        { complete = 3062, use = 9530, optional = true, at = { 1444, 40.55, 8.60 },
+        { id = "h46-q3062-complete", complete = 3062, optional = true, at = { 1444, 40.55, 8.60 },
           note = { ru = "По желанию: рог Когтя Ненависти падает с гарпий; Эдана (элита 50) — на севере руин (40.5,8.6).",
                    en = "Optional: the Horn of Hatetalon drops from the harpies; Edana (elite 50) is at the north end of "
                        .. "the ruins (40.5,8.6)." } },

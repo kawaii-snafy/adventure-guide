@@ -169,7 +169,7 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- East 2: Razormane camp, then to Ratchet (level 15-16)
         ------------------------------------------------------------------
-        { id = "h15-keg", collect = { [4926] = 1 }, object = 3238, optional = true, at = { 1413, 55.70, 27.30 },
+        { id = "h15-keg", collect = { [4926] = 1 }, optional = true, at = { 1413, 55.70, 27.30 },
           note = { ru = "По пути на северо-восток: здесь может лежать Пустой бочонок Чэня (задание пивовару Дрону в "
                        .. "Кабестане, 1050 + 1350 опыта). Есть — подберите. Нет — «Вперёд»: бочонок бывает и в "
                        .. "других местах маршрута (подсказки в заметках). Дальше по пути бейте зебр-бегунов: 4 копыта "
@@ -199,7 +199,7 @@ AdventureGuide.AddLibrarySegment({
           note = { ru = "Кабестан: Реникс Жалкий у входа.", en = "Ratchet: Wrenix the Wretched at the entrance." } },
         { id = "h15-gazlowe", accept = 887, npc = 3391, at = { 1413, 62.68, 36.23 },
           note = { ru = "Газлоу в доме у ворот.", en = "Gazlowe in the house by the gate." } },
-        { id = "h15-wanted", accept = 895, object = 3972, at = { 1413, 62.59, 37.47 },
+        { id = "h15-wanted", accept = 895, at = { 1413, 62.59, 37.47 },
           note = { ru = "Плакат «Разыскивается» на стене.", en = "The WANTED poster on the wall." } },
         { id = "h15-sputtervalve", accept = 894, npc = 3442, at = { 1413, 62.98, 37.22 },
           note = { ru = "Спаттервальв.", en = "Sputtervalve." } },
@@ -216,7 +216,7 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Southsea pirate camps south of Ratchet (level 16)
         ------------------------------------------------------------------
-        { id = "h15-parts", complete = 97253, object = 660930, at = { 1413, 61.9, 46.3 },
+        { id = "h15-parts", complete = 97253, at = { 1413, 61.9, 46.3 },
           note = { ru = "Верхний пиратский лагерь (дальше от берега): 5 горстей сложных деталей на земле. По пути бейте "
                        .. "Южноморских пиратов: 12 разбойников и 6 канониров для Газлоу (доберёте у берега).",
                    en = "The upper pirate camp (away from the shore): 5 Handfuls of Complicated Parts on the "
@@ -291,7 +291,7 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- North-east: Echeyakee, Boulder Lode Mine, the Sludge Fen (level 16-17)
         ------------------------------------------------------------------
-        { id = "h15-echeyakee", complete = 881, use = 10327, npc = 3475, at = { 1413, 55.86, 17.19 },
+        { id = "h15-echeyakee", complete = 881, npc = 3475, at = { 1413, 55.86, 17.19 },
           note = { ru = "Протрубите в Рог Эчеяки на этом месте: появится белый лев Эчеяки (16), заберите шкуру. "
                        .. "Нет ещё бочонка Чэня — гляньте к югу (55.8, 20.0).",
                    en = "Blow the Horn of Echeyakee at this spot: the white lion Echeyakee (16) appears; loot "
@@ -329,16 +329,16 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- North: Samophlange console (level 17)
         ------------------------------------------------------------------
-        { id = "h15-console", turnin = 894, accept = 900, object = 4141, at = { 1413, 52.40, 11.65 },
+        { id = "h15-console", turnin = 894, accept = 900, at = { 1413, 52.40, 11.65 },
           note = { ru = "Пульт управления к западу от топи.", en = "The Control Console west of the fen." } },
-        { id = "h15-valves", complete = 900, object = { 4072, 61936, 61935 }, at = { 1413, 52.35, 11.48 },
+        { id = "h15-valves", complete = 900, at = { 1413, 52.35, 11.48 },
           note = { ru = "Закройте три вентиля. После топливного появятся два моба, после регулятора — один.",
                    en = "Close the three valves. The fuel valve spawns two mobs, the regulator valve one." } },
-        { id = "h15-console-2", turnin = 900, accept = 901, object = 4141, at = { 1413, 52.40, 11.65 } },
+        { id = "h15-console-2", turnin = 900, accept = 901, at = { 1413, 52.40, 11.65 } },
         { id = "h15-sniggles", complete = 901, npc = 3471, at = { 1413, 52.84, 10.39 },
           note = { ru = "Механик Снигглс (16) в домике: ключ от пульта.",
                    en = "Tinkerer Sniggles (16) in the hut: the Console Key." } },
-        { id = "h15-console-3", turnin = 901, accept = 902, object = 4141, at = { 1413, 52.40, 11.65 },
+        { id = "h15-console-3", turnin = 901, accept = 902, at = { 1413, 52.40, 11.65 },
           note = { ru = "Самофланж везите в Кабестан позже.", en = "The Samophlange goes to Ratchet later." } },
 
         ------------------------------------------------------------------
@@ -432,7 +432,7 @@ AdventureGuide.AddLibrarySegment({
                        .. "в Кабестане будет ещё шанс его сдать).",
                    en = "Have the emerald: turn it in to Dizzywig. If not, skip the step (abandon 896 whenever you "
                        .. "like; you get one more chance to hand it in at Ratchet)." } },
-        { id = "h15-keg-start", accept = 819, use = 4926, optional = true, at = { 1413, 62.26, 38.39 },
+        { id = "h15-keg-start", accept = 819, optional = true, at = { 1413, 62.26, 38.39 },
           note = { ru = "Нашли Пустой бочонок Чэня? Начните задание из бочонка. Нет бочонка — «Вперёд» на "
                        .. "этом и следующем шаге.",
                    en = "Found Chen's Empty Keg? Start the quest from the keg. No keg: press Forward on this and "
@@ -449,18 +449,18 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- South: pirate crates, Stolen Silver, Stagnant Oasis, Verog, nests (level 17-18)
         ------------------------------------------------------------------
-        { id = "h15-crate-1", complete = { [888] = { 1 } }, object = 3767, at = { 1413, 62.63, 49.63 },
+        { id = "h15-crate-1", complete = { [888] = { 1 } }, at = { 1413, 62.63, 49.63 },
           note = { ru = "Пиратский лагерь у берега: ящик «Торговый дом Дриззлика».",
                    en = "The shore pirate camp: the Drizzlik's Emporium crate." } },
-        { id = "h15-crate-2", complete = { [888] = { 2 } }, object = 3768, at = { 1413, 63.58, 49.25 },
+        { id = "h15-crate-2", complete = { [888] = { 2 } }, at = { 1413, 63.58, 49.25 },
           note = { ru = "Второй ящик «Хрупкое - не ронять» рядом. 888 сдаётся в следующем сегменте.",
                    en = "The second crate, \"Fragile - Do Not Drop\", nearby. 888 is turned in next segment." } },
-        { id = "h15-silver", complete = 3281, object = 147557, at = { 1413, 58.04, 53.87 },
+        { id = "h15-silver", complete = 3281, at = { 1413, 58.04, 53.87 },
           note = { ru = "Украденное серебро лежит на земле к юго-западу. По пути и дальше на юге бейте серпокоготных ящеров: "
                        .. "5 целых рогов для Мебока (доберёте у гнёзд).",
                    en = "The Stolen Silver lies on the ground to the south-west. On the way and further south kill Sunscale "
                        .. "Scytheclaws: 5 Intact Raptor Horns for Mebok (finished by the nests)." } },
-        { id = "h15-stagnant-oasis", complete = { 877, 848 }, object = 3737, at = { 1413, 55.61, 42.75 },
+        { id = "h15-stagnant-oasis", complete = { 877, 848 }, at = { 1413, 55.61, 42.75 },
           note = { ru = "Застойный оазис: нырните к бурлящей расщелине (сухие семена). Доберите споры с грибов "
                        .. "вокруг оазиса (4 для Хелбрима). Колкары — для наручей. Бочонок Чэня бывает к востоку "
                        .. "(56.5, 43.7) — его возьмёт Дрон в начале следующего сегмента.",
@@ -480,7 +480,7 @@ AdventureGuide.AddLibrarySegment({
               en = "Verog the Dervish (18) in the Kolkar camp west of the oasis: kill centaurs until he shows up and "
                   .. "finish the 15 bracers for 855 on them (the densest Kolkar ground of the route).",
           } },
-        { id = "h15-nests", complete = 905, object = { 6907, 6908, 6906 }, at = { 1413, 52.36, 46.38 },
+        { id = "h15-nests", complete = 905, at = { 1413, 52.36, 46.38 },
           note = { ru = "Убивайте серпокоготных ящеров ради 3 перьев и положите их в синее, жёлтое и красное "
                        .. "гнёзда. С них же рога для Мебока.",
                    en = "Kill Sunscale Scytheclaws for 3 feathers and put them into the blue, yellow and red "
@@ -503,7 +503,7 @@ AdventureGuide.AddLibrarySegment({
         -- 883 (optional): the hoof of the grey kodo Lakota'mani starts it; turned in at Jorn in Camp Taurajo below.
         -- The kodo's search point lies west of the raiders, on the way to Camp Taurajo (about 80 yd longer than the
         -- straight walk). No quest step follows before Camp Taurajo, so without the hoof the player presses Forward.
-        { id = "h15-lakota", accept = 883, optional = true, use = 5099, at = { 1413, 47.19, 51.63 },
+        { id = "h15-lakota", accept = 883, optional = true, at = { 1413, 47.19, 51.63 },
           note = {
               ru = "По желанию, только на 18+: к западу бродит Лакота'мани (22, серый кодо; 45-50, 49-53) - его копыто "
                   .. "начинает задание (сдача Йорну в Лагере Таурахо, по пути). Не видно - не ищите: «Вперёд» и на "

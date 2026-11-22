@@ -135,28 +135,28 @@ AdventureGuide.AddLibrarySegment({
           note = { ru = "Хижина Кормека у дороги: Биббли Скобкофуз - «Собиратель костей».",
                    en = "Kormek's Hut by the road: Bibbly F'utzbuckle - Bone Collector." } },
         -- Optional: the Gizelton caravan escorts (only when the caravan happens to stand at its stop; do not wait).
-        { accept = 5821, npc = 11625, optional = true, at = { 1443, 66.54, 37.51 },
+        { id = "h37-q5821-accept", accept = 5821, npc = 11625, optional = true, at = { 1443, 66.54, 37.51 },
           note = { ru = "По желанию, если караван Гизлтонов стоит у хижины (не ждите его): Корк Гизлтон - «Наемный "
                        .. "телохранитель».",
                    en = "Optional, if the Gizelton caravan stands by the hut (do not wait for it): Cork Gizelton - "
                        .. "Bodyguard for Hire." } },
-        { complete = 5821, optional = true, at = { 1443, 67.20, 56.60 },
+        { id = "h37-q5821-complete", complete = 5821, optional = true, at = { 1443, 67.20, 56.60 },
           note = { ru = "Проводите караван на юг по дороге (кентавры нападают дважды). Сдача - у Смида.",
                    en = "Escort the caravan south along the road (centaurs attack twice). Turned in at Smeed." } },
         { id = "h-37-ghostwalker-arrive", turnin = 1432, accept = { 1433, 1434 }, npc = 5641,
           at = { 1443, 52.57, 54.39 },
           note = { ru = "На юг к заставе в центре Пустошей: Таката Стальной Клинок.",
                    en = "South to Ghost Walker Post in the middle of Desolace: Takata Steelblade." } },
-        { turnin = 1433, accept = 1435, npc = 4498, at = { 1443, 52.25, 53.44 },
+        { id = "h37-q1433-turnin", turnin = 1433, accept = 1435, npc = 4498, at = { 1443, 52.25, 53.44 },
           note = { ru = "Маурин Костолом рядом: «Сжигание душ» (пылающий самоцвет).",
                    en = "Maurin Bonesplitter next to him: The Burning of Spirits (Burning Gem)." } },
-        { accept = 5386, npc = 11259, at = { 1443, 55.41, 55.81 },
+        { id = "h37-q5386-accept", accept = 5386, npc = 11259, at = { 1443, 55.41, 55.81 },
           note = { ru = "Натака Длинный Рог: рыба - позже, в Деревне Ночных Охотников.",
                    en = "Nataka Longhorn: the fish comes later, from Shadowprey Village." } },
         { id = "h-37-kolkar-guests", accept = 1365, npc = 5395, at = { 1443, 56.19, 59.57 },
           note = { ru = "Фелгур Бью-Двоих на южном краю заставы: «Вождь Дез'хеп».",
                    en = "Felgur Twocuts at the south edge of the post: Khan Dez'hepah." } },
-        { accept = 93225, npc = 5412, at = { 1443, 56.29, 59.68 }, optional = true,
+        { id = "h37-q93225-accept", accept = 93225, npc = 5412, at = { 1443, 56.29, 59.68 }, optional = true,
           note = { ru = "По желанию (новое в Forever, опыт неизвестен): Гурда Буйногривая - 5 резных тотемов "
                        .. "кентавров (падают с кентавров племени Мародин, где маршрут всё равно бьёт мобов). «Союз с "
                        .. "племенем Маграм» не берите: нужно «Дружелюбие» с Маграм (~150 убийств Гелкис).",
@@ -167,41 +167,41 @@ AdventureGuide.AddLibrarySegment({
           note = { ru = "На восток к Лагерю Заржавня: Смид Заржавень - «Отлов кодо». Караван Гизлтонов не ждите.",
                    en = "East to Scrabblescrew's Camp: Smeed Scrabblescrew - Kodo Roundup. Do not wait for the "
                        .. "Gizelton caravan." } },
-        { turnin = 5821, npc = 11596, optional = true, at = { 1443, 60.86, 61.86 },
+        { id = "h37-q5821-turnin", turnin = 5821, npc = 11596, optional = true, at = { 1443, 60.86, 61.86 },
           note = { ru = "Если провели караван: Смид.", en = "If you escorted the caravan: Smeed." } },
 
         ------------------------------------------------------------------
         -- Kodo Graveyard, Kormek's Hut, Thunder Axe Fortress (37)
         ------------------------------------------------------------------
-        { complete = 5501, object = { 176751, 176752 }, at = { 1443, 51.70, 59.20 },
+        { id = "h37-q5501-complete", complete = 5501, at = { 1443, 51.70, 59.20 },
           note = { ru = "Кладбище кодо к западу: 10 костей кодо на земле. Мерзкие падальщики (35-37) агрессивны.",
                    en = "The Kodo Graveyard to the west: 10 Kodo Bones on the ground. The Carrion Horrors (35-37) "
                        .. "are aggressive." } },
-        { complete = 5561, use = 13892, at = { 1443, 52.03, 55.88 },
+        { id = "h37-q5561-complete", complete = 5561, at = { 1443, 52.03, 55.88 },
           note = { ru = "Энергетический инкапсулятор кодо - на старых, умирающих и древних кодо (не бейте их): "
                        .. "приручённый идёт за вами - приведите 5 к Смиду (если за вами идут несколько, ведите сразу "
                        .. "всех).",
                    en = "Use the Kodo Kombobulator on Aged, Dying and Ancient Kodos (do not kill them): a tamed one "
                        .. "follows you - lead 5 to Smeed (if several follow you, bring them together)." } },
-        { turnin = 5561, npc = 11596, at = { 1443, 60.86, 61.86 },
+        { id = "h37-q5561-turnin", turnin = 5561, npc = 11596, at = { 1443, 60.86, 61.86 },
           note = { ru = "Смид.", en = "Smeed." } },
-        { turnin = 5501, npc = 11438, at = { 1443, 62.33, 38.99 },
+        { id = "h37-q5501-turnin", turnin = 5501, npc = 11438, at = { 1443, 62.33, 38.99 },
           note = { ru = "На север по дороге к хижине Кормека: Биббли.", en = "North along the road to Kormek's Hut: Bibbly." } },
-        { id = "h37-thunder-axe", complete = 1435, use = 6436, at = { 1443, 54.98, 27.70 },
+        { id = "h37-thunder-axe", complete = 1435, at = { 1443, 54.98, 27.70 },
           note = { ru = "Крепость Громового Топора: используйте пылающий самоцвет на почти убитых бойцах Пылающего "
                        .. "Клинка - 15 одушевлённых самоцветов. Заодно падает рваная демонская кожа.",
                    en = "Thunder Axe Fortress: use the Burning Gem on Burning Blade members that are about to die - "
                        .. "15 Infused Burning Gems. The Flayed Demon Skin drops here too." } },
-        { accept = 1480, use = 20310, at = { 1443, 54.98, 27.70 },
+        { id = "h37-q1480-accept", accept = 1480, at = { 1443, 54.98, 27.70 },
           note = { ru = "Рваная демонская кожа (с любого Пылающего Клинка): используйте - «Осквернитель душ».",
                    en = "Flayed Demon Skin (from any Burning Blade): use it - The Corrupter." } },
-        { turnin = { 1435, 1480 }, accept = 1481, npc = 4498, at = { 1443, 52.25, 53.44 },
+        { id = "h37-q1435-turnin", turnin = { 1435, 1480 }, accept = 1481, npc = 4498, at = { 1443, 52.25, 53.44 },
           note = { ru = "Обратно на юг к Маурину.", en = "Back south to Maurin." } },
 
         ------------------------------------------------------------------
         -- East: Khan Dez'hepah, Sargeron (37-38)
         ------------------------------------------------------------------
-        { complete = 1365, at = { 1443, 73.70, 45.20 },
+        { id = "h37-q1365-complete", complete = 1365, at = { 1443, 73.70, 45.20 },
           note = { ru = "На восток в деревню Колкар: вождь Дез'хеп (35) ходит по деревне с охраной - голова.",
                    en = "East to the Kolkar village: Khan Dez'hepah (35) walks the village with guards - his head." } },
         { id = "h-37-desolace-field-loop", complete = { 1434, 1481 }, at = { 1443, 75.50, 19.20 },
@@ -209,14 +209,14 @@ AdventureGuide.AddLibrarySegment({
                        .. "Ненависти; скальп тенелова - с тенеловов (в незаметности).",
                    en = "North to Sargeron: 7 each of Hatefury Rogues, Felsworn, Betrayers and Hellcallers; the "
                        .. "Shadowstalker Scalp from the Hatefury Shadowstalkers (stealthed)." } },
-        { turnin = 1365, accept = 1366, npc = 5395, at = { 1443, 56.19, 59.57 },
+        { id = "h37-q1365-turnin", turnin = 1365, accept = 1366, npc = 5395, at = { 1443, 56.19, 59.57 },
           note = { ru = "Обратно на заставу, Фелгур: 15 ушей - с любых кентавров (маршрут берёт их у племени Мародин).",
                    en = "Back to Ghost Walker Post, Felgur: the 15 ears drop from any centaur (the route takes them "
                        .. "from the Maraudine)." } },
-        { turnin = 1434, accept = 1436, npc = 5641, at = { 1443, 52.57, 54.39 },
+        { id = "h37-q1434-turnin", turnin = 1434, accept = 1436, npc = 5641, at = { 1443, 52.57, 54.39 },
           note = { ru = "Таката: «Отношения с Альянсом» (сдать в Оргриммаре).",
                    en = "Takata: Alliance Relations (turned in in Orgrimmar)." } },
-        { turnin = 1481, accept = 1482, npc = 4498, at = { 1443, 52.25, 53.44 },
+        { id = "h37-q1481-turnin", turnin = 1481, accept = 1482, npc = 4498, at = { 1443, 52.25, 53.44 },
           note = { ru = "Маурин: кристалл оракула - позже, у наг на северо-западе.",
                    en = "Maurin: the Oracle Crystal comes later, from the naga in the north-west." } },
         { id = "h-37-hornizz-brimbuzzle", accept = 6134, npc = 6019, at = { 1443, 47.83, 61.83 },
@@ -227,7 +227,7 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- West: Valley of Spears (Maraudine centaurs), Shadowprey Village (38)
         ------------------------------------------------------------------
-        { complete = 1366, at = { 1443, 32.20, 58.20 },
+        { id = "h37-q1366-complete", complete = 1366, at = { 1443, 32.20, 58.20 },
           note = { ru = "На запад в Долину Копий: кентавры племени Мародин (36-40) - 15 ушей. В каньон Мародона "
                        .. "не спускайтесь: там элитные осколочники (40-42).",
                    en = "West to the Valley of Spears: Maraudine centaurs (36-40) - 15 ears. Stay out of the Maraudon "
@@ -261,11 +261,11 @@ AdventureGuide.AddLibrarySegment({
         { id = "h-37-shadowprey-village", accept = 5381, npc = 11624, at = { 1443, 25.82, 68.21 },
           note = { ru = "Тайга Мудрая Грива: «Рука Ируксоса» (кирка демона).",
                    en = "Taiga Wisemane: Hand of Iruxos (Demon Pick)." } },
-        { accept = 6142, npc = 12031, at = { 1443, 22.64, 71.97 },
+        { id = "h37-q6142-accept", accept = 6142, npc = 12031, at = { 1443, 22.64, 71.97 },
           note = { ru = "Май'Лахия у причала.", en = "Mai'Lahii by the pier." } },
-        { accept = 6143, npc = 12340, at = { 1443, 23.32, 72.87 },
+        { id = "h37-q6143-accept", accept = 6143, npc = 12340, at = { 1443, 23.32, 72.87 },
           note = { ru = "Друльзегар Скрюг-скрак: «Смерть земноводным!».", en = "Drulzegar Skraghook: Other Fish to Fry." } },
-        { complete = 5386, npc = 11317, at = { 1443, 22.45, 73.12 },
+        { id = "h37-q5386-complete", complete = 5386, npc = 11317, at = { 1443, 22.45, 73.12 },
           note = { ru = "Джинар'Зиллен на причале: поговорите - он даст 2 рыбы-кровобрюха.",
                    en = "Jinar'Zillen on the pier: talk to him - he hands over 2 Bloodbelly Fish." } },
         { id = "h38-fp-shadowprey", fp = "Shadowprey Village", npc = 6726, at = { 1443, 21.60, 74.13 },
@@ -277,10 +277,10 @@ AdventureGuide.AddLibrarySegment({
         { id = "h38-coast-north", go = true, radius = 40, at = { 1443, 25.00, 46.00 },
           note = { ru = "На север вдоль побережья (мимо каньона Мародона с элитными осколочниками).",
                    en = "North along the coast (past the Maraudon canyon and its elite Shadowshards)." } },
-        { id = "h-37-rackmore-s-log", accept = 6161, object = 177787, at = { 1443, 36.07, 30.41 },
+        { id = "h-37-rackmore-s-log", accept = 6161, at = { 1443, 36.07, 30.41 },
           note = { ru = "Корабельный журнал Ракмора у разбитого корабля: «Сокровища Ракмора».",
                    en = "Rackmore's Log by the wrecked ship: Claim Rackmore's Treasure!" } },
-        { complete = { [6142] = { 1 }, [6161] = { 1 } }, object = 177784, at = { 1443, 32.80, 30.80 },
+        { id = "h37-q6142-complete", complete = { [6142] = { 1 }, [6161] = { 1 } }, at = { 1443, 32.80, 30.80 },
           note = { ru = "Берег у корабля: 10 кусочков мяса моллюска (раковины на земле, рифовые крабы); "
                        .. "серебряный ключ - с крабов с мертвой хваткой.",
                    en = "The shore by the ship: 10 Soft-shelled Clams (clams on the ground, Reef Crawlers); the Silver "
@@ -288,38 +288,38 @@ AdventureGuide.AddLibrarySegment({
         { id = "h-37-azore-aldamort", accept = 5741, npc = 11863, at = { 1443, 38.88, 27.16 },
           note = { ru = "Азор Альдаморт в башне Этель-Ретор: «Скипетр Света».",
                    en = "Azore Aldamort in the Ethel Rethor tower: Sceptre of Light." } },
-        { complete = 5741, at = { 1443, 55.17, 30.15 },
+        { id = "h37-q5741-complete", complete = 5741, at = { 1443, 55.17, 30.15 },
           note = { ru = "На восток в Крепость Громового Топора: ясновидец Пылающего Клинка на вершине башни - скипетр.",
                    en = "East to Thunder Axe Fortress: the Burning Blade Seer on top of the tower - the sceptre." } },
-        { complete = 5381, use = 14523, at = { 1443, 55.00, 26.60 },
+        { id = "h37-q5381-complete", complete = 5381, at = { 1443, 55.00, 26.60 },
           note = { ru = "Северная часть крепости: киркой демона по красному кристаллу - дух демона, с него "
                        .. "демоническая шкатулка.",
                    en = "The north part of the fortress: use the Demon Pick on the red crystal - a Demon Spirit, "
                        .. "the Demon Box drops from it." } },
-        { turnin = 5741, accept = 6027, npc = 11863, at = { 1443, 38.88, 27.16 },
+        { id = "h37-q5741-turnin", turnin = 5741, accept = 6027, npc = 11863, at = { 1443, 38.88, 27.16 },
           note = { ru = "Обратно к Азору: «Книга Древних» (самоцвет Змеи).",
                    en = "Back to Azore: Book of the Ancients (Gem of the Serpent)." } },
-        { complete = { 6143, [6161] = { 2 }, 1482 }, at = { 1443, 32.40, 17.60 },
+        { id = "h37-q6143-complete", complete = { 6143, [6161] = { 2 }, 1482 }, at = { 1443, 32.40, 17.60 },
           note = { ru = "Берег Сар'терис: наги Скользящего Плавника - 7 мирмидонов, 7 наг, 5 колдуний; золотой "
                        .. "ключ и кристалл оракула (с оракулов, их всего 5).",
                    en = "Sar'theris Strand: Slitherblade naga - 7 Myrmidons, 7 Naga, 5 Sorceresses; the Golden Key and "
                        .. "the Oracle Crystal (from the Oracles, only 5 of them)." } },
-        { complete = 6027, use = 15766, at = { 1443, 28.24, 6.67 },
+        { id = "h37-q6027-complete", complete = 6027, at = { 1443, 28.24, 6.67 },
           note = { ru = "Остров Ранзаджар (вплавь): самоцвет Змеи в руки статуи змея - лорд Крагару (38), книга.",
                    en = "Ranzajar Isle (swim): the Gem of the Serpent into the serpent statue's hands - Lord Kragaru "
                        .. "(38), the book." } },
-        { id = "h-37-rackmore-s-chest", turnin = 6161, object = 177786, at = { 1443, 30.00, 8.71 },
+        { id = "h-37-rackmore-s-chest", turnin = 6161, at = { 1443, 30.00, 8.71 },
           note = { ru = "Там же: сундук Ракмора - откройте двумя ключами.",
                    en = "On the same isle: Rackmore's Chest - open it with both keys." } },
-        { turnin = 6027, npc = 11863, at = { 1443, 38.88, 27.16 },
+        { id = "h37-q6027-turnin", turnin = 6027, npc = 11863, at = { 1443, 38.88, 27.16 },
           note = { ru = "Обратно к Азору.", en = "Back to Azore." } },
         { id = "h38-hearth-shadowprey", hearth = "Shadowprey Village", at = { 1443, 24.09, 68.21 },
           note = { ru = "Камень возвращения в Деревню Ночных Охотников.", en = "Hearth to Shadowprey Village." } },
-        { turnin = 5381, accept = 5581, npc = 11624, at = { 1443, 25.82, 68.21 },
+        { id = "h37-q5381-turnin", turnin = 5381, accept = 5581, npc = 11624, at = { 1443, 25.82, 68.21 },
           note = { ru = "Тайга: «Порталы Легиона» (рука Ируксоса).", en = "Taiga: Portals of the Legion (Hand of Iruxos)." } },
-        { turnin = 6142, npc = 12031, at = { 1443, 22.64, 71.97 },
+        { id = "h37-q6142-turnin", turnin = 6142, npc = 12031, at = { 1443, 22.64, 71.97 },
           note = { ru = "Май'Лахия.", en = "Mai'Lahii." } },
-        { turnin = 6143, npc = 12340, at = { 1443, 23.32, 72.87 },
+        { id = "h37-q6143-turnin", turnin = 6143, npc = 12340, at = { 1443, 23.32, 72.87 },
           note = { ru = "Друльзегар Скрюг-скрак.", en = "Drulzegar Skraghook." } },
 
         ------------------------------------------------------------------
@@ -328,7 +328,7 @@ AdventureGuide.AddLibrarySegment({
         { id = "h-37-rigger-gizelton", go = true, radius = 30, npc = 11626, at = { 1443, 45.40, 75.29 },
           note = { ru = "На восток по южной дороге. Караван Гизлтонов (сопровождение) не ждите.",
                    en = "East along the southern road. Do not wait for the Gizelton caravan (escort)." } },
-        { accept = 5943, npc = 11626, optional = true, at = { 1443, 45.40, 75.29 },
+        { id = "h37-q5943-accept", accept = 5943, npc = 11626, optional = true, at = { 1443, 45.40, 75.29 },
           note = { ru = "По желанию, если караван здесь: Риггер Гизлтон - «Караван Гизлтона».",
                    en = "Optional, if the caravan is here: Rigger Gizelton - Gizelton Caravan." } },
         -- skip-ahead (acknowledged with `ok`): the escort road passes the north portals of the Mannoroc Coven and a
@@ -338,10 +338,10 @@ AdventureGuide.AddLibrarySegment({
         -- spirit (or anything else) is harmless here: the escort runs by itself, the player follows the caravan
         -- whatever the guide shows, and its turn-in at Smeed stays a later step. The escort cannot go after the
         -- portals: it starts at Rigger, ~300 yd back west (~400 yd more walking).
-        { complete = 5943, optional = true, at = { 1443, 55.70, 67.80 }, ok = "skip-ahead",
+        { id = "h37-q5943-complete", complete = 5943, optional = true, at = { 1443, 55.70, 67.80 }, ok = "skip-ahead",
           note = { ru = "Проводите караван на восток по дороге (нападут кентавры и демоны). Сдача - у Смида.",
                    en = "Escort the caravan east along the road (centaurs and demons attack). Turned in at Smeed." } },
-        { id = "h39-mannoroc-portals", complete = 5581, use = 14547, at = { 1443, 51.99, 76.98 },
+        { id = "h39-mannoroc-portals", complete = 5581, at = { 1443, 51.99, 76.98 },
           note = { ru = "Поле Маннорок: рукой Ируксоса закройте 6 порталов, стражи порталов (38-39) нападают. "
                        .. "Лорд Азреток - элита, обходите.",
                    en = "Mannoroc Coven: banish 6 portals with the Hand of Iruxos, the Demon Portal Guardians (38-39) "
@@ -357,15 +357,15 @@ AdventureGuide.AddLibrarySegment({
                    en = "Target: 39 + 78% (the remaining turn-ins make 40 for Orgrimmar: training and riding at 40, the "
                        .. "Dustwallow quests). Short: the Mannoroc Coven demons (37-40) right here, dense with quick "
                        .. "respawns." } },
-        { id = "h-37-warug", complete = 6134, use = 15848, at = { 1443, 64.18, 91.63 },
+        { id = "h-37-warug", complete = 6134, at = { 1443, 64.18, 91.63 },
           note = { ru = "На юго-восток в Долину Костей (к югу от деревни Маграм): ящик с призрачным магнитом "
                        .. "между двумя скелетами - призраки Маграм (38-39), 8 эктоплазм.",
                    en = "South-east to the Valley of Bones (south of Magram Village): the Crate of Ghost Magnets "
                        .. "between two skeletons - Magrami Spectres (38-39), 8 Ghost-o-plasms." } },
-        { turnin = 5943, npc = 11596, optional = true, at = { 1443, 60.86, 61.86 },
+        { id = "h37-q5943-turnin", turnin = 5943, npc = 11596, optional = true, at = { 1443, 60.86, 61.86 },
           note = { ru = "Если провели караван: на север к Смиду (по пути к Хормицу).",
                    en = "If you escorted the caravan: north to Smeed (on the way to Hornizz)." } },
-        { turnin = { 6134, 6132 }, npc = 6019, at = { 1443, 47.83, 61.83 },
+        { id = "h37-q6134-turnin", turnin = { 6134, 6132 }, npc = 6019, at = { 1443, 47.83, 61.83 },
           note = { ru = "На северо-запад к Хормицу: эктоплазма и спасённая Мелицца.",
                    en = "North-west to Hornizz: the ghost-o-plasm and the rescued Melizza." } },
 
@@ -375,16 +375,16 @@ AdventureGuide.AddLibrarySegment({
         { id = "h40-spices", vendor = true, npc = 9636, at = { 1443, 50.98, 53.55 },
           note = { ru = "Киреена на заставе: купите 3 ароматные специи (для Ярла в Пылевых топях).",
                    en = "Kireena at Ghost Walker Post: buy 3 Soothing Spices (for Jarl in Dustwallow Marsh)." } },
-        { turnin = 1482, accept = 1484, npc = 4498, at = { 1443, 52.25, 53.44 },
+        { id = "h37-q1482-turnin", turnin = 1482, accept = 1484, npc = 4498, at = { 1443, 52.25, 53.44 },
           note = { ru = "Маурин Костолом.", en = "Maurin Bonesplitter." } },
-        { turnin = 1484, npc = 5641, at = { 1443, 52.57, 54.39 },
+        { id = "h37-q1484-turnin", turnin = 1484, npc = 5641, at = { 1443, 52.57, 54.39 },
           note = { ru = "Таката. Следующий «Осквернитель душ» (лорд Азреток - элита 40) не берите.",
                    en = "Takata. Skip the next The Corrupter (Lord Azrethoc is a level 40 elite)." } },
-        { turnin = 5386, npc = 11259, at = { 1443, 55.41, 55.81 },
+        { id = "h37-q5386-turnin", turnin = 5386, npc = 11259, at = { 1443, 55.41, 55.81 },
           note = { ru = "Натака Длинный Рог.", en = "Nataka Longhorn." } },
-        { turnin = 1366, npc = 5395, at = { 1443, 56.19, 59.57 },
+        { id = "h37-q1366-turnin", turnin = 1366, npc = 5395, at = { 1443, 56.19, 59.57 },
           note = { ru = "Фелгур Бью-Двоих.", en = "Felgur Twocuts." } },
-        { turnin = 93225, npc = 5412, at = { 1443, 56.29, 59.68 }, optional = true,
+        { id = "h37-q93225-turnin", turnin = 93225, npc = 5412, at = { 1443, 56.29, 59.68 }, optional = true,
           note = { ru = "Гурда Буйногривая: тотемы кентавров.", en = "Gurda Wildmane: the centaur totems." } },
         { id = "h40-hearth-shadowprey", hearth = "Shadowprey Village", at = { 1443, 24.09, 68.21 },
           note = { ru = "Камень в Деревню Ночных Охотников. На откате - 4 минуты на запад по дороге.",
@@ -414,17 +414,17 @@ AdventureGuide.AddLibrarySegment({
                    en = "Optional, if you have a group for Razorfen Downs: south to the entrance (49, 94) - Myriam "
                        .. "Moonsinger, A Host of Evil. No group: go straight east into Dustwallow Marsh (these steps "
                        .. "skip themselves)." } },
-        { complete = 6626, optional = true, at = { 1413, 46.30, 89.60 },
+        { id = "h37-q6626-complete", complete = 6626, optional = true, at = { 1413, 46.30, 89.60 },
           note = { ru = "Вокруг входа: по 8 боевых стражей, терноплетов (Иглошкурые) и сектанток Мертвой Головы - "
                        .. "элита 33-34, на 40 по силам и в одиночку. В подземелье: Белнистраз - «Плеть в холмах» и "
                        .. "«Уничтожить идола» (гайд их не ведёт).",
                    en = "Around the entrance: 8 each of Razorfen Battleguards, Thornweavers and Death's Head Cultists - "
                        .. "elites 33-34, fine solo at 40. Inside: Belnistrasz - Scourge of the Downs and Extinguishing "
                        .. "the Idol (not tracked by the guide)." } },
-        { turnin = 6626, npc = 12866, optional = true, at = { 1413, 49.01, 94.94 },
+        { id = "h37-q6626-turnin", turnin = 6626, npc = 12866, optional = true, at = { 1413, 49.01, 94.94 },
           note = { ru = "Мириам. Дальше на северо-восток в Пылевые топи, к Тенистому Приюту (1 100 ярдов).",
                    en = "Myriam. Then north-east into Dustwallow Marsh, to Shady Rest (1 100 yards)." } },
-        { id = "h-40-brackenwall-arrive", accept = { 1251, 1268, 1269 }, object = { 20992, 21015, 21042 },
+        { id = "h-40-brackenwall-arrive", accept = { 1251, 1268, 1269 },
           at = { 1445, 29.72, 48.17 },
           note = { ru = "На восток по дороге в Пылевые топи (2-3 минуты) к сгоревшей таверне: черный щит, следы "
                        .. "копыт и жетон тераморского стражника.",
@@ -440,20 +440,20 @@ AdventureGuide.AddLibrarySegment({
         { id = "h-38-brackenwall-village", fp = "Brackenwall Village", npc = 11899, at = { 1445, 35.56, 31.88 },
           note = { ru = "Деревня Гиблотопь: Щербушка - откройте карту полётов.",
                    en = "Brackenwall Village: Shardi - open the flight map." } },
-        { turnin = { 1251, 1268, 1269 }, accept = 1321, npc = 4926, at = { 1445, 36.42, 31.88 },
+        { id = "h37-q1251-turnin", turnin = { 1251, 1268, 1269 }, accept = 1321, npc = 4926, at = { 1445, 36.42, 31.88 },
           note = { ru = "Крог.", en = "Krog." } },
-        { turnin = 1321, accept = 1322, npc = 5087, at = { 1445, 36.53, 30.79 },
+        { id = "h37-q1321-turnin", turnin = 1321, accept = 1322, npc = 5087, at = { 1445, 36.53, 30.79 },
           note = { ru = "До'гол.", en = "Do'gol." } },
-        { accept = 1201, npc = 4791, at = { 1445, 35.21, 30.66 },
+        { id = "h37-q1201-accept", accept = 1201, npc = 4791, at = { 1445, 35.21, 30.66 },
           note = { ru = "Назир Кровавое Копье: 9 тераморских шпионов (в незаметности) - к юго-востоку у Огрона и к "
                        .. "северо-востоку от деревни. Бейте их по пути, доберёте на обратном пути от Ярла.",
                    en = "Nazeer Bloodpike: 9 Theramore Infiltrators (stealthed) - south-east around Ogron and north-east "
                        .. "of the village. Kill them on the way, you finish them on the way back from Jarl." } },
-        { accept = 1166, npc = 4500, at = { 1445, 36.29, 31.41 },
+        { id = "h37-q1166-accept", accept = 1166, npc = 4500, at = { 1445, 36.29, 31.41 },
           note = { ru = "Властитель Мок'Морокк.", en = "Overlord Mok'Morokk." } },
-        { accept = 1168, npc = 4502, at = { 1445, 37.37, 31.39 },
+        { id = "h37-q1168-accept", accept = 1168, npc = 4502, at = { 1445, 37.37, 31.39 },
           note = { ru = "Тхарг.", en = "Tharg." } },
-        { accept = 1169, npc = 4501, at = { 1445, 37.15, 33.09 },
+        { id = "h37-q1169-accept", accept = 1169, npc = 4501, at = { 1445, 37.15, 33.09 },
           note = { ru = "Драз'Зилб.", en = "Draz'Zilb." } },
 
         ------------------------------------------------------------------
@@ -464,10 +464,10 @@ AdventureGuide.AddLibrarySegment({
                        .. "(1201).",
                    en = "Ogron south-east of the village: Questioning Reethe. Theramore Infiltrators (1201) on the way "
                        .. "and around him." } },
-        { complete = 1273, at = { 1445, 42.65, 38.07 },
+        { id = "h37-q1273-complete", complete = 1273, at = { 1445, 42.65, 38.07 },
           note = { ru = "Идите с Огроном к Павалу Риту и защищайте Огрона, когда нападут люди Рита.",
                    en = "Go with Ogron to Paval Reethe and protect Ogron when Reethe's men attack." } },
-        { complete = 1322, at = { 1445, 43.30, 39.50 },
+        { id = "h37-q1322-complete", complete = 1322, at = { 1445, 43.30, 39.50 },
           note = { ru = "Вокруг: пауки-темножвалы (38-39) - 6 желез с едким ядом.",
                    en = "Around: Darkfang Creepers (38-39) - 6 Acidic Venom Sacs." } },
         { id = "h-38-swamp-eye-jarl", accept = 1218, complete = 1218, turnin = 1218, npc = 4792,
@@ -476,12 +476,12 @@ AdventureGuide.AddLibrarySegment({
                        .. "Специй нет - бросьте 1218 (и «Ярлу нужны глаза» тоже пропадёт).",
                    en = "North-east to Swamplight Manor: \"Swamp Eye\" Jarl - hand over the 3 spices. No spices: "
                        .. "abandon 1218 (Jarl Needs Eyes is lost with it)." } },
-        { accept = 1206, npc = 4792, at = { 1445, 55.44, 26.27 },
+        { id = "h37-q1206-accept", accept = 1206, npc = 4792, at = { 1445, 55.44, 26.27 },
           note = { ru = "Ярл: «Ярлу нужны глаза». «Ярлу нужен клинок» не берите (нужен кованый меч).",
                    en = "Jarl: Jarl Needs Eyes. Skip Jarl Needs a Blade (it needs a crafted sword)." } },
-        { accept = 1238, object = 20985, at = { 1445, 55.44, 25.92 },
+        { id = "h37-q1238-accept", accept = 1238, at = { 1445, 55.44, 25.92 },
           note = { ru = "Рыхлая земля у сторожки: «Потерянный рапорт».", en = "Loose Dirt by the manor: The Lost Report." } },
-        { complete = 1177, at = { 1445, 57.20, 21.30 },
+        { id = "h37-q1177-complete", complete = 1177, at = { 1445, 57.20, 21.30 },
           note = { ru = "К северу у воды: мурлоки Болотного Плавника - 12 голов.",
                    en = "North by the water: Mirefin murlocs - 12 Mirefin Heads." } },
         { id = "h40-theramore-spies", complete = 1201, at = { 1445, 40.03, 25.10 },
@@ -491,24 +491,24 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Brackenwall 2, Darkmist spiders, Jarl 2 (40)
         ------------------------------------------------------------------
-        { turnin = { 1201, 1238 }, accept = 1202, npc = 4791, at = { 1445, 35.21, 30.66 },
+        { id = "h37-q1201-turnin", turnin = { 1201, 1238 }, accept = 1202, npc = 4791, at = { 1445, 35.21, 30.66 },
           note = { ru = "В деревню: Назир. Возьмите «Доки Терамора» (сундучок капитана - по пути от Ярла в Драконью "
                        .. "топь).",
                    en = "Into the village: Nazeer. Take The Theramore Docks (the Captain's Footlocker is on the way from "
                        .. "Jarl to the Wyrmbog)." } },
-        { turnin = 1322, accept = 1323, npc = 5087, at = { 1445, 36.53, 30.79 },
+        { id = "h37-q1322-turnin", turnin = 1322, accept = 1323, npc = 5087, at = { 1445, 36.53, 30.79 },
           note = { ru = "До'гол.", en = "Do'gol." } },
-        { turnin = { 1323, 1273 }, npc = 4926, at = { 1445, 36.42, 31.88 },
+        { id = "h37-q1323-turnin", turnin = { 1323, 1273 }, npc = 4926, at = { 1445, 36.42, 31.88 },
           note = { ru = "Крог. Следующий «Черный щит» (в Громовой Утес) не берите.",
                    en = "Krog. Skip the next The Black Shield (to Thunder Bluff)." } },
-        { complete = 1206, at = { 1445, 32.40, 22.10 },
+        { id = "h37-q1206-complete", complete = 1206, at = { 1445, 32.40, 22.10 },
           note = { ru = "К северу у Мглистой пещеры: пауки (35-39) - 40 целых глаз.",
                    en = "North at Darkmist Cavern: the spiders (35-39) - 40 Unpopped Darkmist Eyes." } },
-        { turnin = 1206, npc = 4792, at = { 1445, 55.44, 26.27 },
+        { id = "h37-q1206-turnin", turnin = 1206, npc = 4792, at = { 1445, 55.44, 26.27 },
           note = { ru = "На восток к Ярлу.", en = "East to Jarl." } },
-        { accept = 1239, object = 20985, at = { 1445, 55.44, 25.92 },
+        { id = "h37-q1239-accept", accept = 1239, at = { 1445, 55.44, 25.92 },
           note = { ru = "Рыхлая земля: «Отрубленная голова».", en = "Loose Dirt: The Severed Head." } },
-        { id = "h40-theramore-docks", complete = 1202, object = 20925, at = { 1445, 71.53, 51.19 },
+        { id = "h40-theramore-docks", complete = 1202, at = { 1445, 71.53, 51.19 },
           note = { ru = "На юго-восток к Терамору: сундучок капитана лежит под водой у причалов - подплывайте со "
                        .. "стороны моря, к стражникам на причале (53-57) не приближайтесь.",
                    en = "South-east to Theramore: the Captain's Footlocker lies underwater by the docks - swim in from "
@@ -517,7 +517,7 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Wyrmbog 1 (40)
         ------------------------------------------------------------------
-        { complete = { [1166] = { 1 } }, object = 19904, at = { 1445, 44.53, 66.04 },
+        { id = "h37-q1166-complete", complete = { [1166] = { 1 } }, at = { 1445, 44.53, 66.04 },
           note = { ru = "На запад к Драконьей топи: понюшка Мок'Морокка в разрушенной хижине огров.",
                    en = "West to the Wyrmbog: Mok'Morokk's Snuff in a ruined ogre hut." } },
         { id = "h-38-dustwallow-marsh-field", complete = { 1168, 1169 }, at = { 1445, 45.00, 71.50 },
@@ -525,28 +525,28 @@ AdventureGuide.AddLibrarySegment({
                        .. "с опаляющих дракончиков и малышей - 15 огненных языков и 15 пылающих сердец.",
                    en = "The Wyrmbog: Firemane - 15 Scouts, 10 Ash Tails, 5 Scalebanes (41-44); Searing Whelps and "
                        .. "Hatchlings - 15 Searing Tongues and 15 Searing Hearts." } },
-        { complete = { [1166] = { 2 } }, object = 19905, at = { 1445, 38.66, 65.57 },
+        { id = "h37-q1166-complete-2", complete = { [1166] = { 2 } }, at = { 1445, 38.66, 65.57 },
           note = { ru = "На запад: грог Мок'Морокка.", en = "West: Mok'Morokk's Grog." } },
-        { complete = { [1166] = { 3 } }, object = 19906, at = { 1445, 36.64, 69.57 },
+        { id = "h37-q1166-complete-3", complete = { [1166] = { 3 } }, at = { 1445, 36.64, 69.57 },
           note = { ru = "Рядом: сейф Мок'Морокка.", en = "Nearby: Mok'Morokk's Strongbox." } },
-        { turnin = 1177, npc = 4503, at = { 1445, 35.15, 38.26 },
+        { id = "h37-q1177-turnin", turnin = 1177, npc = 4503, at = { 1445, 35.15, 38.26 },
           note = { ru = "На север к дробильщику Грязноногу.", en = "North to Mudcrush Durtfeet." } },
 
         ------------------------------------------------------------------
         -- Brackenwall 3, Wyrmbog 2, Brackenwall end (40-41)
         ------------------------------------------------------------------
-        { turnin = { 1239, 1202 }, npc = 4791, at = { 1445, 35.21, 30.66 },
+        { id = "h37-q1239-turnin", turnin = { 1239, 1202 }, npc = 4791, at = { 1445, 35.21, 30.66 },
           note = { ru = "Назир: голова и бумаги капитана. «Тролль-знахарь» (в Тернистую долину) не берите.",
                    en = "Nazeer: the head and the captain's papers. Skip The Troll Witchdoctor (Stranglethorn)." } },
-        { turnin = 1168, npc = 4502, at = { 1445, 37.37, 31.39 },
+        { id = "h37-q1168-turnin", turnin = 1168, npc = 4502, at = { 1445, 37.37, 31.39 },
           note = { ru = "Тхарг.", en = "Tharg." } },
-        { turnin = 1169, accept = 1170, npc = 4501, at = { 1445, 37.15, 33.09 },
+        { id = "h37-q1169-turnin", turnin = 1169, accept = 1170, npc = 4501, at = { 1445, 37.15, 33.09 },
           note = { ru = "Драз'Зилб.", en = "Draz'Zilb." } },
-        { turnin = { 1166, 1170 }, accept = 1171, npc = 4500, at = { 1445, 36.29, 31.41 },
+        { id = "h37-q1166-turnin", turnin = { 1166, 1170 }, accept = 1171, npc = 4500, at = { 1445, 36.29, 31.41 },
           note = { ru = "Властитель Мок'Морокк.", en = "Overlord Mok'Morokk." } },
-        { turnin = 1171, accept = 1172, npc = 4501, at = { 1445, 37.15, 33.09 },
+        { id = "h37-q1171-turnin", turnin = 1171, accept = 1172, npc = 4501, at = { 1445, 37.15, 33.09 },
           note = { ru = "Драз'Зилб.", en = "Draz'Zilb." } },
-        { complete = 1172, object = 20359, at = { 1445, 48.48, 74.00 },
+        { id = "h37-q1172-complete", complete = 1172, at = { 1445, 48.48, 74.00 },
           note = { ru = "Снова в Драконью топь: 5 яиц Ониксии в гнездах среди дракончиков.",
                    en = "Back to the Wyrmbog: 5 Eggs of Onyxia in the nests among the whelps." } },
         -- End-of-segment checkpoint of the plan: the Dustwallow quests alone reach it (no grind in the validator's

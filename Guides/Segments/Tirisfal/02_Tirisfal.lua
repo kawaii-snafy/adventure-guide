@@ -94,7 +94,7 @@ AdventureGuide.AddLibrarySegment({
         { id = "ud02-eleanor", turnin = { 86784, 96656 }, accept = 96607, npc = 265812, at = { 1420, 57.28, 55.49 },
           note = { ru = "Элинор Шеклтон в лагере к югу от дороги.",
                    en = "Eleanor Shackleton at the camp south of the road." } },
-        { id = "ud02-campfire", complete = 96607, object = 460003, at = { 1420, 57.17, 55.55 },
+        { id = "ud02-campfire", complete = 96607, at = { 1420, 57.17, 55.55 },
           note = { ru = "Сядьте у костра (/sit) и ждите около минуты, пока не появится бафф отдыха.",
                    en = "Sit at the campfire (/sit) and wait about a minute for the rest buff." } },
         { id = "ud02-eleanor-2", turnin = 96607, accept = 96658, npc = 265812, at = { 1420, 57.28, 55.49 },
@@ -120,7 +120,7 @@ AdventureGuide.AddLibrarySegment({
           at = { 1420, 60.59, 51.76 },
           note = { ru = "Палач Зиганд в центре Брилла.", en = "Executor Zygand in the middle of Brill." } },
         -- 99134: seven Deathguards stand within 60 yd of Zygand (by him, at the stables and by the inn).
-        { id = "ud02-motivator-bg", complete = 99134, use = 286176, at = { 1420, 60.9, 52.3 },
+        { id = "ud02-motivator-bg", complete = 99134, at = { 1420, 60.9, 52.3 },
           note = { ru = "Сразу здесь: используйте Мотиватор палача (кнопка предмета) на 5 стражниках смерти — они "
                        .. "стоят рядом с Зигандом, у конюшни и у таверны.",
                    en = "Right here: use the Executor's Motivator (item button) on 5 Deathguards - they stand next "
@@ -208,7 +208,7 @@ AdventureGuide.AddLibrarySegment({
           note = { ru = "Аптекарь Йохан.", en = "Apothecary Johaan." } },
         { id = "ud02-zygand-2", turnin = { 427, 99141, 99134 }, accept = 370, npc = 1515, at = { 1420, 60.59, 51.76 },
           note = { ru = "Палач Зиганд.", en = "Executor Zygand." } },
-        { id = "ud02-wanted", accept = 398, object = 711, at = { 1420, 60.74, 51.50 },
+        { id = "ud02-wanted", accept = 398, at = { 1420, 60.74, 51.50 },
           note = { ru = "Плакат «Разыскивается» рядом с Зигандом: Глаз Личинки.",
                    en = "The Wanted poster next to Zygand: Maggot Eye." } },
         { id = "ud02-shari-99144", turnin = 99144, npc = 246152, at = { 1420, 60.22, 52.66 },
@@ -293,7 +293,7 @@ AdventureGuide.AddLibrarySegment({
         { id = "ud02-zygand-3", turnin = 398, npc = 1515, at = { 1420, 60.59, 51.76 },
           note = { ru = "Палач Зиганд. Из наград берите доспехи, которые носит ваш класс.",
                    en = "Executor Zygand. Rewards: pick the armour your class can wear." } },
-        { id = "ud02-letter", accept = 361, use = 2839, optional = true, at = { 1420, 61.58, 52.60 },
+        { id = "ud02-letter", accept = 361, optional = true, at = { 1420, 61.58, 52.60 },
           note = { ru = "Если со скелетов Мельниц Агамандов выпало Письмо Иветте — используйте его. "
                        .. "Нет письма — пропустите этот и следующий шаг.",
                    en = "If A Letter to Yvette dropped from the Agamand Mills skeletons, use it. "
@@ -425,7 +425,7 @@ AdventureGuide.AddLibrarySegment({
                    en = "Collect 8 Bottles of Whispering Elixir - on the ground and on the walls in the middle of "
                        .. "Shadowvale. On the way: Shadowvale Lurchers and Mystics - Faintly Glowing Bones (6) for "
                        .. "Hilda, finished on the way back." } },
-        { id = "ud02-crystal", complete = 99153, object = 694895, at = { 1420, 9.74, 69.43 },
+        { id = "ud02-crystal", complete = 99153, at = { 1420, 9.74, 69.43 },
           note = { ru = "Светящийся осколок кристалла лежит внизу, на юге Тенистой долины. Шепчущие ужасы — "
                        .. "элита, обходите.",
                    en = "The Glowing Crystal Fragment lies down below in the south of Shadowvale. Whispering "

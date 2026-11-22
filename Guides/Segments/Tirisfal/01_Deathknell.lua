@@ -150,7 +150,7 @@ AdventureGuide.AddLibrarySegment({
         { id = "ud01-fipps", collect = { [16333] = 1 }, npc = 1919, at = { 1420, 36.68, 61.56 },
           note = { ru = "Убейте Сэмюэла Фиппса (5 ур.) к северу от лагеря и заберите его останки.",
                    en = "Kill Samuel Fipps (level 5) north of the camp and loot Samuel's Remains." } },
-        { id = "ud01-marla-grave", complete = 6395, object = 178090, at = { 1420, 31.17, 65.08 },
+        { id = "ud01-marla-grave", complete = 6395, at = { 1420, 31.17, 65.08 },
           ok = "travel-revisit", -- the grave takes Samuel's Remains: Fipps (ud01-fipps) dies after 6395 is taken
           note = { ru = "Вернитесь в деревню и кликните Могилу Марлы у церкви: в неё кладут останки Сэмюэла.",
                    en = "Back in the village, click Marla's Grave by the church: Samuel's Remains go into it." } },

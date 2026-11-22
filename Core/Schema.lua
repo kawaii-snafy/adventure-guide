@@ -36,8 +36,8 @@ for _, a in ipairs(Schema.ACTION_ORDER) do Schema.ACTIONS[a] = true end
 -- Non-action keys allowed on a step.
 Schema.STEP_FIELDS = {
     id = "string", at = "table", radius = "number", npc = "id-list",
-    object = "id-list", note = "text", reward = "table", gossip = "number",
-    use = "number", bg = "boolean", class = "token-list", race = "token-list",
+    note = "text", reward = "table", gossip = "number",
+    bg = "boolean", class = "token-list", race = "token-list",
     faction = "string", spells = "text-list", optional = "boolean",
     ok = "code-list", -- acknowledged validator warnings (offline tools only; the engine ignores it)
 }
@@ -391,7 +391,6 @@ function Schema.NormalizeStep(def, where, errors)
         end
     end
     if def.npc ~= nil then step.npc = normIdList(def.npc, "npc", where, errors) end
-    if def.object ~= nil then step.object = normIdList(def.object, "object", where, errors) end
     if def.note ~= nil then
         if not isText(def.note) then addErr(errors, where, "note must be a string or {ru=..., en=...}")
         else step.note = def.note end
@@ -416,10 +415,6 @@ function Schema.NormalizeStep(def, where, errors)
     if def.gossip ~= nil then
         if not isPosInt(def.gossip) then addErr(errors, where, "gossip must be a positive option index")
         else step.gossip = def.gossip end
-    end
-    if def.use ~= nil then
-        if not isPosInt(def.use) then addErr(errors, where, "use must be an item id")
-        else step.use = def.use end
     end
     if def.bg ~= nil then
         if type(def.bg) ~= "boolean" then addErr(errors, where, "bg must be boolean")

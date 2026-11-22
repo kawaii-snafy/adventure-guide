@@ -67,7 +67,7 @@ AdventureGuide.AddLibrarySegment({
               en = "North along the road: Kaga Wildhoof's camp south of Bloodhoof Village.",
           } },
         -- CONFIRM: the campfire objective of 96605 works as in Tirisfal (sit at the camp's fire).
-        { id = "mul02-campfire", complete = 96605, object = 460003, at = { 1412, 46.20, 67.30 },
+        { id = "mul02-campfire", complete = 96605, at = { 1412, 46.20, 67.30 },
           note = {
               ru = "Сядьте у костра (/sit) и ждите около минуты, пока не появится бафф отдыха.",
               en = "Sit at the campfire (/sit) and wait about a minute for the rest buff.",
@@ -189,7 +189,7 @@ AdventureGuide.AddLibrarySegment({
         -- Bloodhoof Village, visit 2 (level 8)
         ------------------------------------------------------------------
         -- CONFIRM: Kyle the Frenzied at 46.3, 62.3 (DB) takes the Tender Strider Meat of mul02-west.
-        { id = "mul02-kyle", complete = 99411, use = 287505, at = { 1412, 46.28, 62.34 },
+        { id = "mul02-kyle", complete = 99411, at = { 1412, 46.28, 62.34 },
           ok = "travel-revisit", -- the first village visit passes Kyle, but the meat comes from mul02-west
           note = {
               ru = "Kyle the Frenzied бегает по деревне: используйте на нём Tender Strider Meat.",
@@ -213,14 +213,14 @@ AdventureGuide.AddLibrarySegment({
         -- enough of them), so a step for them alone would be done early, become the forward anchor and skip the
         -- Tender Strider Meat (collect) of mul02-west. mul02-wellstones finishes all of 771 (the Well Stones are only
         -- at the wells).
-        { id = "mul02-winterhoof", complete = 754, use = 5411, at = { 1412, 51.76, 68.43 },
+        { id = "mul02-winterhoof", complete = 754, at = { 1412, 51.76, 68.43 },
           note = {
               ru = "На юго-восток к колодцу Winterhoof: используйте тотем у колодца. По пути, если ещё нет, подберите 2 "
                   .. "янтарных жёлудя (Ambercorn) под деревьями - у 50.4, 64.2 и 50.1, 66.1 (ещё один у 49.0, 68.7).",
               en = "South-east to the Winterhoof Water Well: use the totem at the well. On the way, if you do not have "
                   .. "them yet, pick 2 Ambercorns under the trees - at 50.4, 64.2 and 50.1, 66.1 (one more at 49.0, 68.7).",
           } },
-        { id = "mul02-wellstones", complete = 771, object = { 2910, 2912 }, at = { 1412, 51.80, 68.60 },
+        { id = "mul02-wellstones", complete = 771, at = { 1412, 51.80, 68.60 },
           note = {
               ru = "Там же 2 камня колодца (Well Stone). Жёлудей не хватает - деревья у 49.0, 68.7 и 50.1, 66.1.",
               en = "Two Well Stones at the same well. Ambercorns missing: the trees at 49.0, 68.7 and 50.1, 66.1.",
@@ -260,7 +260,7 @@ AdventureGuide.AddLibrarySegment({
                   .. "когтей, с пумы ещё бедренная кость для Maur.",
               en = "North: Prairie Stalkers and Flatland Cougars - 6 and 6 claws; one cougar femur for Maur.",
           } },
-        { id = "mul02-crate", turnin = 749, accept = 751, object = 2908, at = { 1412, 51.90, 53.40 },
+        { id = "mul02-crate", turnin = 749, accept = 751, at = { 1412, 51.90, 53.40 },
           note = {
               ru = "На юго-восток к разграбленному каравану: запечатанный ящик у повозки.",
               en = "South-east to the ravaged caravan: the Sealed Supply Crate by the wagon.",
@@ -280,17 +280,17 @@ AdventureGuide.AddLibrarySegment({
               ru = "Supervisor Fizsprocket в глубине рудника: его планшет.",
               en = "Supervisor Fizsprocket deep in the mine: his clipboard.",
           } },
-        { id = "mul02-plans", accept = 98424, use = 281031, at = { 1412, 61.20, 49.30 },
+        { id = "mul02-plans", accept = 98424, at = { 1412, 61.20, 49.30 },
           note = {
               ru = "С него же падают Mulgore Expansion Plans: начните задание из сумки.",
               en = "He also drops the Mulgore Expansion Plans: start the quest from your bags.",
           } },
-        { id = "mul02-notes", complete = { [98424] = { 2 } }, object = 673496, at = { 1412, 61.67, 47.31 },
+        { id = "mul02-notes", complete = { [98424] = { 2 } }, at = { 1412, 61.67, 47.31 },
           note = {
               ru = "Записка на земле рядом, у 61.7, 47.3.",
               en = "A document on the ground close by, at 61.7, 47.3.",
           } },
-        { id = "mul02-notes-2", complete = 98424, object = { 673494, 673497 }, at = { 1412, 58.80, 46.90 },
+        { id = "mul02-notes-2", complete = 98424, at = { 1412, 58.80, 46.90 },
           note = {
               ru = "Ещё две на выходе из рудника: у 59.0, 46.4 и 58.6, 47.3.",
               en = "Two more on the way out of the mine: at 59.0, 46.4 and 58.6, 47.3.",
@@ -329,7 +329,7 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- West and north-west: the dig site, Seer Wiserunner, Thunderhorn Water Well (level 10)
         ------------------------------------------------------------------
-        { id = "mul02-forge", complete = 746, object = 17190, at = { 1412, 33.10, 54.80 },
+        { id = "mul02-forge", complete = 746, at = { 1412, 33.10, 54.80 },
           note = {
               ru = "На запад к раскопкам дворфов: 5 сломанных инструментов из кузни.",
               en = "West to the dwarven dig site: 5 Broken Tools from the forge.",

@@ -306,26 +306,26 @@ local function activeRoute()
     return ns.Engine and ns.Engine:GetRoute() or nil
 end
 
---- Localized quest title: client cache -> route data -> "Quest #id".
+--- Localized quest title: client cache -> QuestieDB -> "Quest #id".
 function Steps:QuestTitle(q)
     local t = ns.Compat.GetQuestTitle(q)
     if t then return t end
-    t = ns.Registry:Lookup(activeRoute(), "quests", q)
+    t = ns.QuestieDB and ns.QuestieDB:QuestTitle(q)
     if t then return t end
     return L().QUEST_FALLBACK:format(q)
 end
 
---- Localized item name: client cache -> route data -> "Item #id".
+--- Localized item name: client cache -> QuestieDB -> "Item #id".
 function Steps:ItemName(item)
     local t = ns.Compat.ItemName(item)
     if t then return t end
-    t = ns.Registry:Lookup(activeRoute(), "items", item)
+    t = ns.QuestieDB and ns.QuestieDB:ItemName(item)
     if t then return t end
     return L().ITEM_FALLBACK:format(item)
 end
 
---- Localized place name (fp/fly/sethearth/hearth): the client's area name (route data
--- `places[place].area`) -> route data `places` text -> the enUS name.
+--- Localized place name (fp/fly/sethearth/hearth): the client's area name (route place alias's
+-- `area`) -> route alias text -> the enUS name.
 function Steps:PlaceName(place)
     if type(place) ~= "string" then return L().UNKNOWN_PLACE end
     local route = activeRoute()

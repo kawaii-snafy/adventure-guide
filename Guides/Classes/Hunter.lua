@@ -193,7 +193,7 @@ insert({
                        .. "Возьмите задание, потом откройте окно обучения.",
                    en = "Thotar: level 10 training and Taming the Beast, the pet chain. Take the quest, then open the "
                        .. "training window." } },
-        { id = "hun-dur-boar", complete = 6062, use = 15917, at = { 1411, 51.7, 46.0 },
+        { id = "hun-dur-boar", complete = 6062, at = { 1411, 51.7, 46.0 },
           note = { ru = "Жезл приручения (кнопка задания) на Матёрого пятнистого вепря — ближайшие пасутся сразу к югу "
                        .. "от Колючего Холма. Пока идёт приручение, зверь не должен вас бить: начинайте издалека.",
                    en = "Taming Rod (quest item button) on a Dire Mottled Boar, just south of Razor Hill. The beast "
@@ -201,14 +201,14 @@ insert({
         { id = "hun-dur-6083", turnin = 6062, accept = 6083, npc = 3171, at = THOTAR,
           note = { ru = "Обратно к Тотару: следующий зверь — прибрежный краб.",
                    en = "Back to Thotar: the next beast is a Surf Crawler." } },
-        { id = "hun-dur-crawler", complete = 6083, use = 15919, at = { 1411, 58.9, 28.3 },
+        { id = "hun-dur-crawler", complete = 6083, at = { 1411, 58.9, 28.3 },
           note = { ru = "На северо-восток к берегу (~650 ярдов): Прибрежный краб, ближайшие — у 59,28.",
                    en = "North-east to the coast (~650 yd): a Surf Crawler, the nearest ones around 59,28." } },
         { id = "hun-dur-6082", turnin = 6083, accept = 6082, npc = 3171, at = THOTAR,
           note = { ru = "Обратно к Тотару: последний зверь — бронированный скорпид.",
                    en = "Back to Thotar: the last beast is an Armored Scorpid." } },
         -- CONFIRM: the beast tamed with the Taming Rod stays as the hunter's pet (as in the original game)
-        { id = "hun-dur-scorpid", complete = 6082, use = 15920, at = { 1411, 51.0, 37.7 },
+        { id = "hun-dur-scorpid", complete = 6082, at = { 1411, 51.0, 37.7 },
           note = { ru = "Бронированный скорпид к северу от Колючего Холма (51,38). Прирученный зверь остаётся вашим "
                        .. "питомцем — скорпид хорошо держит удары.",
                    en = "An Armored Scorpid north of Razor Hill (51,38). The tamed beast stays with you as your pet; "
@@ -272,18 +272,18 @@ insert({
                        .. "питомца. Возьмите задание, потом откройте окно обучения.",
                    en = "Yaw at the north edge of the village: level 8 and 10 training and Taming the Beast, the pet "
                        .. "chain. Take the quest, then open the training window." } },
-        { id = "hun-mul-plainstrider", complete = 6061, use = 15914, at = { 1412, 43.5, 56.1 },
+        { id = "hun-mul-plainstrider", complete = 6061, at = { 1412, 43.5, 56.1 },
           note = { ru = "Жезл приручения (кнопка задания) на Взрослого долгонога к северо-западу от Яу. Начинайте "
                        .. "издалека: зверь не должен вас бить, пока идёт приручение.",
                    en = "Taming Rod (quest item button) on an Adult Plainstrider north-west of Yaw. Start from range: "
                        .. "the beast must not hit you during the cast." } },
         { id = "hun-mul-6087", turnin = 6061, accept = 6087, npc = 3065, at = YAW,
           note = { ru = "Обратно к Яу: следующий — степной охотник.", en = "Back to Yaw: next, a Prairie Stalker." } },
-        { id = "hun-mul-stalker", complete = 6087, use = 15915, at = { 1412, 46.5, 54.9 },
+        { id = "hun-mul-stalker", complete = 6087, at = { 1412, 46.5, 54.9 },
           note = { ru = "Степной охотник к северу от Яу (46,55).", en = "A Prairie Stalker north of Yaw (46,55)." } },
         { id = "hun-mul-6088", turnin = 6087, accept = 6088, npc = 3065, at = YAW,
           note = { ru = "Обратно к Яу: последний — Налётчик.", en = "Back to Yaw: the last one is a Swoop." } },
-        { id = "hun-mul-swoop", complete = 6088, use = 15916, at = { 1412, 45.5, 54.6 },
+        { id = "hun-mul-swoop", complete = 6088, at = { 1412, 45.5, 54.6 },
           note = { ru = "Налётчик к северу от Яу (45,55). Прирученный зверь остаётся вашим питомцем.",
                    en = "A Swoop north of Yaw (45,55). The tamed beast stays with you as your pet." } },
         { id = "hun-mul-6089", turnin = 6088, accept = 6089, npc = 3065, at = YAW,
@@ -317,7 +317,7 @@ insert({
         { id = "hun-zep-letter", accept = 92482, npc = 251361, at = RORIAN,
           note = { ru = "Rorian даёт и классовое задание охотника: «Путь охотника» (The Way of the Hunter).",
                    en = "Rorian also gives the hunter class quest: The Way of the Hunter." } },
-        { id = "hun-zep-tairee", turnin = 92482, use = 282421, npc = 251376, at = TAIREE,
+        { id = "hun-zep-tairee", turnin = 92482, npc = 251376, at = TAIREE,
           note = { ru = "Прочитайте «Нацарапанную записку» (сумка), затем поговорите с Tai'ree Farsight рядом.",
                    en = "Read the Scribbled Note from your bags, then talk to Tai'ree Farsight next to him." } },
     },

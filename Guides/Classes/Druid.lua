@@ -153,7 +153,7 @@ AdventureGuide.AddLibraryInsert({
               ru = "Rorian даёт и классовое задание друида: «Ученик природы» (A Student of Nature).",
               en = "Rorian also gives the druid class quest: A Student of Nature.",
           } },
-        { id = "dru-zep-xyton", turnin = 92485, use = 282420, npc = 251373, at = { 2521, 41.66, 23.33 },
+        { id = "dru-zep-xyton", turnin = 92485, npc = 251373, at = { 2521, 41.66, 23.33 },
           note = {
               ru = "Классовое задание: прочитайте «Сложенный пергамент» (сумка), "
                   .. "затем поговорите с Xyton.",
@@ -521,7 +521,7 @@ AdventureGuide.AddLibraryInsert({
     class = "DRUID",
     race = "Tauren",
     steps = {
-        { id = "dru-mul-lunaclaw", complete = 6002, use = 15710, npc = 12144, at = { 1413, 41.96, 60.79 },
+        { id = "dru-mul-lunaclaw", complete = 6002, npc = 12144, at = { 1413, 41.96, 60.79 },
           note = { ru = "200 м на запад от лагеря Таурахо, Лунный камень: используйте лунную пыль, убейте Лунного Когтя "
                        .. "(12-й уровень: «Гнев деревьев», «Лунный огонь», лечитесь «Омоложением») и поговорите с его "
                        .. "духом. Потом обратно в лагерь.",
@@ -708,7 +708,7 @@ AdventureGuide.AddLibraryInsert({
               ru = "На восток ко входу в Курганы Стражей Бури (Stormrage Barrow Dens).",
               en = "East to the entrance of the Stormrage Barrow Dens.",
           } },
-        { id = "dru-cat-relics", complete = 98404, object = { 672821, 673094, 673093 }, at = { 1450, 74.0, 66.2 },
+        { id = "dru-cat-relics", complete = 98404, at = { 1450, 74.0, 66.2 },
           note = {
               ru = "Вглубь пещеры и через мост: три реликвии у статуй кошек - Клык (72.4, 66.0), Безмолвная "
                   .. "тень (шар у статуи, 74.4, 65.4) и Коготь (ниша, 75.2, 67.2).",
@@ -758,7 +758,7 @@ AdventureGuide.AddLibraryInsert({
         { id = "dru-cat-tau-dens", go = true, at = { 1450, 72.15, 62.18 }, radius = 15,
           note = { ru = "На восток ко входу в Курганы Стражей Бури (Stormrage Barrow Dens).",
                    en = "East to the entrance of the Stormrage Barrow Dens." } },
-        { id = "dru-cat-tau-relics", complete = 98342, object = { 672821, 673094, 673093 }, at = { 1450, 74.0, 66.2 },
+        { id = "dru-cat-tau-relics", complete = 98342, at = { 1450, 74.0, 66.2 },
           note = { ru = "Вглубь пещеры и через мост: три реликвии у статуй кошек - Клык (72.4, 66.0), Безмолвная тень (шар "
                        .. "у статуи, 74.4, 65.4) и Коготь (ниша, 75.2, 67.2).",
                    en = "Deep into the cave and over the bridge: three relics at the cat statues - the Fang (72.4, 66.0), the "
@@ -1118,7 +1118,7 @@ AdventureGuide.AddLibraryInsert({
     before = "h-54-marshal-arrive",
     class = "DRUID",
     steps = {
-        { id = "dru-bloodcap", complete = { [9052] = { 2 } }, object = 164958, at = { 1449, 72.00, 45.70 },
+        { id = "dru-bloodcap", complete = { [9052] = { 2 } }, at = { 1449, 72.00, 45.70 },
           note = {
               ru = "От трупа на север вдоль восточного края: побеги кровоцвета (маленькие красные растения, 68-76, "
                   .. "23-58) - доберите 8 кровошляпочников (ещё побеги - у Укрытия Маршалла).",
@@ -1158,7 +1158,7 @@ AdventureGuide.AddLibraryInsert({
     after = "h55-ungoro-springs-north",
     class = "DRUID",
     steps = {
-        { id = "dru-devilsaur", complete = 9051, use = 22432, at = { 1449, 31.19, 36.42 },
+        { id = "dru-devilsaur", complete = 9051, at = { 1449, 31.19, 36.42 },
           note = {
               ru = "Здесь же, к северу от горячих источников (31, 36), бродит девизавр (элита 54-56; ещё один - севернее, "
                   .. "35, 22). Подкрадитесь, уколите его шипом девизавра и уходите (Порыв, походный облик) - убивать не "

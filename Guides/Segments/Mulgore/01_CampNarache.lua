@@ -49,7 +49,7 @@ AdventureGuide.AddLibrarySegment({
               en = "Greatmother Hawkwind at the well south-east of the camp. On the way: kill Plainstriders (7 meat, "
                   .. "7 feathers); finish them after the pitcher.",
           } },
-        { id = "mul01-pitcher", complete = 753, object = 2907, at = { 1412, 49.00, 81.20 },
+        { id = "mul01-pitcher", complete = 753, at = { 1412, 49.00, 81.20 },
           note = {
               ru = "Кувшин с водой стоит прямо у колодца.",
               en = "The Water Pitcher stands right at the well.",
@@ -121,7 +121,7 @@ AdventureGuide.AddLibrarySegment({
               ru = "Chief Sharptusk Thornmantle в восточном конце ущелья.",
               en = "Chief Sharptusk Thornmantle at the east end of the ravine.",
           } },
-        { id = "mul01-map", accept = 781, use = 4851, object = 3076, at = { 1412, 59.80, 82.20 },
+        { id = "mul01-map", accept = 781, at = { 1412, 59.80, 82.20 },
           note = {
               ru = "Испачканная карта на земле в южной части ущелья: подберите и начните задание.",
               en = "The Dirt-stained Map on the ground in the south of the ravine: loot it and start the quest.",
@@ -131,7 +131,7 @@ AdventureGuide.AddLibrarySegment({
               ru = "Добейте кабанов к югу от выхода из ущелья: 8 рыл и 8 окороков.",
               en = "Finish the battleboars south of the ravine exit: 8 snouts and 8 flanks.",
           } },
-        { id = "mul01-fire", turnin = 95805, object = 660739, at = { 1412, 56.60, 88.70 },
+        { id = "mul01-fire", turnin = 95805, at = { 1412, 56.60, 88.70 },
           note = {
               ru = "Ритуальный костёр к югу от ущелья.",
               en = "The Ritual Fire south of the ravine.",

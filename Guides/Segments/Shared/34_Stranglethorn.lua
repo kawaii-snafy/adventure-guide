@@ -89,14 +89,14 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Grom'gol Base Camp (34)
         ------------------------------------------------------------------
-        { accept = 570, npc = 2465, at = { 1434, 32.12, 29.24 },
+        { id = "h34-q570-accept", accept = 570, npc = 2465, at = { 1434, 32.12, 29.24 },
           note = { ru = "Провозвестник Мок'тардин. Когти и клык - позже, у тенебрюхих пантер к юго-востоку.",
                    en = "Far Seer Mok'thardin. The claws and the fang come later, from the Shadowmaw cats south-east." } },
-        { accept = 568, npc = 2464, at = { 1434, 32.17, 28.90 },
+        { id = "h34-q568-accept", accept = 568, npc = 2464, at = { 1434, 32.17, 28.90 },
           note = { ru = "Командир Агро'гош: 15 ящеров-кнутохвостов.", en = "Commander Aggro'gosh: 15 Lashtail Raptors." } },
-        { accept = 581, npc = 2497, at = { 1434, 32.16, 27.72 },
+        { id = "h34-q581-accept", accept = 581, npc = 2497, at = { 1434, 32.16, 27.72 },
           note = { ru = "Нимбойя.", en = "Nimboya." } },
-        { accept = { 596, 629 }, npc = 2519, at = { 1434, 32.27, 27.71 },
+        { id = "h34-q596-accept", accept = { 596, 629 }, npc = 2519, at = { 1434, 32.27, 27.71 },
           note = { ru = "Кин'вилай: ожерелья Кровавых костей падают со всех троллей Кровавого Скальпа.",
                    en = "Kin'weelay: the Bloody Bone Necklaces drop from every Bloodscalp troll." } },
         { id = "h34-fp-gromgol", fp = "Grom'gol Base Camp", npc = 1387, at = { 1434, 32.54, 29.35 },
@@ -119,11 +119,11 @@ AdventureGuide.AddLibrarySegment({
           note = { ru = "К туннелю в Пиратскую Бухту.", en = "To the tunnel into Booty Bay." } },
         { id = "h-34-booty-bay", accept = 575, npc = 2495, at = { 1434, 28.29, 77.59 },
           note = { ru = "Дриззлик на втором ярусе домов.", en = "Drizzlik on the second level of buildings." } },
-        { accept = 605, npc = 2498, at = { 1434, 27.12, 77.21 },
+        { id = "h34-q605-accept", accept = 605, npc = 2498, at = { 1434, 27.12, 77.21 },
           note = { ru = "Шиззи Пуззырикс на нижнем этаже таверны.", en = "Crank Fizzlebub on the inn's bottom floor." } },
-        { accept = { 189, 213 }, npc = 737, at = { 1434, 27.00, 77.13 },
+        { id = "h34-q189-accept", accept = { 189, 213 }, npc = 737, at = { 1434, 27.00, 77.13 },
           note = { ru = "Кебок на верхнем этаже таверны.", en = "Kebok on the inn's top floor." } },
-        { accept = 201, npc = 773, at = { 1434, 26.95, 77.21 },
+        { id = "h34-q201-accept", accept = 201, npc = 773, at = { 1434, 26.95, 77.21 },
           note = { ru = "Кразек рядом.", en = "Krazek next to him." } },
         { id = "h34-fp-bootybay", fp = "Booty Bay", npc = 2858, at = { 1434, 26.87, 77.10 },
           note = { ru = "Грингер рядом: откройте карту полётов.", en = "Gringer next to them: open the flight map." } },
@@ -144,57 +144,57 @@ AdventureGuide.AddLibrarySegment({
                    en = "North to Hemet Nesingwary's camp, 2 minutes. On the way, in the ruins north of Grom'gol, kill "
                        .. "Bloodscalp trolls: tusks (581), ears (189), necklaces (596) - you finish them in their village "
                        .. "in the north-west. The camp is found - Investigate the Camp is done. Barnil Stonepot." } },
-        { turnin = { 5762, 583 }, accept = 194, npc = 715, at = { 1434, 35.66, 10.81 },
+        { id = "h34-q5762-turnin", turnin = { 5762, 583 }, accept = 194, npc = 715, at = { 1434, 35.66, 10.81 },
           note = { ru = "Хеминг Эрнестуэй (Хемет Несингвари).", en = "Hemet Nesingwary." } },
-        { accept = 185, npc = 717, at = { 1434, 35.62, 10.62 },
+        { id = "h34-q185-accept", accept = 185, npc = 717, at = { 1434, 35.62, 10.62 },
           note = { ru = "Ажек Руак.", en = "Ajeck Rouack." } },
-        { accept = 190, npc = 718, at = { 1434, 35.55, 10.55 },
+        { id = "h34-q190-accept", accept = 190, npc = 718, at = { 1434, 35.55, 10.55 },
           note = { ru = "Сэр С. Дж. Эрлгедин.", en = "Sir S. J. Erlgadin." } },
         { id = "h-34-stranglethorn-vale-field", complete = { 185, 190, 575 }, at = { 1434, 38.50, 11.41 },
           note = { ru = "Вокруг лагеря: 10 молодых тигров (запад и юг), 10 молодых пантер (восток), 2 большие шкуры "
                        .. "речных кроколисков из реки у лагеря.",
                    en = "Around the camp: 10 young tigers (west and south), 10 young panthers (east), 2 large skins "
                        .. "from the river crocolisks in the river by the camp." } },
-        { turnin = 185, accept = 186, npc = 717, at = { 1434, 35.62, 10.62 },
+        { id = "h34-q185-turnin", turnin = 185, accept = 186, npc = 717, at = { 1434, 35.62, 10.62 },
           note = { ru = "Ажек Руак.", en = "Ajeck Rouack." } },
-        { turnin = 190, accept = 191, npc = 718, at = { 1434, 35.55, 10.55 },
+        { id = "h34-q190-turnin", turnin = 190, accept = 191, npc = 718, at = { 1434, 35.55, 10.55 },
           note = { ru = "Сэр С. Дж. Эрлгедин.", en = "Sir S. J. Erlgadin." } },
-        { complete = { 186, 191 }, at = { 1434, 29.81, 12.05 },
+        { id = "h34-q186-complete", complete = { 186, 191 }, at = { 1434, 29.81, 12.05 },
           note = { ru = "На запад: 10 тигров и 10 пантер между лагерем и деревней троллей.",
                    en = "West: 10 tigers and 10 panthers between the camp and the troll village." } },
-        { complete = { 194, 605 }, at = { 1434, 25.39, 16.72 },
+        { id = "h34-q194-complete", complete = { 194, 605 }, at = { 1434, 25.39, 16.72 },
           note = { ru = "Юго-западнее: 10 ящеров Тернистой долины и хрустальные василиски (10 осколков Поющего "
                        .. "кристалла).",
                    en = "South-west of them: 10 Stranglethorn Raptors and Crystal Spine Basilisks (10 Singing "
                        .. "Crystal Shards)." } },
-        { complete = { 581, 189 }, at = { 1434, 25.03, 11.38 },
+        { id = "h34-q581-complete", complete = { 581, 189 }, at = { 1434, 25.03, 11.38 },
           note = { ru = "Внешняя часть деревни Кровавого Скальпа (разведчики, мистики, охотники 34-35): доберите 9 "
                        .. "клыков и 15 ушей; ожерелья (596) копите. Вглубь, к вождям, не ходите.",
                    en = "The outer Bloodscalp village (scouts, mystics, hunters 34-35): finish the 9 tusks and 15 ears; "
                        .. "keep the necklaces (596). Do not go deep, to the chiefs." } },
-        { turnin = 194, accept = 195, npc = 715, at = { 1434, 35.66, 10.81 },
+        { id = "h34-q194-turnin", turnin = 194, accept = 195, npc = 715, at = { 1434, 35.66, 10.81 },
           note = { ru = "Обратно в лагерь.", en = "Back to the camp." } },
-        { turnin = 186, accept = 187, npc = 717, at = { 1434, 35.62, 10.62 },
+        { id = "h34-q186-turnin", turnin = 186, accept = 187, npc = 717, at = { 1434, 35.62, 10.62 },
           note = { ru = "Ажек Руак.", en = "Ajeck Rouack." } },
-        { turnin = 191, accept = 192, npc = 718, at = { 1434, 35.55, 10.55 },
+        { id = "h34-q191-turnin", turnin = 191, accept = 192, npc = 718, at = { 1434, 35.55, 10.55 },
           note = { ru = "Сэр С. Дж. Эрлгедин.", en = "Sir S. J. Erlgadin." } },
-        { complete = 213, at = { 1434, 44.51, 20.39 },
+        { id = "h34-q213-complete", complete = 213, at = { 1434, 44.51, 20.39 },
           note = { ru = "На юго-восток к озеру Назферити: геологи Торговой компании на восточном берегу - 8 упавших "
                        .. "кристаллов. Осторожно: штейгер Коззл (38) и крошшер.",
                    en = "South-east to Lake Nazferiti: Venture Co. Geologists on the east shore - 8 Tumbled "
                        .. "Crystals. Mind Foreman Cozzle (38) and the shredder." } },
-        { complete = { 568, 195 }, at = { 1434, 38.44, 22.65 },
+        { id = "h34-q568-complete", complete = { 568, 195 }, at = { 1434, 38.44, 22.65 },
           note = { ru = "Ящеры-кнутохвосты к западу от озера: каждый засчитывается в оба задания (всего 15).",
                    en = "Lashtail Raptors west of the lake: every kill counts for both quests (15 in all)." } },
-        { complete = 187, at = { 1434, 33.36, 18.50 },
+        { id = "h34-q187-complete", complete = 187, at = { 1434, 33.36, 18.50 },
           note = { ru = "Дальше на запад: 10 старых тигров Тернистой долины.",
                    en = "Further west: 10 Elder Stranglethorn Tigers." } },
-        { turnin = 195, npc = 715, at = { 1434, 35.66, 10.81 },
+        { id = "h34-q195-turnin", turnin = 195, npc = 715, at = { 1434, 35.66, 10.81 },
           note = { ru = "Обратно в лагерь. Следующий ящер (196, 41) - позже.",
                    en = "Back to the camp. The next raptor quest (196, 41) is for later." } },
-        { turnin = 187, accept = 188, npc = 717, at = { 1434, 35.62, 10.62 },
+        { id = "h34-q187-turnin", turnin = 187, accept = 188, npc = 717, at = { 1434, 35.62, 10.62 },
           note = { ru = "Ажек Руак.", en = "Ajeck Rouack." } },
-        { complete = 188, at = { 1434, 31.84, 16.45 },
+        { id = "h34-q188-complete", complete = 188, at = { 1434, 31.84, 16.45 },
           note = { ru = "Син'Далл (37, в незаметности) бродит на холме к юго-западу от лагеря - лапа. Затем на юг в "
                        .. "Гром'гол через развалины троллей.",
                    en = "Sin'Dall (37, stealthed) roams the hill south-west of the camp - his paw. Then south to "
@@ -207,12 +207,12 @@ AdventureGuide.AddLibrarySegment({
           note = { ru = "Командир Агро'гош.", en = "Commander Aggro'gosh." } },
         { id = "h34-gromgol-581", turnin = 581, accept = 582, npc = 2497, at = { 1434, 32.16, 27.72 },
           note = { ru = "Нимбойя.", en = "Nimboya." } },
-        { complete = 569, at = { 1434, 37.10, 30.77 },
+        { id = "h34-q569-complete", complete = 569, at = { 1434, 37.10, 30.77 },
           note = { ru = "Восточнее лагеря, у заставы огров: 10 громил и 5 знахарей из клана Мош'Огг. Редкий Ролох "
                        .. "(38) тоже ходит здесь - обходите.",
                    en = "East of the camp, at the ogre outpost: 10 Mosh'Ogg Brutes and 5 Witch Doctors. The rare "
                        .. "Roloch (38) walks here too - avoid him." } },
-        { complete = { 192, 570 }, at = { 1434, 38.90, 37.87 },
+        { id = "h34-q192-complete", complete = { 192, 570 }, at = { 1434, 38.90, 37.87 },
           note = { ru = "Южнее: 10 тенебрюхих пантер (в незаметности), 8 когтей с них и безупречный тигриный клык с "
                        .. "тигрицы Тернистой долины (появляются на тех же местах).",
                    en = "South: 10 Shadowmaw Panthers (stealthed), 8 claws from them and the Pristine Tigress Fang "
@@ -226,7 +226,7 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Vile Reef, Bloodscalp inner village, Nesingwary (36-37)
         ------------------------------------------------------------------
-        { complete = 629, object = 58, at = { 1434, 24.82, 23.03 },
+        { id = "h34-q629-complete", complete = 629, at = { 1434, 24.82, 23.03 },
           note = { ru = "Коварный риф к западу: обломок таблички с Гри'лека на дне. Мурлоки Соленой Чешуи - ЭЛИТА: "
                        .. "плывите над ними к табличке и сразу назад. Слишком опасно - бросьте 629, но тогда "
                        .. "Кин'вилай не даст «Ожерелье расколотых костей» (598, h-44): оно открывается только после "
@@ -235,7 +235,7 @@ AdventureGuide.AddLibrarySegment({
                        .. "murlocs are ELITE: swim over them to the tablet and straight back. Too risky: abandon 629, "
                        .. "but then Kin'weelay will not offer Split Bone Necklace (598, h-44): it needs both 596 and "
                        .. "629." } },
-        { complete = { 582, 596 }, at = { 1434, 22.52, 10.62 },
+        { id = "h34-q582-complete", complete = { 582, 596 }, at = { 1434, 22.52, 10.62 },
           note = { ru = "На север во внутреннюю деревню Кровавого Скальпа: охотники за головами (20 сушеных голов), "
                        .. "берсерки и знахари 36-37; доберите 25 ожерелий. Вождей Ган'зулаха и Неззилока (40-41) не "
                        .. "трогайте.",
@@ -252,9 +252,9 @@ AdventureGuide.AddLibrarySegment({
                    en = "Target: 35 + 75% (the remaining turn-ins then make 36, enough for the first Desolace "
                        .. "quests). Short: keep killing trolls right here - dense 36-37 camps, quick respawns, heads "
                        .. "and necklaces drop on the side. Alternative: Scarlet Monastery (Graveyard) in a group." } },
-        { turnin = 188, npc = 717, at = { 1434, 35.62, 10.62 },
+        { id = "h34-q188-turnin", turnin = 188, npc = 717, at = { 1434, 35.62, 10.62 },
           note = { ru = "На восток в лагерь Эрнестуэя.", en = "East to Nesingwary's camp." } },
-        { turnin = 192, npc = 718, at = { 1434, 35.55, 10.55 },
+        { id = "h34-q192-turnin", turnin = 192, npc = 718, at = { 1434, 35.55, 10.55 },
           note = { ru = "Последняя пантера (193, 40) - позже.", en = "The last panther quest (193, 40) is for later." } },
         { id = "h34-hearth-gromgol-2", hearth = "Grom'gol Base Camp", at = { 1434, 31.49, 29.75 },
           note = { ru = "Камень возвращения в Гром'гол. На откате - 2 минуты бегом на юг.",

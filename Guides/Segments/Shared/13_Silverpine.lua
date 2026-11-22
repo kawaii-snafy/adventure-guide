@@ -129,7 +129,7 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- North loop: spellbooks, Ivar Patch, Dead Field, spiders (level 13-14)
         ------------------------------------------------------------------
-        { id = "h13-spellbooks", complete = 422, object = 1571, at = { 1421, 52.83, 28.58 },
+        { id = "h13-spellbooks", complete = 422, at = { 1421, 52.83, 28.58 },
           note = { ru = "Дом у дороги на север: на втором этаже Пыльные книги заклинаний (Снадобье Аругала). По пути бейте "
                        .. "медведей у дороги - сердца.",
                    en = "House by the north road: the Dusty Spellbooks on the second floor (Remedy of Arugal). On the way: "
@@ -202,7 +202,7 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- East and south loop: ferry, Grimson, Dalaran camp (level 14-15)
         ------------------------------------------------------------------
-        { id = "h13-ferry", turnin = 438, accept = 439, object = 1593, at = { 1421, 58.44, 34.90 },
+        { id = "h13-ferry", turnin = 438, accept = 439, at = { 1421, 58.44, 34.90 },
           note = { ru = "Старая переправа на восток: щёлкните по лодке у причала. Рядом ходят Руки Когтя "
                        .. "Ворона (15-16).",
                    en = "The old ferry to the east: click the boat at the dock. Hands of Ravenclaw (15-16) "
@@ -210,7 +210,7 @@ AdventureGuide.AddLibrarySegment({
         { id = "h13-grimson", complete = 424, npc = 1972, at = { 1421, 58.58, 44.86 },
           note = { ru = "Гримсон Бледный (15) к югу от переправы: убейте и заберите голову.",
                    en = "Grimson the Pale (15) south of the ferry: kill him and loot his head." } },
-        { id = "h13-dalaran-crate", turnin = 477, accept = 478, object = 1627, at = { 1421, 49.89, 60.33 },
+        { id = "h13-dalaran-crate", turnin = 477, accept = 478, at = { 1421, 49.89, 60.33 },
           note = { ru = "Лагерь Даларана на юго-западе: откройте Даларанский ящик. Ученики кастуют ледяную "
                        .. "стрелу и убегают при малом здоровье. Назад в Гробницу по дороге на северо-запад "
                        .. "(или умрите и воскресните у целителя душ Гробницы).",

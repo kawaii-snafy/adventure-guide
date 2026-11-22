@@ -106,7 +106,7 @@ AdventureGuide.AddLibrarySegment({
         { id = "h27-tb-97538", turnin = 97538, npc = 3024, at = { 1456, 54.14, 47.05 },
           note = { ru = "Центральная вершина: Тах Заиндевевшее Копыто — стручки лихолиста.",
                    en = "Central mesa: Tah Winterhoof - the Mirkweed Pods." } },
-        { accept = 1195, npc = 4721, at = { 1456, 54.97, 51.41 },
+        { id = "h27-q1195-accept", accept = 1195, npc = 4721, at = { 1456, 54.97, 51.41 },
           note = { ru = "Занген Каменное Копыто рядом: «Священное пламя» (лунный колодец в Ясеневом лесу).",
                    en = "Zangen Stonehoof next to her: The Sacred Flame (a moonwell in Ashenvale)." } },
         { id = "h27-tb-6561", turnin = 6561, npc = 9087, at = { 1456, 71.06, 34.19 }, optional = true,
@@ -121,24 +121,24 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- The Barrens north -> Ashenvale south road (level 27)
         ------------------------------------------------------------------
-        { go = true, radius = 40, at = { 1413, 48.12, 5.42 },
+        { id = "h27-go-1413-48-12-5-42", go = true, radius = 40, at = { 1413, 48.12, 5.42 },
           note = { ru = "По дороге на север до Вала Мор'шан (Кадрак), дальше по дороге в Ясеневый лес.",
                    en = "North along the road to Mor'shan Rampart (Kadrak), then on along the road into Ashenvale." } },
         { id = "h-27-torek", accept = 6544, npc = 12858, at = { 1440, 68.34, 75.30 },
           note = { ru = "Торек у дороги: «Атака Торека». Нет его — он возрождается до 5 мин.",
                    en = "Torek by the road: Torek's Assault. Not there: he respawns within 5 min." } },
-        { complete = 6544, at = { 1440, 64.63, 75.34 },
+        { id = "h27-q6544-complete", complete = 6544, at = { 1440, 64.63, 75.34 },
           note = { ru = "Идите за Тореком к Аванпосту Среброкрылых (22-24). Пусть его рейдеры держат врагов; в конце "
                        .. "на балконе — Дуриэль Лунный Огонь.",
                    en = "Follow Torek to Silverwing Outpost (22-24). Let his raiders tank; Duriel Moonfire comes last, on "
                        .. "the balcony." } },
-        { accept = 6503, npc = 12867, at = { 1440, 71.11, 68.12 },
+        { id = "h27-q6503-accept", accept = 6503, npc = 12867, at = { 1440, 71.11, 68.12 },
           note = { ru = "На северо-восток по дороге: Курай'бин — «Ясеневые разведчики».",
                    en = "North-east along the road: Kuray'bin - Ashenvale Outrunners." } },
-        { complete = 6503, at = { 1440, 73.48, 72.25 },
+        { id = "h27-q6503-complete", complete = 6503, at = { 1440, 73.48, 72.25 },
           note = { ru = "9 разведчиков (23-24, в незаметности) вдоль дороги к югу. Шарптэлона (31) пока не трогайте.",
                    en = "9 Outrunners (23-24, stealthed) along the road to the south. Leave Sharptalon (31) for later." } },
-        { turnin = 6503, npc = 12867, at = { 1440, 71.11, 68.12 },
+        { id = "h27-q6503-turnin", turnin = 6503, npc = 12867, at = { 1440, 71.11, 68.12 },
           note = { ru = "Курай'бин.", en = "Kuray'bin." } },
 
         ------------------------------------------------------------------
@@ -147,18 +147,18 @@ AdventureGuide.AddLibrarySegment({
         { id = "h-27-splintertree-arrive", fp = "Splintertree Post", npc = 12616, at = { 1440, 73.18, 61.59 },
           note = { ru = "Застава Расщепленного Дерева: Вульгра — точка полёта.",
                    en = "Splintertree Post: Vhulgra - flight point." } },
-        { turnin = 6544, npc = 12877, at = { 1440, 73.03, 62.47 },
+        { id = "h27-q6544-turnin", turnin = 6544, npc = 12877, at = { 1440, 73.03, 62.47 },
           note = { ru = "Эртог Гневный Клык.", en = "Ertog Ragetusk." } },
-        { accept = 6441, npc = 12724, at = { 1440, 73.06, 61.48 },
+        { id = "h27-q6441-accept", accept = 6441, npc = 12724, at = { 1440, 73.06, 61.48 },
           note = { ru = "Пиксель: «Рога сатиров» (16 штук).", en = "Pixel: Satyr Horns (16 of them)." } },
-        { turnin = 742, accept = 6383, npc = 12696, at = { 1440, 73.78, 61.46 },
+        { id = "h27-q742-turnin", turnin = 742, accept = 6383, npc = 12696, at = { 1440, 73.78, 61.46 },
           note = { ru = "Сенани Громосердая: «Большая охота» сдать и взять следующую — она открывает три трофея.",
                    en = "Senani Thunderheart: turn in The Ashenvale Hunt and take the next one - it unlocks the three "
                        .. "trophies." } },
-        { turnin = 6383, npc = 12696, at = { 1440, 73.78, 61.46 }, -- WCLBox: a talk quest with 0 XP
+        { id = "h27-q6383-turnin", turnin = 6383, npc = 12696, at = { 1440, 73.78, 61.46 }, -- WCLBox: a talk quest with 0 XP
           note = { ru = "Сразу сдайте её (0 опыта): Шадумбра, Урсангус и Шарптэлон теперь дают задания.",
                    en = "Turn it in right away (0 XP): Shadumbra, Ursangous and Sharptalon now start quests." } },
-        { accept = 25, npc = 12737, at = { 1440, 73.67, 60.00 },
+        { id = "h27-q25-accept", accept = 25, npc = 12737, at = { 1440, 73.67, 60.00 },
           note = { ru = "Масток: «Остановка в Когтистых горах» — 12 осквернённых элементалей (Мистральское озеро) и "
                        .. "разведать беседку на озере (48.9, 69.6).",
                    en = "Mastok Wrilehiss: Stonetalon Standstill - 12 Befouled Water Elementals (Mystral Lake) and scout "
@@ -170,30 +170,30 @@ AdventureGuide.AddLibrarySegment({
         { id = "h-27-ashenvale-field-loop", complete = 6441, at = { 1440, 67.10, 54.52 },
           note = { ru = "На северо-запад: сатиры лагеря Фелмуск (25-27) — 16 рогов.",
                    en = "North-west: the Felmusk satyrs (25-27) - 16 horns." } },
-        { complete = 1088, at = { 1440, 62.05, 51.37 },
+        { id = "h27-q1088-complete", complete = 1088, at = { 1440, 62.05, 51.37 },
           note = { ru = "По пути на запад — Приют Рейнвуда: по спирали на вершину дерева, хранитель Гордан (29) — голова.",
                    en = "On the way west - Raynewood Retreat: up the spiral to the top of the tree, Keeper Ordanus (29) - "
                        .. "his head." } },
-        { accept = 24, use = 16304, at = { 1440, 57.50, 56.00 },
+        { id = "h27-q24-accept", accept = 24, at = { 1440, 57.50, 56.00 },
           note = { ru = "Дальше на запад: Шадумбра (28, ночной саблезуб) — голова, щёлкните её.",
                    en = "On west: Shadumbra (28, nightsaber) - her Head, click it." } },
-        { complete = 25, at = { 1440, 48.92, 69.56 },
+        { id = "h27-q25-complete", complete = 25, at = { 1440, 48.92, 69.56 },
           note = { ru = "На юго-запад к Мистральскому озеру: 12 осквернённых элементалей воды (23-25) по берегам и "
                        .. "разведка беседки на озере (48.9, 69.6) — зайдите в неё, иначе задание не сдать.",
                    en = "South-west to Mystral Lake: 12 Befouled Water Elementals (23-25) along the shores, and scout "
                        .. "the gazebo on the lake (48.9, 69.6) - step into it, or the quest cannot be turned in." } },
-        { accept = 1918, use = 16408, at = { 1440, 46.00, 70.00 }, optional = true,
+        { id = "h27-q1918-accept", accept = 1918, at = { 1440, 46.00, 70.00 }, optional = true,
           note = { ru = "Тидресс (27) на западе озера — шар осквернённой воды, щёлкните его (550 опыта у Мастока). "
                        .. "Следующее задание (Зорам'гар) не берите.",
                    en = "Tideress (27) in the west of the lake - Befouled Water Globe, click it (550 XP at Mastok). "
                        .. "Skip the follow-up (Zoram'gar)." } },
-        { accept = 23, use = 16303, at = { 1440, 39.80, 65.20 },
+        { id = "h27-q23-accept", accept = 23, at = { 1440, 39.80, 65.20 },
           note = { ru = "Ещё на запад: Урсангус (25, медведь) — лапа, щёлкните её.",
                    en = "Further west: Ursangous (25, bear) - his Paw, click it." } },
-        { complete = 1195, object = 20806, at = { 1440, 60.20, 72.91 },
+        { id = "h27-q1195-complete", complete = 1195, at = { 1440, 60.20, 72.91 },
           note = { ru = "Назад на восток к лунному колодцу (западнее Аванпоста Среброкрылых): наполните флакон.",
                    en = "Back east to the Ashenvale moonwell (west of Silverwing Outpost): fill the phial." } },
-        { accept = 2, use = 16305, at = { 1440, 75.00, 70.10 },
+        { id = "h27-q2-accept", accept = 2, at = { 1440, 75.00, 70.10 },
           note = { ru = "Шарптэлон (31, гиппогриф) кружит южнее Заставы — коготь, щёлкните его. +3 уровня: зелья наготове.",
                    en = "Sharptalon (31, hippogryph) circles south of the post - his Claw, click it. 3 levels up: have "
                        .. "potions ready." } },
@@ -201,14 +201,14 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Splintertree Post, last visit -> Sun Rock Retreat -> Thunder Bluff (level 28)
         ------------------------------------------------------------------
-        { turnin = 6441, npc = 12724, at = { 1440, 73.06, 61.48 },
+        { id = "h27-q6441-turnin", turnin = 6441, npc = 12724, at = { 1440, 73.06, 61.48 },
           note = { ru = "Пиксель.", en = "Pixel." } },
-        { turnin = 25, npc = 12737, at = { 1440, 73.67, 60.00 },
+        { id = "h27-q25-turnin", turnin = 25, npc = 12737, at = { 1440, 73.67, 60.00 },
           note = { ru = "Масток.", en = "Mastok." } },
-        { turnin = 1918, npc = 12737, at = { 1440, 73.67, 60.00 }, optional = true,
+        { id = "h27-q1918-turnin", turnin = 1918, npc = 12737, at = { 1440, 73.67, 60.00 }, optional = true,
           note = { ru = "Масток: шар воды. «Дже'неу из Служителей Земли» не берите.",
                    en = "Mastok: the water globe. Skip Je'neu of the Earthen Ring." } },
-        { turnin = { 24, 23, 2 }, accept = 247, npc = 12696, at = { 1440, 73.78, 61.46 },
+        { id = "h27-q24-turnin", turnin = { 24, 23, 2 }, accept = 247, npc = 12696, at = { 1440, 73.78, 61.46 },
           note = { ru = "Сенани: три трофея, затем «Охота завершена».",
                    en = "Senani: the three trophies, then The Hunt Completed." } },
         { id = "h-28-splintertree-end", turnin = 247, npc = 12696, at = { 1440, 73.78, 61.46 },
@@ -216,7 +216,7 @@ AdventureGuide.AddLibrarySegment({
         { id = "h28-fly-sunrock", fly = "Sun Rock Retreat", npc = 4312, at = { 1442, 45.12, 59.84 },
           note = { ru = "Вульгра: летите в Приют Солнечного Камня (камень не тратьте).",
                    en = "Vhulgra: fly to Sun Rock Retreat (keep the hearthstone)." } },
-        { turnin = 1088, npc = 4198, at = { 1442, 45.94, 60.42 },
+        { id = "h27-q1088-turnin", turnin = 1088, npc = 4198, at = { 1442, 45.94, 60.42 },
           note = { ru = "Брайлин: голова Гордана. «Логово» не берите.", en = "Braelyn: Ordanus' head. Skip The Den." } },
         { id = "h-28-hearth-tb", hearth = "Thunder Bluff", at = { 1456, 45.81, 64.71 },
           note = { ru = "Камень в Громовой Утёс. Не прошёл час — летите у Тарма в Громовой Утёс.",
@@ -225,7 +225,7 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Thunder Bluff, second visit (level 28)
         ------------------------------------------------------------------
-        { accept = 1131, npc = 3441, at = { 1456, 61.54, 80.92 },
+        { id = "h27-q1131-accept", accept = 1131, npc = 3441, at = { 1456, 61.54, 80.92 },
           note = { ru = "Вершина Охотников (рядом с таверной): Мелор Каменное Копыто — «Стальная Пасть» (Тысяча Игл).",
                    en = "Hunter Rise (next to the inn): Melor Stonehoof - Steelsnap (Thousand Needles)." } },
         { id = "h-28-tb-arrive", turnin = 1195, accept = 1196, npc = 4721, at = { 1456, 54.97, 51.41 },
@@ -235,7 +235,7 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Skywatcher Plateau, Gloomrise (Forever-new, level 28; Broodmother Valraxx parts optional)
         ------------------------------------------------------------------
-        { go = true, radius = 25, at = { 1412, 40.30, 17.60 },
+        { id = "h27-go-1412-40-30-17-60", go = true, radius = 25, at = { 1412, 40.30, 17.60 },
           note = { ru = "Новое в Forever (опыт неизвестен, ~20 мин, ~20 мобов 27-29 по заданиям): на лифте вниз, на север "
                        .. "вдоль утёса к горной тропе и по ней наверх на Небесное плато.",
                    en = "New in Forever (XP unknown, ~20 min, ~20 quest mobs 27-29): take the lift down, run north along "
@@ -246,17 +246,17 @@ AdventureGuide.AddLibrarySegment({
         -- 96261 The Broodmother dropped: since the 2026-11-21 snapshot it needs 96259 turned in first, but the
         -- elite Valraxx stands in the same Gloomrise the route clears BEFORE returning to Muln - taking it would
         -- mean a second trip up the plateau for one optional elite.
-        { accept = 96241, npc = 264074, at = { 1412, 32.50, 20.66 },
+        { id = "h27-q96241-accept", accept = 96241, npc = 264074, at = { 1412, 32.50, 20.66 },
           note = { ru = "Мазу'кон: пробы яда (экстрактор дадут с заданием).",
                    en = "Mazu'kon: toxin samples (the extractor comes with the quest)." } },
-        { accept = 96260, npc = 264072, at = { 1412, 32.47, 19.98 },
+        { id = "h27-q96260-accept", accept = 96260, npc = 264072, at = { 1412, 32.47, 19.98 },
           note = { ru = "Йорн Зловещий Тотем: 3 кристаллических шёлка.", en = "Yorn Grimtotem: 3 Crystalline Silk." } },
         { id = "h-28-mulgore-skywatcher-plateau", complete = 96259, at = { 1412, 33.59, 11.71 },
           note = { ru = "К северу от лагеря, Мрачная вершина: 10 паучков (27-28) и 5 солдат (28-29). По пути бейте и "
                        .. "ткачей, и используйте экстрактор на обглоданных трупах — доберёте на следующем шаге.",
                    en = "Gloomrise north of the camp: 10 Hatchlings (27-28) and 5 Soldiers (28-29). Kill Spinners and use "
                        .. "the extractor on Gnawed Corpses on the way too - you finish them on the next step." } },
-        { id = "h28-gloomrise-silk-toxin", complete = { 96260, 96241 }, use = 273015, at = { 1412, 33.60, 10.24 },
+        { id = "h28-gloomrise-silk-toxin", complete = { 96260, 96241 }, at = { 1412, 33.60, 10.24 },
           note = { ru = "Глубже на вершине: ткачи (28) — 3 кристаллических шёлка; экстрактор на обглоданные трупы — "
                        .. "5 проб яда.",
                    en = "Deeper in Gloomrise: Spinners (28) - 3 Crystalline Silk; the extractor on Gnawed Corpses - 5 "
@@ -268,7 +268,7 @@ AdventureGuide.AddLibrarySegment({
         { id = "h28-skywatcher-96259", turnin = 96259, npc = 259118, at = { 1412, 33.41, 22.58 },
           note = { ru = "Мулн. Задание про идол (Затонувший город, 40) не берите.",
                    en = "Muln. Skip the idol quest (Drowned City, 40)." } },
-        { go = true, radius = 25, at = { 1412, 40.30, 17.60 },
+        { id = "h27-go-1412-40-30-17-60-2", go = true, radius = 25, at = { 1412, 40.30, 17.60 },
           note = { ru = "Тропой вниз и на юг к лифту Громового Утёса.",
                    en = "Down the path and south to the Thunder Bluff lift." } },
 
@@ -280,33 +280,33 @@ AdventureGuide.AddLibrarySegment({
                    en = "Up the lift to the central mesa: wind rider master Tal." } },
         { id = "h-28-thunder-bluff-flight", fly = "Camp Taurajo", npc = 10378, at = { 1413, 44.45, 59.15 },
           note = { ru = "Тал: летите в Лагерь Таурахо.", en = "Tal: fly to Camp Taurajo." } },
-        { accept = 1153, npc = 3433, at = { 1413, 45.10, 57.68 },
+        { id = "h27-q1153-accept", accept = 1153, npc = 3433, at = { 1413, 45.10, 57.68 },
           note = { ru = "Рядом с распорядителем полётов: Таттернак Стальной Горн — «Образец новой руды» (кобольды-Камнерылы "
                        .. "у пещеры Дорна в Тысяче Игл; сдадите на 31-м по дороге в Оргриммар).",
                    en = "Next to the flight master: Tatternack Steelforge - A New Ore Sample (Gravelsnout kobolds by Dorn's "
                        .. "cave in Thousand Needles; handed in at 31 on the way to Orgrimmar)." } },
         -- Optional, group: Razorfen Kraul (29-38; quests ~2.4x Classic XP), entrance on the way south.
-        { accept = 1144, at = { 1413, 42.90, 90.20 }, optional = true, ok = "at-far-from-giver", -- Willix is inside the dungeon
+        { id = "h27-q1144-accept", accept = 1144, at = { 1413, 42.90, 90.20 }, optional = true, ok = "at-far-from-giver", -- Willix is inside the dungeon
           note = { ru = "Если собрали группу: Лабиринты Иглошкурых (7250 опыта за Вилликса и много за мобов, ~50 мин). Вход "
                        .. "к западу от дороги (42.9, 90.2); внутри Импортер Вилликс — «Импортер Вилликс». Без группы — "
                        .. "«Вперёд» на этих трёх шагах.",
                    en = "If you have a group: Razorfen Kraul (7250 XP for Willix plus lots of mob XP, ~50 min). The "
                        .. "entrance is west of the road (42.9, 90.2); inside, Willix the Importer - Willix the Importer. "
                        .. "No group: press Forward on these three steps." } },
-        { complete = 1144, at = { 1413, 42.90, 90.20 }, optional = true,
+        { id = "h27-q1144-complete", complete = 1144, at = { 1413, 42.90, 90.20 }, optional = true,
           note = { ru = "Проводите Вилликса к выходу.", en = "Escort Willix to the exit." } },
-        { turnin = 1144, at = { 1413, 42.90, 90.20 }, optional = true, ok = "at-far-from-giver", -- Willix, inside the dungeon
+        { id = "h27-q1144-turnin", turnin = 1144, at = { 1413, 42.90, 90.20 }, optional = true, ok = "at-far-from-giver", -- Willix, inside the dungeon
           note = { ru = "Вилликс у выхода.", en = "Willix at the exit." } },
-        { go = true, radius = 40, at = { 1413, 44.00, 91.00 },
+        { id = "h27-go-1413-44-00-91-00", go = true, radius = 40, at = { 1413, 44.00, 91.00 },
           note = { ru = "По дороге на юг мимо Лабиринтов Иглошкурых к Великому Подъёмнику.",
                    en = "South along the road past Razorfen Kraul to the Great Lift." } },
         { id = "h-29-greatlift-arrive", turnin = 5881, npc = 12576, at = { 1441, 31.86, 21.66 },
           note = { ru = "Гриш Долгий Бег у подъёмника: письмо Магграна.",
                    en = "Grish Longrunner at the lift: Maggran's letter." } },
-        { accept = 4542, npc = 10079, at = { 1441, 32.24, 22.17 },
+        { id = "h27-q4542-accept", accept = 4542, npc = 10079, at = { 1441, 32.24, 22.17 },
           note = { ru = "Храбрый Лунный Рог рядом: «Послание на Заставу Вольного Ветра».",
                    en = "Brave Moonhorn next to him: Message to Freewind Post." } },
-        { go = true, radius = 40, at = { 1441, 47.10, 48.30 },
+        { id = "h27-go-1441-47-10-48-30", go = true, radius = 40, at = { 1441, 47.10, 48.30 },
           note = { ru = "На подъёмнике вниз и на юго-восток к Заставе Вольного Ветра (кентавров пока не трогайте).",
                    en = "Take the lift down and run south-east to Freewind Post (leave the centaurs for now)." } },
 
@@ -315,22 +315,22 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         { id = "h-28-freewind-post", fp = "Freewind Post", npc = 4317, at = { 1441, 45.14, 49.11 },
           note = { ru = "Застава Вольного Ветра: Найса — точка полёта.", en = "Freewind Post: Nyse - flight point." } },
-        { accept = 4767, npc = 10377, at = { 1441, 44.93, 48.92 },
+        { id = "h27-q4767-accept", accept = 4767, npc = 10377, at = { 1441, 44.93, 48.92 },
           note = { ru = "Элу: «Всадник на ветрокрыле» — 10 яиц виверны (Скальное гнездовье, запад).",
                    en = "Elu: Wind Rider - 10 Highperch Wyvern Eggs (Highperch, west)." } },
-        { accept = 4821, npc = 10539, at = { 1441, 44.64, 50.29 },
+        { id = "h27-q4821-accept", accept = 4821, npc = 10539, at = { 1441, 44.64, 50.29 },
           note = { ru = "Хагар Громовое Копыто: «Странное яйцо».", en = "Hagar Lightninghoof: Alien Egg." } },
-        { turnin = 4542, accept = 4841, npc = 10537, at = { 1441, 45.67, 50.74 },
+        { id = "h27-q4542-turnin", turnin = 4542, accept = 4841, npc = 10537, at = { 1441, 45.67, 50.74 },
           note = { ru = "Утёсный дозорный Длиннорог: «Усмирение кентавров» (12 разведчиков, 10 укротителей, 6 "
                        .. "ветрогонов).",
                    en = "Cliffwatcher Longhorn: Pacify the Centaur (12 Scouts, 10 Wranglers, 6 Windchasers)." } },
-        { accept = 5147, object = 176115, at = { 1441, 46.00, 50.86 },
+        { id = "h27-q5147-accept", accept = 5147, at = { 1441, 46.00, 50.86 },
           note = { ru = "Плакат рядом: «Разыскивается: Арнак Зловещий Тотем».",
                    en = "The poster next to him: WANTED: Arnak Grimtotem." } },
-        { turnin = 1196, accept = 1197, npc = 4722, at = { 1441, 46.14, 51.71 },
+        { id = "h27-q1196-turnin", turnin = 1196, accept = 1197, npc = 4722, at = { 1441, 46.14, 51.71 },
           note = { ru = "Рау Скалобег: «Священное пламя» — раздвоенное копыто из жаровни в пещере Галак.",
                    en = "Rau Cliffrunner: The Sacred Flame - the Cloven Hoof from the brazier in the Galak cave." } },
-        { accept = { 98069, 98070 }, npc = 4877, at = { 1441, 46.21, 51.51 },
+        { id = "h27-q98069-accept", accept = { 98069, 98070 }, npc = 4877, at = { 1441, 46.21, 51.51 },
           note = { ru = "Новое в Forever (опыт неизвестен): Джандия — 8 ящиков припасов и по 5 гарпий в пещере гарпий "
                        .. "(туда всё равно идёте).",
                    en = "New in Forever (XP unknown): Jandia - 8 supply crates and 5 of each harpy in the harpy cave (you "
@@ -343,15 +343,15 @@ AdventureGuide.AddLibrarySegment({
           note = { ru = "Вниз и на север к крепости Галак: кентавры (24-28) у шатров и в пещере (вход 44.0, 37.4).",
                    en = "Down and north to Galak Hold: centaurs (24-28) by the tents and in the cave (entrance 44.0, "
                        .. "37.4)." } },
-        { complete = 1197, object = 20807, at = { 1441, 42.00, 31.50 },
+        { id = "h27-q1197-complete", complete = 1197, at = { 1441, 42.00, 31.50 },
           note = { ru = "В пещере на развилке налево: древняя жаровня в конце — раздвоенное копыто.",
                    en = "In the cave keep left at the fork: the Ancient Brazier at the end - the Cloven Hoof." } },
-        { accept = 4881, use = 12564, at = { 1441, 39.43, 33.10 }, optional = true,
+        { id = "h27-q4881-accept", accept = 4881, at = { 1441, 39.43, 33.10 }, optional = true,
           note = { ru = "Гонец Галак (26) ходит между лагерями по дороге: записка — щёлкните её. Не нашли за пару минут "
                        .. "— пропустите (и шаги 4881/4966 тоже).",
                    en = "The Galak Messenger (26) walks the road between the camps: the Assassination Note - click it. "
                        .. "Not found in a few minutes: skip it (and the 4881/4966 steps)." } },
-        { go = true, radius = 25, at = { 1441, 54.60, 44.30 },
+        { id = "h27-go-1441-54-60-44-30", go = true, radius = 25, at = { 1441, 54.60, 44.30 },
           note = { ru = "На восток: тропа наверх к пещере Дорна.", en = "East: the path up to Dorn's cave." } },
         { id = "h28-gravelsnout-ore", complete = 1153, at = { 1441, 53.10, 45.60 },
           note = { ru = "До Дорна (его задание сразу телепортирует): землекопы и геодезисты-Камнерылы (28-30) у тропы — "
@@ -363,29 +363,29 @@ AdventureGuide.AddLibrarySegment({
                        .. "1153 at Tatternack." } },
         { id = "h-28-dorn-plainstalker", accept = 1149, npc = 2986, at = { 1441, 53.95, 41.49 },
           note = { ru = "Дорн Странник Равнин: «Испытание веры».", en = "Dorn Plainstalker: Test of Faith." } },
-        { complete = 1149, at = { 1441, 26.43, 32.93 },
+        { id = "h27-q1149-complete", complete = 1149, at = { 1441, 26.43, 32.93 },
           note = { ru = "После взятия подождите короткую сценку Дорна (~7 с): он телепортирует вас на деревянный помост "
                        .. "на игле далеко на западе (26.4, 32.9). Прыгайте с его края — духи вернут вас к Дорну, вы не "
                        .. "разобьётесь. Не прыгайте с уступа у самого Дорна.",
                    en = "After accepting, wait out Dorn's short RP (~7 s): he teleports you onto a wooden platform on a "
                        .. "needle far to the west (26.4, 32.9). Jump off its end; the spirits teleport you back to Dorn, "
                        .. "you do not die. Do not jump off Dorn's own ledge." } },
-        { turnin = 1149, accept = 1150, npc = 2986, at = { 1441, 53.95, 41.49 },
+        { id = "h27-q1149-turnin", turnin = 1149, accept = 1150, npc = 2986, at = { 1441, 53.95, 41.49 },
           note = { ru = "Дорн: «Испытание стойкости» — коготь Гренки (пещера гарпий).",
                    en = "Dorn: Test of Endurance - Grenka's Claw (the harpy cave)." } },
-        { complete = 4821, object = 175565, at = { 1441, 56.40, 50.40 },
+        { id = "h27-q4821-complete", complete = 4821, at = { 1441, 56.40, 50.40 },
           note = { ru = "Странное яйцо — в одном из трёх мест: 56.4, 50.4 -> 52.3, 55.2 -> 37.6, 56.1.",
                    en = "The Alien Egg is at one of three spots: 56.4, 50.4 -> 52.3, 55.2 -> 37.6, 56.1." } },
 
         ------------------------------------------------------------------
         -- Freewind Post, second visit (level 28-29)
         ------------------------------------------------------------------
-        { turnin = 4841, accept = 5064, npc = 10537, at = { 1441, 45.67, 50.74 },
+        { id = "h27-q4841-turnin", turnin = 4841, accept = 5064, npc = 10537, at = { 1441, 45.67, 50.74 },
           note = { ru = "Длиннорог: «Шпионаж Зловещего Тотема» (3 записки на Вершине Темной Тучи).",
                    en = "Longhorn: Grimtotem Spying (3 notes on Darkcloud Pinnacle)." } },
-        { turnin = 1197, npc = 4722, at = { 1441, 46.14, 51.71 },
+        { id = "h27-q1197-turnin", turnin = 1197, npc = 4722, at = { 1441, 46.14, 51.71 },
           note = { ru = "Рау.", en = "Rau." } },
-        { turnin = 4821, accept = 4865, npc = 10539, at = { 1441, 44.64, 50.29 },
+        { id = "h27-q4821-turnin", turnin = 4821, accept = 4865, npc = 10539, at = { 1441, 44.64, 50.29 },
           note = { ru = "Хагар: «Змеиная дикость» — отнесёте Мотеге на заставу Белого Плеса.",
                    en = "Hagar: Serpent Wild - deliver it to Motega at Whitereach." } },
 
@@ -399,14 +399,14 @@ AdventureGuide.AddLibrarySegment({
                    en = "Down, west, up the path (27.7, 50.0) to the harpy cave (entrance 27.3, 51.2): around and "
                        .. "inside it - 5 Screeching harpies of each of the three kinds (28-30) and 8 Stolen Freewind "
                        .. "Supplies. The harpies silence." } },
-        { complete = 1150, at = { 1441, 26.35, 55.55 },
+        { id = "h27-q1150-complete", complete = 1150, at = { 1441, 26.35, 55.55 },
           note = { ru = "В конце пещеры откройте ящик — Гренка (31): её коготь.",
                    en = "Open the crate at the end of the cave - Grenka (31): her claw." } },
 
         ------------------------------------------------------------------
         -- Highperch, Steelsnap, Whitereach Post (level 29)
         ------------------------------------------------------------------
-        { go = true, radius = 25, at = { 1441, 13.20, 39.70 },
+        { id = "h27-go-1441-13-20-39-70", go = true, radius = 25, at = { 1441, 13.20, 39.70 },
           note = { ru = "На запад к Скальному гнездовью: тропа наверх. Яйца виверны (4767) — в гнёздах у Пао'ки и на "
                        .. "западе, где кончится его сопровождение.",
                    en = "West to Highperch: the path up. The wyvern eggs (4767) are in the nests next to Pao'ka and in "
@@ -416,94 +416,94 @@ AdventureGuide.AddLibrarySegment({
                        .. "сопровождение (он сразу идёт).",
                    en = "First the 3 wyvern eggs in the nests next to Pao'ka Swiftmountain, then his Homeward Bound - an "
                        .. "escort (he sets off at once)." } },
-        { complete = 4770, at = { 1441, 14.60, 32.70 },
+        { id = "h27-q4770-complete", complete = 4770, at = { 1441, 14.60, 32.70 },
           note = { ru = "Ведите Пао'ку на север через гнёзда — нападают виверны.",
                    en = "Lead Pao'ka north through the nests - wyverns attack." } },
-        { complete = 4767, object = 175384, at = { 1441, 11.40, 35.00 },
+        { id = "h27-q4767-complete", complete = 4767, at = { 1441, 11.40, 35.00 },
           note = { ru = "Рядом на западе: доберите яйца в западных гнёздах (всего 10).",
                    en = "Just west: finish the eggs in the western nests (10 in all)." } },
-        { complete = 1131, at = { 1441, 17.79, 19.79 },
+        { id = "h27-q1131-complete", complete = 1131, at = { 1441, 17.79, 19.79 },
           note = { ru = "Вниз и на север: Стальная Пасть (30, гиена) ходит по каньону — ребро.",
                    en = "Down and north: Steelsnap (30, hyena) roams the canyon - his Rib." } },
         { id = "h-28-whitereach-post", turnin = { 4770, 4865 }, accept = 5062, npc = 10428, at = { 1441, 21.54, 32.35 },
           note = { ru = "Застава Белого Плеса: Мотега Огненная Грива — «Священный огонь» (агава на Вершине Темной Тучи).",
                    en = "Whitereach Post: Motega Firemane - Sacred Fire (agave on Darkcloud Pinnacle)." } },
-        { turnin = 4881, accept = 4966, npc = 10638, at = { 1441, 21.25, 32.06 }, optional = true,
+        { id = "h27-q4881-turnin", turnin = 4881, accept = 4966, npc = 10638, at = { 1441, 21.25, 32.06 }, optional = true,
           note = { ru = "Если есть записка: Канати Седое Облако — «Защитить Канати».",
                    en = "If you have the note: Kanati Greycloud - Protect Kanati Greycloud." } },
-        { complete = 4966, at = { 1441, 21.18, 31.68 }, optional = true,
+        { id = "h27-q4966-complete", complete = 4966, at = { 1441, 21.18, 31.68 }, optional = true,
           note = { ru = "Нападают убийцы Галак (27-28) — убейте их у Канати.",
                    en = "Galak Assassins (27-28) attack - kill them next to Kanati." } },
-        { turnin = 4966, npc = 10638, at = { 1441, 21.25, 32.06 }, optional = true,
+        { id = "h27-q4966-turnin", turnin = 4966, npc = 10638, at = { 1441, 21.25, 32.06 }, optional = true,
           note = { ru = "Канати.", en = "Kanati." } },
-        { accept = 5151, npc = 10941, at = { 1441, 21.43, 32.55 }, optional = true,
+        { id = "h27-q5151-accept", accept = 5151, npc = 10941, at = { 1441, 21.43, 32.55 }, optional = true,
           note = { ru = "По желанию: Визло — «Гиперконденсаторная штуковина». В клетке ЭЛИТНАЯ пантера 30-го.",
                    en = "Optional: Wizlo Bearingshiner - Hypercapacitor Gizmo. The panther in the cage is ELITE 30." } },
-        { complete = 5151, at = { 1441, 22.76, 24.62 }, optional = true,
+        { id = "h27-q5151-complete", complete = 5151, at = { 1441, 22.76, 24.62 }, optional = true,
           note = { ru = "Клетка к северу: откройте — разъярённая пантера; штуковина с неё.",
                    en = "The cage to the north: open it - the Enraged Panther; the Gizmo drops from her." } },
-        { turnin = 5151, npc = 10941, at = { 1441, 21.43, 32.55 }, optional = true,
+        { id = "h27-q5151-turnin", turnin = 5151, npc = 10941, at = { 1441, 21.43, 32.55 }, optional = true,
           note = { ru = "Визло.", en = "Wizlo." } },
 
         ------------------------------------------------------------------
         -- Darkcloud Pinnacle (level 29)
         ------------------------------------------------------------------
-        { go = true, radius = 20, at = { 1441, 31.20, 36.90 },
+        { id = "h27-go-1441-31-20-36-90", go = true, radius = 20, at = { 1441, 31.20, 36.90 },
           note = { ru = "На восток: тропа наверх на Вершину Темной Тучи (Зловещий Тотем 27-30). Между сундуками "
                        .. "собирайте огненную агаву (5062) — доберёте в центре вершины перед Арнаком.",
                    en = "East: the path up to Darkcloud Pinnacle (Grimtotem 27-30). Pick Incendia Agave (5062) between "
                        .. "the chests - you finish it in the middle of the pinnacle before Arnak." } },
-        { complete = { [5064] = { 1 } }, object = 176344, at = { 1441, 31.79, 32.58 },
+        { id = "h27-q5064-complete", complete = { [5064] = { 1 } }, at = { 1441, 31.79, 32.58 },
           note = { ru = "Сундук с документами 1 на северном уступе — записка 1.",
                    en = "Document Chest #1 on the northern ledge - Secret Note #1." } },
-        { complete = { [5064] = { 2 } }, object = 190483, at = { 1441, 33.76, 39.99 },
+        { id = "h27-q5064-complete-2", complete = { [5064] = { 2 } }, at = { 1441, 33.76, 39.99 },
           note = { ru = "По мостикам на юг: сундук 2 — записка 2.",
                    en = "Over the rope bridges south: chest #2 - Secret Note #2." } },
-        { complete = 5064, object = 190484, at = { 1441, 39.34, 41.53 },
+        { id = "h27-q5064-complete-3", complete = 5064, at = { 1441, 39.34, 41.53 },
           note = { ru = "На восток: сундук 3 — записка 3.", en = "East: chest #3 - Secret Note #3." } },
-        { id = "h29-incendia-agave", complete = 5062, object = 175928, at = { 1441, 35.45, 35.45 },
+        { id = "h29-incendia-agave", complete = 5062, at = { 1441, 35.45, 35.45 },
           note = { ru = "На северо-запад в центр вершины: доберите 10 листов огненной агавы.",
                    en = "North-west into the middle of the pinnacle: finish the 10 Incendia Agave." } },
-        { complete = 5147, at = { 1441, 38.11, 26.87 },
+        { id = "h27-q5147-complete", complete = 5147, at = { 1441, 38.11, 26.87 },
           note = { ru = "На север: Арнак Зловещий Тотем (29) — копыто.",
                    en = "North: Arnak Grimtotem (29) - his Hoof." } },
         { id = "h-28-lakota-windsong", accept = 4904, npc = 10646, at = { 1441, 37.95, 26.45 },
           note = { ru = "Лакота Песнь Ветра рядом: «Свобода» — сопровождение.",
                    en = "Lakota Windsong next to him: Free at Last - an escort." } },
-        { complete = 4904, at = { 1441, 30.70, 37.10 },
+        { id = "h27-q4904-complete", complete = 4904, at = { 1441, 30.70, 37.10 },
           note = { ru = "Ведите её к спуску на западе: на площадках появляются Зловещие Тотемы.",
                    en = "Lead her to the way down in the west: Grimtotems spawn on the platforms." } },
 
         ------------------------------------------------------------------
         -- Freewind Post, last visit, Dorn (level 29)
         ------------------------------------------------------------------
-        { turnin = 4904, npc = 10645, at = { 1441, 45.97, 51.61 },
+        { id = "h27-q4904-turnin", turnin = 4904, npc = 10645, at = { 1441, 45.97, 51.61 },
           note = { ru = "На восток в Заставу: Талия Янтарная Шкура.", en = "East to Freewind: Thalia Amberhide." } },
-        { turnin = { 5064, 5147 }, npc = 10537, at = { 1441, 45.67, 50.74 },
+        { id = "h27-q5064-turnin", turnin = { 5064, 5147 }, npc = 10537, at = { 1441, 45.67, 50.74 },
           note = { ru = "Длиннорог. «Родословная» (35) не берите.", en = "Longhorn. Skip Family Tree (35)." } },
-        { turnin = 4767, npc = 10377, at = { 1441, 44.93, 48.92 },
+        { id = "h27-q4767-turnin", turnin = 4767, npc = 10377, at = { 1441, 44.93, 48.92 },
           note = { ru = "Элу.", en = "Elu." } },
-        { turnin = { 98069, 98070 }, npc = 4877, at = { 1441, 46.21, 51.51 },
+        { id = "h27-q98069-turnin", turnin = { 98069, 98070 }, npc = 4877, at = { 1441, 46.21, 51.51 },
           note = { ru = "Джандия.", en = "Jandia." } },
-        { go = true, radius = 25, at = { 1441, 54.60, 44.30 },
+        { id = "h27-go-1441-54-60-44-30-2", go = true, radius = 25, at = { 1441, 54.60, 44.30 },
           note = { ru = "Тропа к пещере Дорна.", en = "The path to Dorn's cave." } },
-        { turnin = 1150, npc = 2986, at = { 1441, 53.95, 41.49 },
+        { id = "h27-q1150-turnin", turnin = 1150, npc = 2986, at = { 1441, 53.95, 41.49 },
           note = { ru = "Дорн. «Испытание силы» (Рок'Алим, элитный 30-й на дальнем западе) не берите.",
                    en = "Dorn. Skip Test of Strength (Rok'Alim, elite 30 in the far west)." } },
 
         ------------------------------------------------------------------
         -- Shimmering Flats (level 29-31)
         ------------------------------------------------------------------
-        { accept = { 1110, 5762 }, npc = 4452, at = { 1441, 77.79, 77.27 },
+        { id = "h27-q1110-accept", accept = { 1110, 5762 }, npc = 4452, at = { 1441, 77.79, 77.27 },
           note = { ru = "На юго-восток на Мерцающую равнину, гоночная трасса: Кравел Угледум — запчасти ракетомобиля и "
                        .. "письмо для Хемета (Тернистая долина, позже).",
                    en = "South-east into the Shimmering Flats, Mirage Raceway: Kravel Koalbeard - Rocket Car Parts and "
                        .. "the letter for Hemet (Stranglethorn, later)." } },
-        { accept = 1104, npc = 4454, at = { 1441, 78.06, 77.13 },
+        { id = "h27-q1104-accept", accept = 1104, npc = 4454, at = { 1441, 78.06, 77.13 },
           note = { ru = "Физзл Латуньболт: яд скорпидов.", en = "Fizzle Brassbolts: Salt Flat Venom." } },
-        { accept = 1105, npc = 4453, at = { 1441, 78.14, 77.12 },
+        { id = "h27-q1105-accept", accept = 1105, npc = 4453, at = { 1441, 78.14, 77.12 },
           note = { ru = "Виззл Латуньболт: панцири черепах.", en = "Wizzle Brassbolts: Hardened Shells." } },
-        { accept = 1175, npc = 4629, at = { 1441, 81.63, 77.95 },
+        { id = "h27-q1175-accept", accept = 1175, npc = 4629, at = { 1441, 81.63, 77.95 },
           note = { ru = "Распорядитель Жерин: «Кочка на дороге» — 10 василисков, 10 кристаллошкурых, 6 созерцателей. "
                        .. "Поззика (кости, нужен 29-й) возьмёте после севера.",
                    en = "Trackmaster Zherin: A Bump in the Road - 10 Basilisks, 10 Crystalhides, 6 Gazers. Pozzik "
@@ -515,7 +515,7 @@ AdventureGuide.AddLibrarySegment({
                    en = "North of the Flats: Sparkleshell Tortoises (30-31) - 9 shells; Saltstone Basilisks (30-31) - "
                        .. "10. Loot the Rocket Car Rubble along the track all the time (1110, 30 parts) and kill "
                        .. "Crystalhides (1175) - you finish them in the south." } },
-        { complete = 1104, at = { 1441, 76.60, 62.16 },
+        { id = "h27-q1104-complete", complete = 1104, at = { 1441, 76.60, 62.16 },
           note = { ru = "Там же: скорпиды-разорители (31-32) — 6 ядов.",
                    en = "Same area: Scorpid Reavers (31-32) - 6 venoms." } },
         { id = "h-27-ashenvale-needles-level-gate", level = { 30, 0.53 },
@@ -529,29 +529,29 @@ AdventureGuide.AddLibrarySegment({
                        .. "nearby) up to level 30 + 53%: the rest of the Flats quests and the raceway and Thunder Bluff "
                        .. "turn-ins make 31. Without the dungeons (Blackfathom, Razorfen Kraul) and Valraxx this is up to "
                        .. "~300 kills: Well Fed food (+5%)." } },
-        { accept = 1176, npc = 4630, at = { 1441, 80.18, 75.88 },
+        { id = "h27-q1176-accept", accept = 1176, npc = 4630, at = { 1441, 80.18, 75.88 },
           note = { ru = "Обратно к трассе: Поззик — 10 полых костей стервятников.",
                    en = "Back to the raceway: Pozzik - Load Lightening, 10 Hollow Vulture Bones." } },
-        { complete = 1176, at = { 1441, 77.78, 79.17 },
+        { id = "h27-q1176-complete", complete = 1176, at = { 1441, 77.78, 79.17 },
           note = { ru = "Стервятники (32-34) кружат южнее трассы.",
                    en = "Salt Flats Vultures (32-34) circle south of the raceway." } },
-        { complete = 1175, at = { 1441, 77.76, 87.73 },
+        { id = "h27-q1175-complete", complete = 1175, at = { 1441, 77.76, 87.73 },
           note = { ru = "Дальше на юг: 6 созерцателей (34-35), доберите кристаллошкурых (10).",
                    en = "On south: 6 Gazers (34-35), finish the Crystalhides (10)." } },
-        { id = "h30-rocket-car-parts", complete = 1110, object = { 19868, 19869, 19870, 19871, 19872, 19873 },
+        { id = "h30-rocket-car-parts", complete = 1110,
           at = { 1441, 79.40, 87.60 },
           note = { ru = "Там же, на южной петле трассы: доберите обломки ракетомобиля — всего 30 запчастей.",
                    en = "Right there, on the south loop of the track: finish the Rocket Car Rubble - 30 parts in all." } },
-        { turnin = 1110, npc = 4452, at = { 1441, 77.79, 77.27 },
+        { id = "h27-q1110-turnin", turnin = 1110, npc = 4452, at = { 1441, 77.79, 77.27 },
           note = { ru = "Кравел. «Начальник порта Диззивиг» (36) не берите.", en = "Kravel. Skip Wharfmaster Dizzywig (36)." } },
-        { turnin = 1105, npc = 4453, at = { 1441, 78.14, 77.12 },
+        { id = "h27-q1105-turnin", turnin = 1105, npc = 4453, at = { 1441, 78.14, 77.12 },
           note = { ru = "Виззл. «Плавники» (35) не берите.", en = "Wizzle. Skip Encrusted Tail Fins (35)." } },
-        { turnin = 1104, accept = 1106, npc = 4454, at = { 1441, 78.06, 77.13 },
+        { id = "h27-q1104-turnin", turnin = 1104, accept = 1106, npc = 4454, at = { 1441, 78.06, 77.13 },
           note = { ru = "Физзл (после сдачи обоих братьев): возьмите «Мартек Изгнанник» - письмо Мартеку в Бесплодные "
                        .. "земли (h-41, рядом с Ригглфаззом; держите его до тех пор).",
                    en = "Fizzle (after both brothers' turn-ins): take Martek the Exiled - the letter to Martek in the "
                        .. "Badlands (h-41, next to Rigglefuzz; keep it until then)." } },
-        { turnin = 1176, npc = 4630, at = { 1441, 80.18, 75.88 },
+        { id = "h27-q1176-turnin", turnin = 1176, npc = 4630, at = { 1441, 80.18, 75.88 },
           note = { ru = "Поззик. Следующее не берите.", en = "Pozzik. Skip the follow-up." } },
         { id = "h-31-flats-end", turnin = 1175, npc = 4629, at = { 1441, 81.63, 77.95 },
           note = { ru = "Жерин. Письмо Хемету (5762) держите до Тернистой долины.",

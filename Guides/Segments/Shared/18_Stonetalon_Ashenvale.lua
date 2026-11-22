@@ -162,7 +162,7 @@ AdventureGuide.AddLibrarySegment({
         { id = "h18-carcass", collect = { [10338] = 1 }, at = { 1413, 59.99, 32.18 },
           note = { ru = "К северо-западу от Кабестана: убейте любую зебру — Свежая туша зебры (живёт 30 мин).",
                    en = "North-west of Ratchet: kill any zhevra for a Fresh Zhevra Carcass (lasts 30 min)." } },
-        { id = "h18-ishamuhale", complete = 882, use = 10338, npc = 3257, at = { 1413, 59.80, 30.60 },
+        { id = "h18-ishamuhale", complete = 882, npc = 3257, at = { 1413, 59.80, 30.60 },
           note = { ru = "Сухое дерево: используйте тушу у него — придёт Ишамухале (19). Его клык.",
                    en = "The dead tree: use the carcass by it, Ishamuhale (19) comes to the meat. Loot his "
                        .. "fang." } },
@@ -223,7 +223,7 @@ AdventureGuide.AddLibrarySegment({
         -- Optional (rare, item-started quest): he roams where the cloudscrapers are; the 913 turn-in forwards it. 913
         -- is listed again in this step and the next one, so neither becomes a forward anchor before the cloudscraper
         -- when the tailspike dropped earlier (it would forward the Thunder Bluff training and flight steps).
-        { id = "h18-owatanka", accept = 884, complete = 913, optional = true, use = 5102, at = { 1413, 47.1, 61.4 },
+        { id = "h18-owatanka", accept = 884, complete = 913, optional = true, at = { 1413, 47.1, 61.4 },
           note = {
               ru = "По желанию: Оватанка (24, громовой ящер) бродит здесь же, у 44-49, 60-63 - его шип начинает задание. "
                   .. "Не встретили - не ищите, «Вперёд».",
@@ -500,7 +500,7 @@ AdventureGuide.AddLibrarySegment({
                        .. "одному, шаманы лечат.",
                    en = "East to Thistlefur Village: 8 Avengers and 8 Shamans (23-24). Pull one at a time, "
                        .. "the shamans heal." } },
-        { id = "h18-troll-charms", complete = 6462, object = 178144, at = { 1440, 40.74, 33.58 },
+        { id = "h18-troll-charms", complete = 6462, at = { 1440, 40.74, 33.58 },
           note = { ru = "Северо-восточный край деревни, у входа в логово: 8 амулетов троллей из сундуков.",
                    en = "The north-east end of the village by the hold: 8 Troll Charms from the Troll "
                        .. "Chests." } },

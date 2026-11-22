@@ -500,7 +500,7 @@ insert({
           note = { ru = "Из Оргриммара через главные ворота, сразу на запад к реке.",
                    en = "Out of Orgrimmar through the main gate, then straight west to the river." } },
         -- CONFIRM: the Flare Gun summons Fizzule and /salute makes him talk (as in the original game)
-        { id = "rog-22-fizzule", turnin = 2458, accept = 2478, npc = 7233, use = 8051, at = FIZZULE,
+        { id = "rog-22-fizzule", turnin = 2458, accept = 2478, npc = 7233, at = FIZZULE,
           note = { ru = "Переплывите реку и идите на северо-запад к башне Торговой компании (55,6; ~6 мин). Выстрелите "
                        .. "из ракетницы (предмет задания) у башни: придёт Физзул — /salute, потом поговорите.",
                    en = "Swim across the river and go north-west to the Venture Co. tower (55,6; ~6 min). Fire the "

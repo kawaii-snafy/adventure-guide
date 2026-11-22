@@ -121,7 +121,7 @@ AdventureGuide.AddLibrarySegment({
                    en = "Up to the ruins above the city: the dungeon entrance. Inside: 25 Intact Limbs and the strain from "
                        .. "Witherfang. Loot the Crest of Lordaeron and the Abominable Head from the Baron: they start "
                        .. "quests." } },
-        { id = "h22-rol-items", accept = { 95204, 97288 }, use = 275521, at = { 1458, 72.48, 11.33 }, optional = true,
+        { id = "h22-rol-items", accept = { 95204, 97288 }, at = { 1458, 72.48, 11.33 }, optional = true,
           note = { ru = "Щёлкните герб Лордерона и чудовищную голову: «Герб Лордерона» и «Неизбывные мучения».",
                    en = "Click the Crest of Lordaeron and the Abominable Head: Crest of Lordaeron and Unending Torment." } },
         { id = "h22-rol-apothecarium", turnin = 97288, npc = 2055, at = { 1458, 47.57, 70.60 }, optional = true,
@@ -174,20 +174,20 @@ AdventureGuide.AddLibrarySegment({
         -- Forever-new pair at the Offering Stone, 150 yd west of the road (XP unknown). Since the 2026-11-21
         -- snapshot 95883 needs 95884 first: a Note Scrap from the Ravenclaw undead starts it, its turn-in at
         -- the stone opens 95883.
-        { id = "h22-note-scrap", collect = { [271343] = 1 }, accept = 95884, use = 271343,
+        { id = "h22-note-scrap", collect = { [271343] = 1 }, accept = 95884,
           at = { 1421, 58.70, 71.15 },
           note = { ru = "Нежить Когтя Ворона (19-21) у пещеры Погибели Берена: с одной из них падает Клочок "
                        .. "записки — подберите и щёлкните (задание выполнено сразу).",
                    en = "The Ravenclaw undead (19-21) by the Beren's Peril cave: one drops a Note Scrap - loot "
                        .. "and click it (the quest is complete at once)." } },
-        { id = "h-22-offering-stone", turnin = 95884, accept = 95883, object = 645153, at = { 1421, 58.12, 69.77 },
+        { id = "h-22-offering-stone", turnin = 95884, accept = 95883, at = { 1421, 58.12, 69.77 },
           note = { ru = "Камень подношений чуть западнее дороги: сдайте записку и возьмите «Терзаемую душу».",
                    en = "The Offering Stone just west of the road: hand in the scrap and take The Tortured "
                        .. "Soul." } },
         { id = "h22-tortured-soul", complete = 95883, at = { 1421, 58.70, 71.15 },
           note = { ru = "Нежить Когтя Ворона (19-21) у пещеры: Терзаемая душа.",
                    en = "Ravenclaw undead (19-21) by the cave: a Tortured Soul." } },
-        { id = "h22-offering-stone-2", turnin = 95883, accept = 95885, object = 645153, at = { 1421, 58.12, 69.77 },
+        { id = "h22-offering-stone-2", turnin = 95883, accept = 95885, at = { 1421, 58.12, 69.77 },
           note = { ru = "Сдайте душу у камня и возьмите «Подношение крови».",
                    en = "Hand in the soul at the stone and take The Offering of Blood." } },
         -- Since the 2026-11-21 snapshot 95885 has real objectives: summon/kill the Tortured Soul (20,
@@ -195,7 +195,7 @@ AdventureGuide.AddLibrarySegment({
         { id = "h22-offering-stone-3", complete = 95885, npc = 212753, at = { 1421, 58.19, 69.83 },
           note = { ru = "Терзаемая душа (20) у камня: убейте её.",
                    en = "The Tortured Soul (20) at the stone: kill it." } },
-        { id = "h22-offering-stone-4", turnin = 95885, object = 645153, at = { 1421, 58.12, 69.77 },
+        { id = "h22-offering-stone-4", turnin = 95885, at = { 1421, 58.12, 69.77 },
           note = { ru = "Используйте душу у камня и сдайте задание.",
                    en = "Use the soul at the stone and hand the quest in." } },
         { id = "h22-go-hillsbrad", go = true, radius = 40, at = { 1421, 67.14, 79.06 },
@@ -217,7 +217,7 @@ AdventureGuide.AddLibrarySegment({
           note = { ru = "Аптекарь Лидон.", en = "Apothecary Lydon." } },
         { id = "h22-darthalia", turnin = 494, accept = 527, npc = 2215, at = { 1424, 62.33, 20.45 },
           note = { ru = "Верховный палач Дарталия.", en = "High Executor Darthalia." } },
-        { id = "h22-posters", accept = { 549, 567 }, object = { 1763, 556670, 2008, 556669 }, at = { 1424, 62.56, 20.20 },
+        { id = "h22-posters", accept = { 549, 567 }, at = { 1424, 62.56, 20.20 },
           note = { ru = "Две доски объявлений у дороги: «Разыскиваются: члены Синдиката» и «Опасно!».",
                    en = "The two posters by the road: WANTED: Syndicate Personnel and Dangerous!" } },
         { id = "h22-krusk", accept = 498, npc = 2229, at = { 1424, 63.24, 20.66 },
@@ -270,12 +270,12 @@ AdventureGuide.AddLibrarySegment({
                    en = "South-east to Durnholde Keep: 10 Syndicate Rogues and 10 Watchmen (20-22), 5 Vials of "
                        .. "Innocent Blood from the Shadow Mages. They drop Samsa's skulls too - you finish those in the "
                        .. "fields." } },
-        { id = "h22-togthar", complete = { [498] = { 2 } }, object = 1722, at = { 1424, 79.79, 39.65 },
+        { id = "h22-togthar", complete = { [498] = { 2 } }, at = { 1424, 79.79, 39.65 },
           note = { ru = "Восточный двор: тюремщики Эстон и Марлген (24) ходят у бараков — ключи с обоих. Освободите "
                        .. "Тог'тара (кликните цепь).",
                    en = "East yard: Jailor Eston and Jailor Marlgen (24) walk by the barracks - a key from each. Free "
                        .. "Tog'thar (click the ball and chain)." } },
-        { id = "h22-drull", complete = { [498] = { 1 } }, object = 1721, at = { 1424, 75.33, 41.50 },
+        { id = "h22-drull", complete = { [498] = { 1 } }, at = { 1424, 75.33, 41.50 },
           note = { ru = "Друлл у западной стены: вторым ключом.",
                    en = "Drull by the west wall: use the other key." } },
         { id = "h22-go-fields", go = true, radius = 40, at = { 1424, 54.00, 44.00 },
@@ -333,7 +333,7 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Hillsbrad Fields, loop 3 (level 23-24)
         ------------------------------------------------------------------
-        { id = "h22-smithy", complete = 529, object = 1736, at = { 1424, 31.79, 45.32 },
+        { id = "h22-smithy", complete = 529, at = { 1424, 31.79, 45.32 },
           note = { ru = "На юго-запад в городок на полях: кузница - кузнец Веррингтан (26), 4 подмастерья (24-25) и ящик "
                        .. "«Партия железа» внутри.",
                    en = "South-west to the town in the fields: the smithy - Blacksmith Verringtan (26), 4 Apprentice "

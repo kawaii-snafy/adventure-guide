@@ -97,18 +97,18 @@ AdventureGuide.AddLibrarySegment({
         { id = "h44-sethearth-gromgol", sethearth = "Grom'gol Base Camp", npc = 5814, at = { 1434, 31.49, 29.75 },
           note = { ru = "Хозяин таверны Тулбек: камень - в Гром'гол (из Болота Печали вернётесь камнем).",
                    en = "Innkeeper Thulbek: bind your hearthstone to Grom'gol (you hearth back from the Swamp)." } },
-        { accept = 572, npc = 2465, at = { 1434, 32.12, 29.24 },
+        { id = "h44-q572-accept", accept = 572, npc = 2465, at = { 1434, 32.12, 29.24 },
           note = { ru = "Провозвестник Мок'тардин: 10 перьев тропических ловцов (ящеры к югу, позже).",
                    en = "Far Seer Mok'thardin: 10 Jungle Stalker Feathers (raptors to the south, later)." } },
-        { accept = 584, npc = 2497, at = { 1434, 32.16, 27.72 },
+        { id = "h44-q584-accept", accept = 584, npc = 2497, at = { 1434, 32.16, 27.72 },
           note = { ru = "Нимбойя: головы вождей Кровавого Скальпа - сейчас, по пути на север.",
                    en = "Nimboya: the Bloodscalp chiefs' heads - now, on the way north." } },
-        { accept = 598, npc = 2519, at = { 1434, 32.27, 27.71 },
+        { id = "h44-q598-accept", accept = 598, npc = 2519, at = { 1434, 32.27, 27.71 },
           note = { ru = "Кин'вилай: 25 ожерелий с Дробителей Черепов (восток, позже). Нет 629 (Коварный риф, h-34) - "
                        .. "задания не будет: пропустите (Skip) этот шаг и шаги 598.",
                    en = "Kin'weelay: 25 necklaces from the Skullsplitter trolls (east, later). No Vile Reef (629, h-34): "
                        .. "it is not offered - Skip this and the later 598 steps." } },
-        { complete = 584, at = { 1434, 23.48, 8.83 },
+        { id = "h44-q584-complete", complete = 584, at = { 1434, 23.48, 8.83 },
           note = { ru = "На северо-запад во внутреннюю деревню Кровавого Скальпа: Ган'зулах (41) и Неззилок Зловещий "
                        .. "(40) рядом друг с другом. Тролли вокруг 36-37 - быстро.",
                    en = "North-west into the inner Bloodscalp village: Gan'zulah (41) and Nezzliok the Dire (40) stand "
@@ -116,7 +116,7 @@ AdventureGuide.AddLibrarySegment({
         { id = "h-44-nesingwary-s-expedition", accept = 196, npc = 715, at = { 1434, 35.66, 10.81 },
           note = { ru = "На восток в лагерь Хеминга Эрнестуэя: 10 тропических ловцов (вместе с перьями 572).",
                    en = "East to Nesingwary's camp: 10 Jungle Stalkers (together with the 572 feathers)." } },
-        { accept = 193, npc = 718, at = { 1434, 35.55, 10.55 },
+        { id = "h44-q193-accept", accept = 193, npc = 718, at = { 1434, 35.55, 10.55 },
           note = { ru = "Сэр С. Дж. Эрлгедин: клык Баг'тиры (элитная пантера 40, позже на северо-востоке).",
                    en = "Sir S. J. Erlgadin: the Fang of Bhag'thera (elite panther 40, later in the north-east)." } },
 
@@ -131,10 +131,10 @@ AdventureGuide.AddLibrarySegment({
         { id = "h44-deadwind-road", go = true, radius = 60, npc = 5414, at = { 1431, 87.50, 35.20 },
           note = { ru = "На северо-восток к лагерю Орды у дороги на Перевал Мертвого Ветра (аптекарь Фаустин).",
                    en = "North-east to the Horde camp at the Deadwind Pass road (Apothecary Faustin)." } },
-        { accept = 1372, npc = 5418, at = { 1431, 87.81, 35.63 },
+        { id = "h44-q1372-accept", accept = 1372, npc = 5418, at = { 1431, 87.81, 35.63 },
           note = { ru = "В лагере: страж смерти Зредус - «Правда и только правда» (поговорить с Фаустином рядом).",
                    en = "In the camp: Deathstalker Zraedus - Nothing But The Truth (talk to Faustin next to him)." } },
-        { turnin = 1372, npc = 5414, at = { 1431, 87.45, 35.25 },
+        { id = "h44-q1372-turnin", turnin = 1372, npc = 5414, at = { 1431, 87.45, 35.25 },
           note = { ru = "Аптекарь Фаустин. Продолжение не берите: опухоль глубинного бродяги падает только в Пустошах.",
                    en = "Apothecary Faustin. Skip the follow-up: the Deepstrider Tumor drops only in Desolace." } },
         { id = "h-44-magtoor", go = true, radius = 60, at = { 1435, 14.80, 52.20 },
@@ -152,10 +152,10 @@ AdventureGuide.AddLibrarySegment({
         { id = "h-44-stonard-arrive", turnin = 1420, npc = 1442, at = { 1435, 47.74, 55.20 },
           note = { ru = "Хелгрум Быстроногий в большом зале: «Донесение Хелгруму».",
                    en = "Helgrum the Swift in the great hall: Report to Helgrum." } },
-        { accept = 1424, npc = 1443, at = { 1435, 47.93, 54.78 },
+        { id = "h44-q1424-accept", accept = 1424, npc = 1443, at = { 1435, 47.93, 54.78 },
           note = { ru = "Фел'зерул рядом: 10 артефактов Атал'ай у Озера Слез.",
                    en = "Fel'zerul next to him: 10 Atal'ai Artifacts at the Pool of Tears." } },
-        { accept = { 698, 1430 }, npc = 5591, at = { 1435, 44.70, 57.21 },
+        { id = "h44-q698-accept", accept = { 698, 1430 }, npc = 5591, at = { 1435, 44.70, 57.21 },
           note = { ru = "Дар у западного входа: 8 боков острозубых кроколисков (кроколиски и крепкохваты) и 10 ножек "
                        .. "чудовищных крабов (восточный берег).",
                    en = "Dar by the west entrance: 8 Sawtooth Flanks (crocolisks and snappers) and 10 Monstrous "
@@ -165,7 +165,7 @@ AdventureGuide.AddLibrarySegment({
                        .. "боков. Дальше к востоку кроколисков нет: доберите здесь.",
                    en = "East towards the Pool of Tears; on the way, between Stonard and the lake, Sawtooth Crocolisks "
                        .. "(38-39) - 8 flanks. There are no crocolisks further east: finish them here." } },
-        { id = "h-44-swamp-of-sorrows", complete = 1424, object = { 30854, 30855, 30856 }, at = { 1435, 70.42, 53.20 },
+        { id = "h-44-swamp-of-sorrows", complete = 1424, at = { 1435, 70.42, 53.20 },
           note = { ru = "Озеро Слез у Храма Атал'Хаккара: 10 артефактов на берегах и мелководье. Драконоиды 41-45 "
                        .. "вокруг - по одному.",
                    en = "The Pool of Tears by the Temple of Atal'Hakkar: 10 artifacts on the shores and in the "
@@ -173,7 +173,7 @@ AdventureGuide.AddLibrarySegment({
         { id = "h-44-tok-kar-katar", turnin = 698, accept = 699, npc = 5592, at = { 1435, 81.32, 80.97 },
           note = { ru = "На юго-восток к Ток'Кару (Берег Туманного Тростника): 6 когтей острозубых крепкохватов.",
                    en = "South-east to Tok'Kar (Misty Reed Strand): 6 Sawtooth Snapper Claws." } },
-        { complete = { 699, 1430 }, at = { 1435, 87.52, 20.53 },
+        { id = "h44-q699-complete", complete = { 699, 1430 }, at = { 1435, 87.52, 20.53 },
           note = { ru = "По восточному берегу на север: чудовищные крабы (43-44) по всему берегу - 10 ножек, крепкохваты "
                        .. "(41-42) на северо-востоке - 6 когтей.",
                    en = "North along the east coast: Monstrous Crawlers (43-44) all along the shore - 10 legs, Sawtooth "
@@ -183,7 +183,7 @@ AdventureGuide.AddLibrarySegment({
                        .. "нападают по пути).",
                    en = "West: Galen Goodward in a cage in the Lost Ones' camp. Escort him (Lost Ones 36-39 attack on "
                        .. "the way)." } },
-        { id = "h-44-galen-s-strongbox", turnin = 1393, object = 32569, at = { 1435, 47.81, 39.76 },
+        { id = "h-44-galen-s-strongbox", turnin = 1393, at = { 1435, 47.81, 39.76 },
           note = { ru = "На юго-запад: сейф Галена в его лагере.",
                    en = "South-west: Galen's Strongbox at his camp." } },
         { id = "h44-stonard-1424", turnin = 1424, accept = 1429, npc = 1443, at = { 1435, 47.93, 54.78 },
@@ -199,26 +199,26 @@ AdventureGuide.AddLibrarySegment({
           note = { ru = "На юго-восток к Ток'Кару.", en = "South-east to Tok'Kar." } },
         -- 1422 is a talk quest without an XP value in the data (WCLBox 0); the estimate only
         -- moves the level before the end gate.
-        { turnin = 1422, accept = 1426, npc = 5593, at = { 1435, 83.76, 80.41 },
+        { id = "h44-q1422-turnin", turnin = 1422, accept = 1426, npc = 5593, at = { 1435, 83.76, 80.41 },
           note = { ru = "Катор рядом: по 10 болотных мурлоков, чернильщиков и трупоедов.",
                    en = "Katar next to him: 10 Marsh Murlocs, Inkspewers and Flesheaters each." } },
-        { complete = { [1426] = { 1, 2 } }, at = { 1435, 85.38, 86.31 },
+        { id = "h44-q1426-complete", complete = { [1426] = { 1, 2 } }, at = { 1435, 85.38, 86.31 },
           note = { ru = "Мурлоки и чернильщики на берегу к югу и востоку от Ток'Кара.",
                    en = "Murlocs and inkspewers on the shore south and east of Tok'Kar." } },
-        { complete = { [1426] = { 3 } }, at = { 1435, 63.35, 84.87 },
+        { id = "h44-q1426-complete-2", complete = { [1426] = { 3 } }, at = { 1435, 63.35, 84.87 },
           note = { ru = "На запад вдоль южного берега: трупоеды (43-44).",
                    en = "West along the south coast: flesheaters (43-44)." } },
-        { turnin = 1426, accept = 1427, npc = 5593, at = { 1435, 83.76, 80.41 },
+        { id = "h44-q1426-turnin", turnin = 1426, accept = 1427, npc = 5593, at = { 1435, 83.76, 80.41 },
           note = { ru = "Катор.", en = "Katar." } },
-        { turnin = 1427, npc = 5592, at = { 1435, 81.32, 80.97 },
+        { id = "h44-q1427-turnin", turnin = 1427, npc = 5592, at = { 1435, 81.32, 80.97 },
           note = { ru = "Ток'Кар.", en = "Tok'Kar." } },
-        { accept = 1428, npc = 5593, at = { 1435, 83.76, 80.41 },
+        { id = "h44-q1428-accept", accept = 1428, npc = 5593, at = { 1435, 83.76, 80.41 },
           note = { ru = "Снова Катор: по 10 чернильщиков, трупоедов и оракулов.",
                    en = "Katar again: 10 inkspewers, flesheaters and oracles each." } },
-        { complete = 1428, at = { 1435, 63.39, 84.56 },
+        { id = "h44-q1428-complete", complete = 1428, at = { 1435, 63.39, 84.56 },
           note = { ru = "Снова на южный берег: оракулы (44-45), трупоеды и чернильщики в одном месте.",
                    en = "Back to the south coast: oracles (44-45), flesheaters and inkspewers in one spot." } },
-        { turnin = 1428, npc = 5593, at = { 1435, 83.76, 80.41 },
+        { id = "h44-q1428-turnin", turnin = 1428, npc = 5593, at = { 1435, 83.76, 80.41 },
           note = { ru = "Катор.", en = "Katar." } },
         { id = "h44-hearth-gromgol", hearth = "Grom'gol Base Camp", at = { 1434, 31.49, 29.75 },
           note = { ru = "Камень возвращения в Гром'гол. На откате - в Каменор и полёт у Брейка в Гром'гол.",
@@ -227,7 +227,7 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Stranglethorn: Grom'gol, Jungle Stalkers (45)
         ------------------------------------------------------------------
-        { id = "h-45-gromgol", turnin = 584, accept = { 585, 586 }, object = 2076, at = { 1434, 32.22, 27.60 },
+        { id = "h-45-gromgol", turnin = 584, accept = { 585, 586 }, at = { 1434, 32.22, 27.60 },
           note = { ru = "Бурлящий котел у Нимбойи: сдайте головы, возьмите оба «Разговора».",
                    en = "The Bubbling Cauldron by Nimboya: hand in the heads, take both Speaking quests." } },
         { id = "h-44-stranglethorn-vale-field", complete = { 572, 196 }, at = { 1434, 29.16, 44.70 },
@@ -252,27 +252,27 @@ AdventureGuide.AddLibrarySegment({
                        .. "в Арати, не берите.",
                    en = "Fleet Master Seahorn (top of the inn): Sunken Treasure. Skip the follow-up (670, back to "
                        .. "Arathi)." } },
-        { accept = 209, npc = 737, at = { 1434, 27.00, 77.13 },
+        { id = "h44-q209-accept", accept = 209, npc = 737, at = { 1434, 27.00, 77.13 },
           note = { ru = "Кебок: 18 клыков Дробителей Черепов.", en = "Kebok: 18 Skullsplitter Tusks." } },
-        { accept = { 600, 621 }, npc = 2498, at = { 1434, 27.12, 77.21 },
+        { id = "h44-q600-accept", accept = { 600, 621 }, npc = 2498, at = { 1434, 27.12, 77.21 },
           note = { ru = "Шиззи Пуззырикс (низ таверны): 10 синих кристаллов (рудник Торговой компании) и 12 смесей "
                        .. "Занзила (руины Абораза).",
                    en = "Crank Fizzlebub (inn, bottom floor): 10 Singing Blue Crystals (Venture Co. mine) and 12 "
                        .. "Zanzil's Mixtures (Ruins of Aboraz)." } },
-        { accept = 348, npc = 2486, at = { 1434, 27.61, 76.74 },
+        { id = "h44-q348-accept", accept = 348, npc = 2486, at = { 1434, 27.61, 76.74 },
           note = { ru = "Фин Горемык: сердце Мокка (Мглистая долина).",
                    en = "Fin Fizracket: the Heart of Mokk (Mistvale Valley)." } },
-        { accept = { 606, 2872 }, npc = 2501, at = { 1434, 27.78, 77.07 },
+        { id = "h44-q606-accept", accept = { 606, 2872 }, npc = 2501, at = { 1434, 27.78, 77.07 },
           note = { ru = "«Морской волк» Маккинли: потроха горилл для Трусишки и «Долг Столи» (в Танарис, следующий "
                        .. "сегмент).",
                    en = "\"Sea Wolf\" MacKinley: gorilla giblets for Shaky and Stoley's Debt (Tanaris, next segment)." } },
-        { accept = 617, npc = 2494, at = { 1434, 26.76, 76.38 },
+        { id = "h44-q617-accept", accept = 617, npc = 2494, at = { 1434, 26.76, 76.38 },
           note = { ru = "Капер Блоудс: 10 стеблей акириса (наги-исследователи).",
                    en = "Privateer Bloads: 10 Akiris Reeds (Naga Explorers)." } },
-        { accept = 595, npc = 2490, at = { 1434, 28.10, 76.22 },
+        { id = "h44-q595-accept", accept = 595, npc = 2490, at = { 1434, 28.10, 76.22 },
           note = { ru = "Первый помощник Кразз: переписка пиратов в лагере к северу.",
                    en = "First Mate Crazz: the pirates' correspondence in the camp to the north." } },
-        { id = "h-44-bloodsail-correspondence", turnin = 595, accept = 597, object = 2083, at = { 1434, 27.28, 69.52 },
+        { id = "h-44-bloodsail-correspondence", turnin = 595, accept = 597, at = { 1434, 27.28, 69.52 },
           note = { ru = "Из Бухты через туннель на север-запад к лагерю пиратов на берегу: письмо на ящике.",
                    en = "Out of Booty Bay through the tunnel, north-west to the pirate camp on the shore: the letter "
                        .. "on a crate." } },
@@ -280,16 +280,16 @@ AdventureGuide.AddLibrarySegment({
           note = { ru = "На северо-восток в Мглистую долину: знахарь Унбагва у входа - нужно 10 клыков горилл.",
                    en = "North-east into Mistvale Valley: Witch Doctor Unbagwa at the entrance - he needs 10 Gorilla "
                        .. "Fangs." } },
-        { complete = { 571, 606, 349 }, at = { 1434, 32.89, 64.63 },
+        { id = "h44-q571-complete", complete = { 571, 606, 349 }, at = { 1434, 32.89, 64.63 },
           note = { ru = "Старые гориллы из Мглистой долины (40-41): сухожилие, 5 потрохов и 10 клыков горилл "
                        .. "(~15-20 горилл).",
                    en = "Elder Mistvale Gorillas (40-41): the sinew, 5 giblets and 10 Gorilla Fangs (~15-20 "
                        .. "gorillas)." } },
         -- 349 gives no XP (WCLBox 0); the estimate only moves the level before the gate.
-        { turnin = 349, npc = 1449, at = { 1434, 35.27, 60.41 },
+        { id = "h44-q349-turnin", turnin = 349, npc = 1449, at = { 1434, 35.27, 60.41 },
           note = { ru = "Унбагва вызывает три волны горилл, последняя - Мокк Дикарь (44).",
                    en = "Unbagwa summons three waves of gorillas, the last one is Mokk the Savage (44)." } },
-        { complete = 348, at = { 1434, 35.05, 60.88 },
+        { id = "h44-q348-complete", complete = 348, at = { 1434, 35.05, 60.88 },
           ok = "travel-revisit", -- Mokk appears only when 349 is turned in (the gorilla fangs of the step above)
           note = { ru = "Убейте Мокка - сердце.", en = "Kill Mokk - the heart." } },
         { id = "h44-bootybay-606", turnin = 606, accept = 607, npc = 2502, at = { 1434, 26.90, 73.59 },
@@ -306,10 +306,10 @@ AdventureGuide.AddLibrarySegment({
           note = { ru = "Фин Горемык.", en = "Fin Fizracket." } },
         { id = "h44-bootybay-597", turnin = 597, accept = 599, npc = 2490, at = { 1434, 28.10, 76.22 },
           note = { ru = "Первый помощник Кразз.", en = "First Mate Crazz." } },
-        { accept = 576, npc = 2493, at = { 1434, 28.59, 75.90 },
+        { id = "h44-q576-accept", accept = 576, npc = 2493, at = { 1434, 28.59, 75.90 },
           note = { ru = "Одноглазый Диззи: его глаз у одного из пиратов Кровавого Паруса.",
                    en = "Dizzy One-Eye: his eye is on one of the Bloodsail pirates." } },
-        { accept = 587, npc = 2488, at = { 1434, 26.92, 77.35 },
+        { id = "h44-q587-accept", accept = 587, npc = 2488, at = { 1434, 26.92, 77.35 },
           note = { ru = "Диг: 15 понюшек с пиратов Кровавого Паруса.", en = "Deeg: 15 Snuff from Bloodsail pirates." } },
         { id = "h44-bootybay-599", turnin = 599, accept = 604, npc = 2487, at = { 1434, 27.17, 77.01 },
           note = { ru = "Морской Рог: 10 висельников, карты и приказы - в конце, к югу от Бухты.",
@@ -329,20 +329,20 @@ AdventureGuide.AddLibrarySegment({
         { id = "h45-venture-mine", complete = 600, at = { 1434, 41.66, 43.70 },
           note = { ru = "На север к руднику Торговой компании: горнорабочие - 10 синих кристаллов.",
                    en = "North to the Venture Co. mine: Strip Miners - 10 Singing Blue Crystals." } },
-        { complete = 586, at = { 1434, 46.38, 43.20 },
+        { id = "h44-q586-complete", complete = 586, at = { 1434, 46.38, 43.20 },
           note = { ru = "Руины Зул'Мамве на востоке: 8 охотников, 6 охотников за головами, 4 берсерка; Анатек Жестокий "
                        .. "(45) - доспех. С этого места каждый Дробитель Черепов роняет ожерелья (25) и клыки (18): "
                        .. "собирайте во всех руинах, доберёте в Балиа'ма.",
                    en = "The Ruins of Zul'Mamwe to the east: 8 Hunters, 6 Headhunters, 4 Berserkers; Ana'thek the "
                        .. "Cruel (45) - the armor. From here on every Skullsplitter troll drops necklaces (25) and tusks "
                        .. "(18): loot them in all the ruins, finish them in Balia'mah." } },
-        { complete = { [585] = { 3 } }, object = 2893, at = { 1434, 47.65, 39.54 },
+        { id = "h44-q585-complete", complete = { [585] = { 3 } }, at = { 1434, 47.65, 39.54 },
           note = { ru = "Трофейные черепа в северной части Зул'Мамве.",
                    en = "The trophy skulls in the north part of Zul'Mamwe." } },
-        { complete = { [585] = { 2 } }, object = 2892, at = { 1434, 42.21, 36.11 },
+        { id = "h44-q585-complete-2", complete = { [585] = { 2 } }, at = { 1434, 42.21, 36.11 },
           note = { ru = "На северо-запад: черепа в руинах Зиата'джай.",
                    en = "North-west: the skulls in the Ziata'jai Ruins." } },
-        { complete = { [585] = { 1 } }, object = 2891, at = { 1434, 46.13, 32.33 },
+        { id = "h44-q585-complete-3", complete = { [585] = { 1 } }, at = { 1434, 46.13, 32.33 },
           note = { ru = "На северо-восток: черепа в руинах Балиа'ма.",
                    en = "North-east: the skulls in the Balia'mah Ruins." } },
         { id = "h45-skullsplitter-loot", complete = { 598, 209 }, at = { 1434, 45.80, 32.60 },
@@ -350,7 +350,7 @@ AdventureGuide.AddLibrarySegment({
                        .. "клыков.",
                    en = "Right here in Balia'mah (the last Skullsplitter ruins on the way): finish the 25 necklaces and 18 "
                        .. "tusks." } },
-        { complete = 193, at = { 1434, 48.67, 24.16 },
+        { id = "h44-q193-complete", complete = 193, at = { 1434, 48.67, 24.16 },
           note = { ru = "Севернее: Баг'тира (элитная пантера 40, в незаметности) бродит у холмов - клык. Вы на 5 "
                        .. "уровней выше; не по силам - бросьте 193.",
                    en = "Further north: Bhag'thera (elite panther 40, stealthed) prowls the hills - her fang. You are 5 "
@@ -358,13 +358,13 @@ AdventureGuide.AddLibrarySegment({
         { id = "h45-nesingwary-2", turnin = 196, npc = 715, at = { 1434, 35.66, 10.81 },
           note = { ru = "На северо-запад к Эрнестуэю. Тетиса (197, элита) не берите.",
                    en = "North-west to Nesingwary. Skip Tethis (197, elite)." } },
-        { turnin = 193, npc = 718, at = { 1434, 35.55, 10.55 },
+        { id = "h44-q193-turnin", turnin = 193, npc = 718, at = { 1434, 35.55, 10.55 },
           note = { ru = "Сэр С. Дж. Эрлгедин.", en = "Sir S. J. Erlgadin." } },
 
         ------------------------------------------------------------------
         -- Grom'gol, basilisks, naga (45-46)
         ------------------------------------------------------------------
-        { id = "h45-gromgol-2", turnin = { 585, 586 }, accept = 588, object = 2076, at = { 1434, 32.22, 27.60 },
+        { id = "h45-gromgol-2", turnin = { 585, 586 }, accept = 588, at = { 1434, 32.22, 27.60 },
           note = { ru = "На юг в Гром'гол: котел.", en = "South to Grom'gol: the cauldron." } },
         { id = "h45-gromgol-588", turnin = { 588, 598 }, accept = 589, npc = 2519, at = { 1434, 32.27, 27.71 },
           note = { ru = "Кин'вилай: 3 пульсирующих осколка с железозубых василисков. Без 598 - сдайте 588, возьмите "
@@ -374,10 +374,10 @@ AdventureGuide.AddLibrarySegment({
         { id = "h45-gromgol-571", turnin = 571, accept = 573, npc = 2465, at = { 1434, 32.12, 29.24 },
           note = { ru = "Мок'тардин: 10 наг-исследователей и вода Святого источника.",
                    en = "Mok'thardin: 10 Naga Explorers and Holy Spring Water." } },
-        { complete = 589, at = { 1434, 43.13, 47.78 },
+        { id = "h44-q589-complete", complete = 589, at = { 1434, 43.13, 47.78 },
           note = { ru = "На юго-восток: железозубые василиски (43-44) у рудника.",
                    en = "South-east: Ironjaw Basilisks (43-44) by the mine." } },
-        { complete = { 573, 617 }, at = { 1434, 26.23, 62.02 },
+        { id = "h44-q573-complete", complete = { 573, 617 }, at = { 1434, 26.23, 62.02 },
           note = { ru = "На юго-запад к берегу: наги-исследователи (43-44) - 10 убийств и стебли акириса; воду "
                        .. "наберите в Святом источнике (29,62).",
                    en = "South-west to the coast: Naga Explorers (43-44) - 10 kills and the Akiris Reeds; fill the "

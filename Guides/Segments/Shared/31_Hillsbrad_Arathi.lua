@@ -113,14 +113,14 @@ AdventureGuide.AddLibrarySegment({
         { id = "h31-fly-taurajo", fly = "Camp Taurajo", npc = 10378, at = { 1413, 44.45, 59.15 },
           note = { ru = "Сначала летите в Лагерь Таурахо (почти по пути в Оргриммар).",
                    en = "First fly to Camp Taurajo (almost on the way to Orgrimmar)." } },
-        { turnin = 1153, npc = 3433, at = { 1413, 45.10, 57.68 },
+        { id = "h31-q1153-turnin", turnin = 1153, npc = 3433, at = { 1413, 45.10, 57.68 },
           note = { ru = "Таттернак Стальной Горн рядом с распорядителем полётов: образец руды. Руда не выпала — бросьте 1153 "
                        .. "и летите сразу в Оргриммар.",
                    en = "Tatternack Steelforge next to the flight master: the ore sample. No ore dropped: abandon 1153 and "
                        .. "fly straight to Orgrimmar." } },
         { id = "h-31-org", fly = "Orgrimmar", npc = 3310, at = { 1454, 45.12, 63.89 },
           note = { ru = "Омуса: летите в Оргриммар.", en = "Omusa: fly to Orgrimmar." } },
-        { go = true, radius = 15, npc = 9564, at = { 1411, 50.82, 13.54 },
+        { id = "h31-go-1411-50-82-13-54", go = true, radius = 15, npc = 9564, at = { 1411, 50.82, 13.54 },
           note = { ru = "Через главные ворота на восток к башне дирижаблей: площадка Фреззы, дирижабль в Тирисфальские "
                        .. "леса (Подгород).",
                    en = "Out through the main gate, east to the zeppelin tower: Frezza's platform, the zeppelin to "
@@ -145,23 +145,23 @@ AdventureGuide.AddLibrarySegment({
         { id = "h-31-tarrenmill-arrive", sethearth = "Tarren Mill", npc = 2388, at = { 1424, 62.78, 19.03 },
           note = { ru = "Хозяин таверны Шай: привяжите камень к Мельнице Таррен.",
                    en = "Innkeeper Shay: bind your hearthstone to Tarren Mill." } },
-        { accept = 552, npc = 2429, at = { 1424, 63.88, 19.66 },
+        { id = "h31-q552-accept", accept = 552, npc = 2429, at = { 1424, 63.88, 19.66 },
           note = { ru = "Новобранец Тайлванд: «Месть Гелькулара» — жезл с йети.",
                    en = "Novice Thaivand: Helcular's Revenge - the rod from the yetis." } },
-        { accept = 533, npc = 2229, at = { 1424, 63.24, 20.66 },
+        { id = "h31-q533-accept", accept = 533, npc = 2229, at = { 1424, 63.24, 20.66 },
           note = { ru = "Круск: «Шпионская работа» — послание Синдиката.", en = "Krusk: Infiltration - a Syndicate Missive." } },
-        { accept = 544, npc = 2410, at = { 1424, 61.60, 20.85 },
+        { id = "h31-q544-accept", accept = 544, npc = 2410, at = { 1424, 61.60, 20.85 },
           note = { ru = "Волхв Вурден Сиянье Бездны: «Взлом тюрьмы» (4 предателя у Даларана). Его новые задания про "
                        .. "Город Даларан (подземелье) не берите.",
                    en = "Magus Wordeen Voidglare: Prison Break In (4 traitors at Dalaran). Skip his new City of "
                        .. "Dalaran (dungeon) quests." } },
-        { accept = 556, npc = 2437, at = { 1424, 61.50, 20.93 },
+        { id = "h31-q556-accept", accept = 556, npc = 2437, at = { 1424, 61.50, 20.93 },
           note = { ru = "Хранитель Бел'варил: «Каменные талисманы» (10, с даларанцев).",
                    en = "Keeper Bel'varil: Stone Tokens (10, from the Dalaran humans)." } },
-        { accept = 676, npc = 2770, at = { 1424, 61.87, 19.57 },
+        { id = "h31-q676-accept", accept = 676, npc = 2770, at = { 1424, 61.87, 19.57 },
           note = { ru = "Сальный: «Да падет молот» — огры Тяжелого Кулака в Нагорье Арати (позже).",
                    en = "Tallow: The Hammer May Fall - Boulderfist ogres in the Arathi Highlands (later)." } },
-        { accept = 509, npc = 2216, at = { 1424, 61.44, 19.06 },
+        { id = "h31-q509-accept", accept = 509, npc = 2216, at = { 1424, 61.44, 19.06 },
           note = { ru = "Аптекарь Лидон: «Эликсир агонии» — 6 цветков Грязного Рыла (позже, на юго-востоке).",
                    en = "Apothecary Lydon: Elixir of Agony - 6 Mudsnout Blossoms (later, in the south-east)." } },
 
@@ -180,48 +180,48 @@ AdventureGuide.AddLibrarySegment({
                        .. "Drunken Footpad (two of them in the camp, it almost always drops)." } },
         { id = "h31-valik-2", turnin = 535, npc = 2333, at = { 1416, 57.17, 69.51 },
           note = { ru = "Валлик: эль.", en = "Valik: the stout." } },
-        { complete = 552, at = { 1424, 44.33, 29.78 },
+        { id = "h31-q552-complete", complete = 552, at = { 1424, 44.33, 29.78 },
           note = { ru = "На юго-запад в пещеру йети в Хилсбраде (пещерные и лютые йети 30-32): Жезл Гелькулара.",
                    en = "South-west to the Hillsbrad yeti cave (Cave and Ferocious Yetis 30-32): Helcular's Rod." } },
-        { complete = { 544, 556 }, at = { 1416, 19.20, 84.30 },
+        { id = "h31-q544-complete", complete = { 544, 556 }, at = { 1416, 19.20, 84.30 },
           note = { ru = "На запад к лагерю у Даларана: Дермот, Рихтер, Алина и Кеган Мракмар (33-35) — 4 камня. "
                        .. "Талисманы — со стражников со щитом и чудотворцев (31-33).",
                    en = "West to the camp by Dalaran: Dermot, Ricter, Alina and Kegan Darkmar (33-35) - 4 bloodstones. "
                        .. "Tokens from the Shield Guards and Theurgists (31-33)." } },
-        { complete = 532, object = { 1761, 1759 }, at = { 1424, 29.80, 41.90 },
+        { id = "h31-q532-complete", complete = 532, at = { 1424, 29.80, 41.90 },
           note = { ru = "На юг в ратушу Хилсбрада: судья Бернсайд (30), 5 членов совета, сожгите объявление и "
                        .. "заберите регистрационную книгу.",
                    en = "South to the Hillsbrad town hall: Magistrate Burnside (30), 5 Councilmen, burn the "
                        .. "Proclamation and take the Town Registry." } },
-        { complete = { [567] = { 1, 2, 4 } }, at = { 1424, 29.51, 42.41 },
+        { id = "h31-q567-complete", complete = { [567] = { 1, 2, 4 } }, at = { 1424, 29.51, 42.41 },
           note = { ru = "Там же клерк Гораций (26). Уилкс (25) и фермер Калаба (25) убиты на 22-24; если нет — они "
                        .. "рядом на полях.",
                    en = "Clerk Horrace (26) in the same hall. Wilkes (25) and Farmer Kalaba (25) died at 22-24; if "
                        .. "not, they are in the fields next to it." } },
-        { go = true, radius = 40, at = { 1424, 49.00, 38.00 },
+        { id = "h31-go-1424-49-00-38-00", go = true, radius = 40, at = { 1424, 49.00, 38.00 },
           note = { ru = "Обратно на северо-восток к Мельнице Таррен (мимо горных львов).",
                    en = "Back north-east to Tarren Mill (past the mountain lions)." } },
 
         ------------------------------------------------------------------
         -- Tarren Mill, second visit (level 32)
         ------------------------------------------------------------------
-        { turnin = 556, accept = 557, npc = 2437, at = { 1424, 61.50, 20.93 },
+        { id = "h31-q556-turnin", turnin = 556, accept = 557, npc = 2437, at = { 1424, 61.50, 20.93 },
           note = { ru = "Бел'варил: «Сковывающие браслеты» (наручи с порабощенных элементалей).",
                    en = "Bel'varil: Bracers of Binding (from the Elemental Slaves)." } },
         -- 545 Dalaran Patrols dropped: since the 2026-11-21 snapshot it needs 93680 Key to the City (the
         -- Grimy Key by the dome) turned in first - an extra Tarren Mill <-> Dalaran round trip for one quest.
-        { turnin = 544, npc = 2410, at = { 1424, 61.60, 20.85 },
+        { id = "h31-q544-turnin", turnin = 544, npc = 2410, at = { 1424, 61.60, 20.85 },
           note = { ru = "Вурден. «Даларанские патрули» больше не берём: Forever требует сначала сдать «Ключ "
                        .. "от города» (ключ у купола, лишний заход в Мельницу Таррен).",
                    en = "Voidglare. Dalaran Patrols is no longer taken: Forever now wants Key to the City "
                        .. "(the key lies by the dome) handed in first - an extra Tarren Mill round trip." } },
-        { turnin = 532, accept = 539, npc = 2215, at = { 1424, 62.33, 20.45 },
+        { id = "h31-q532-turnin", turnin = 532, accept = 539, npc = 2215, at = { 1424, 62.33, 20.45 },
           note = { ru = "Дарталия: следующая «Битва за Хилсбрад» — Лазурный рудник.",
                    en = "Darthalia: the next Battle of Hillsbrad - the Azurelode Mine." } },
-        { turnin = 533, accept = 503, npc = 2229, at = { 1424, 63.24, 20.66 },
+        { id = "h31-q533-turnin", turnin = 533, accept = 503, npc = 2229, at = { 1424, 63.24, 20.66 },
           note = { ru = "Круск: «Гол'дир» (Странбрад, по желанию, в конце Хилсбрада).",
                    en = "Krusk: Gol'dir (Strahnbrad, optional, at the end of Hillsbrad)." } },
-        { turnin = 552, accept = 553, npc = 2429, at = { 1424, 63.88, 19.66 },
+        { id = "h31-q552-turnin", turnin = 552, accept = 553, npc = 2429, at = { 1424, 63.88, 19.66 },
           note = { ru = "Тайлванд: зарядите жезл у трёх огней и сдайте у могилы Гелькулара.",
                    en = "Thaivand: charge the rod at three flames and hand it in at Helcular's Grave." } },
 
@@ -229,39 +229,39 @@ AdventureGuide.AddLibrarySegment({
         -- Loop 2: Alterac yeti cave -> Dalaran dome -> Azurelode Mine -> Growless Cave -> Helcular's Grave ->
         -- Mudsnout (level 32)
         ------------------------------------------------------------------
-        { complete = { [553] = { 3 } }, object = 1770, use = 3710, at = { 1416, 37.55, 66.24 },
+        { id = "h31-q553-complete", complete = { [553] = { 3 } }, at = { 1416, 37.55, 66.24 },
           note = { ru = "На северо-запад в пещеру йети Альтерака (33-34): Пламя Узеля — используйте жезл. Внутри "
                        .. "бродит Ледочрев (37); к северу у пещеры — элитные огры Раздробленного Хребта (38-40).",
                    en = "North-west to the Alterac yeti cave (33-34): the Flame of Uzel - use the rod. Frostmaw (37) "
                        .. "walks inside; elite Crushridge ogres (38-40) stand north of the cave." } },
-        { complete = 557, at = { 1416, 15.78, 76.36 },
+        { id = "h31-q557-complete", complete = 557, at = { 1416, 15.78, 76.36 },
           note = { ru = "На запад к куполу Даларана (южная сторона): 4 наручия с порабощенных элементалей "
                        .. "(32-35; может понадобиться несколько лишних элементалей).",
                    en = "West to the Dalaran dome (south side): the 4 bracers from the Elemental Slaves (32-35; "
                        .. "a few extra kills may be needed)." } },
-        { complete = 539, at = { 1424, 29.98, 55.48 },
+        { id = "h31-q539-complete", complete = 539, at = { 1424, 29.98, 55.48 },
           note = { ru = "На юг к Лазурному руднику: штейгер Бондс (30) и 10 шахтеров (26-27).",
                    en = "South to the Azurelode Mine: Foreman Bonds (30) and 10 Hillsbrad Miners (26-27)." } },
-        { complete = { [567] = { 3 } }, at = { 1424, 31.80, 52.70 },
+        { id = "h31-q567-complete-2", complete = { [567] = { 3 } }, at = { 1424, 31.80, 52.70 },
           note = { ru = "Шахтер Хакетт (29) у входа в рудник.", en = "Miner Hackett (29) by the mine entrance." } },
-        { complete = { [553] = { 1, 2 } }, object = { 1768, 1769 }, use = 3710, at = { 1424, 43.97, 27.30 },
+        { id = "h31-q553-complete-2", complete = { [553] = { 1, 2 } }, at = { 1424, 43.97, 27.30 },
           note = { ru = "На северо-восток в пещеру йети Хилсбрада: Пламя Азеля и Пламя Вераза в глубине — жезл.",
                    en = "North-east to the Hillsbrad yeti cave: the Flames of Azel and Veraz deep inside - the rod." } },
-        { id = "h-31-helcular-s-grave", turnin = 553, object = 1767, at = { 1424, 52.75, 53.37 },
+        { id = "h-31-helcular-s-grave", turnin = 553, at = { 1424, 52.75, 53.37 },
           note = { ru = "На юг: могила Гелькулара на кладбище к северо-востоку от Южнобережья. В город не заходите "
                        .. "(стража Альянса).",
                    en = "South: Helcular's Grave in the graveyard north-east of Southshore. Stay out of the town "
                        .. "(Alliance guards)." } },
-        { complete = 509, object = 1723, at = { 1424, 64.39, 61.33 },
+        { id = "h31-q509-complete", complete = 509, at = { 1424, 64.39, 61.33 },
           note = { ru = "На юго-восток к гноллам Грязнорылов (26-28): 6 цветков на земле.",
                    en = "South-east to the Mudsnout gnolls (26-28): 6 blossoms on the ground." } },
 
         ------------------------------------------------------------------
         -- Tarren Mill, third visit (level 32) -> optional Strahnbrad
         ------------------------------------------------------------------
-        { turnin = 557, npc = 2437, at = { 1424, 61.50, 20.93 },
+        { id = "h31-q557-turnin", turnin = 557, npc = 2437, at = { 1424, 61.50, 20.93 },
           note = { ru = "На север в Мельницу Таррен: Бел'варил.", en = "North to Tarren Mill: Bel'varil." } },
-        { turnin = 509, accept = 513, npc = 2216, at = { 1424, 61.44, 19.06 },
+        { id = "h31-q509-turnin", turnin = 509, accept = 513, npc = 2216, at = { 1424, 61.44, 19.06 },
           note = { ru = "Лидон: следующий «Эликсир агонии» отнесёте Фаранеллу в Подгород (позже).",
                    en = "Lydon: the next Elixir of Agony goes to Faranell in the Undercity (later)." } },
         { id = "h-33-tarrenmill-end", turnin = { 539, 567 }, npc = 2215, at = { 1424, 62.33, 20.45 },
@@ -269,7 +269,7 @@ AdventureGuide.AddLibrarySegment({
                    en = "Darthalia. Skip the next Battle of Hillsbrad (Dun Garok, elites)." } },
         -- Strahnbrad is a 34-37 town (Baron Vardus 40 patrols next to Gol'dir): optional, 4900 quest XP; after the
         -- mandatory Tarren Mill turn-ins, so that the trip back only turns in 506 (at Krusk).
-        { complete = 503, at = { 1416, 61.90, 42.38 }, optional = true,
+        { id = "h31-q503-complete", complete = 503, at = { 1416, 61.90, 42.38 }, optional = true,
           note = { ru = "По желанию (с 33-го или вдвоём): на север по дороге в Странбрад (Синдикат 34-36, барон Вардус "
                        .. "40 ходит рядом). Тюремный надзиратель Борхин (37) — ключ, откройте оковы Гол'дира. Не идёте — "
                        .. "бросьте 503 (гайд сам пропустит эти шаги) и сразу на юго-восток.",
@@ -278,7 +278,7 @@ AdventureGuide.AddLibrarySegment({
                        .. "abandon 503 (the guide skips these steps itself) and head south-east right away." } },
         { id = "h-31-gol-dir", turnin = 503, accept = 506, npc = 2316, at = { 1416, 59.96, 43.74 }, optional = true,
           note = { ru = "Гол'дир: «Наследие Блэкмура».", en = "Gol'dir: Blackmoore's Legacy." } },
-        { turnin = 506, npc = 2229, at = { 1424, 63.24, 20.66 }, optional = true,
+        { id = "h31-q506-turnin", turnin = 506, npc = 2229, at = { 1424, 63.24, 20.66 }, optional = true,
           note = { ru = "Обратно в Мельницу Таррен: Круск. Затем на юго-восток.",
                    en = "Back to Tarren Mill: Krusk. Then south-east." } },
 
@@ -288,18 +288,18 @@ AdventureGuide.AddLibrarySegment({
         { id = "h-31-tarren-mill", go = true, radius = 40, at = { 1424, 81.50, 52.20 },
           note = { ru = "Из Мельницы Таррен на юго-восток, мимо крепости Дарнхольд (слева), к Стене Торадина.",
                    en = "From Tarren Mill south-east past Durnholde Keep (on your left) to Thoradin's Wall." } },
-        { go = true, radius = 40, at = { 1417, 20.50, 30.50 },
+        { id = "h31-go-1417-20-50-30-50", go = true, radius = 40, at = { 1417, 20.50, 30.50 },
           note = { ru = "Ворота в Стене Торадина: Нагорье Арати. Восточнее ворот — круг с огненными элементалями 38-39: "
                        .. "держитесь юго-востока.",
                    en = "The gate in Thoradin's Wall: Arathi Highlands. East of the gate is a circle of 38-39 fire "
                        .. "elementals: keep south-east." } },
-        { complete = 676, at = { 1417, 33.64, 44.89 },
+        { id = "h31-q676-complete", complete = 676, at = { 1417, 33.64, 44.89 },
           note = { ru = "На юго-восток к огрскому лагерю Тяжелого Кулака: 8 огров (32-33) и 10 головорезов (33-34).",
                    en = "South-east to the Boulderfist camp: 8 Boulderfist Ogres (32-33) and 10 Enforcers (33-34)." } },
-        { complete = 1164, at = { 1417, 55.48, 37.77 },
+        { id = "h31-q1164-complete", complete = 1164, at = { 1417, 55.48, 37.77 },
           note = { ru = "На восток к ферме Дабири: головы Фардела (33), Марселя (34) и Кенаты (35).",
                    en = "East to Dabyrie's Farmstead: the heads of Fardel (33), Marcel (34) and Kenata (35)." } },
-        { id = "h-31-shards-of-myzrael", accept = 642, object = 138492, at = { 1417, 62.50, 33.73 },
+        { id = "h-31-shards-of-myzrael", accept = 642, at = { 1417, 62.50, 33.73 },
           note = { ru = "Дальше на восток у дороги: Кристаллы Мизраэли — «Пойманная принцесса».",
                    en = "On east by the road: the Shards of Myzrael - The Princess Trapped." } },
 
@@ -311,15 +311,15 @@ AdventureGuide.AddLibrarySegment({
         { id = "h32-sethearth-hammerfall", sethearth = "Hammerfall", npc = 9501, at = { 1417, 73.84, 32.46 },
           note = { ru = "Хозяин таверны Адегва: камень в Павший Молот.",
                    en = "Innkeeper Adegwa: bind your hearthstone to Hammerfall." } },
-        { accept = 655, npc = 2792, at = { 1417, 72.64, 33.93 },
+        { id = "h31-q655-accept", accept = 655, npc = 2792, at = { 1417, 72.64, 33.93 },
           note = { ru = "Гор'муль: «Павший Молот» (к Тор'гану).", en = "Gor'mul: Hammerfall (to Tor'gan)." } },
-        { turnin = 676, accept = 677, npc = 2771, at = { 1417, 74.24, 33.92 },
+        { id = "h31-q676-turnin", turnin = 676, accept = 677, npc = 2771, at = { 1417, 74.24, 33.92 },
           note = { ru = "Драм Желчный: «К оружию!» — деревня Сухокожих.",
                    en = "Drum Fel: Call to Arms - Witherbark Village." } },
-        { turnin = 655, accept = { 671, 672 }, npc = 2706, at = { 1417, 74.72, 36.29 },
+        { id = "h31-q655-turnin", turnin = 655, accept = { 671, 672 }, npc = 2706, at = { 1417, 74.72, 36.29 },
           note = { ru = "Тор'ган: «Зловещая магия» (Синдикат на северо-западе) и «Вызов духов» (10 глаз ящеров).",
                    en = "Tor'gan: Foul Magics (the Syndicate in the north-west) and Raising Spirits (10 raptor eyes)." } },
-        { accept = 97539, npc = 12920, at = { 1417, 73.41, 36.89 },
+        { id = "h31-q97539-accept", accept = 97539, npc = 12920, at = { 1417, 73.41, 36.89 },
           note = { ru = "Новое в Forever (опыт неизвестен): доктор Грегори Виктор — 12 хирургических паучьих шелков с "
                        .. "равнинных ползунов, они повсюду.",
                    en = "New in Forever (XP unknown): Doctor Gregory Victor - 12 Surgical Spidersilk from the Plains "
@@ -346,10 +346,10 @@ AdventureGuide.AddLibrarySegment({
                    en = "Keep killing the village trolls (32-35: dense, the best XP nearby) up to level 33 + 43%: the "
                        .. "rest of the Arathi quests give ~0.5 level - 34 for Stranglethorn. Well Fed food: +5% kill "
                        .. "XP." } },
-        { complete = 642, at = { 1417, 78.94, 38.32 },
+        { id = "h31-q642-complete", complete = 642, at = { 1417, 78.94, 38.32 },
           note = { ru = "На север мимо Павшего Молота и восточнее его: кобольды Сухоусов (35-36) — 12 частиц Мизраэли.",
                    en = "North past Hammerfall and east of it: Drywhisker Kobolds (35-36) - 12 Motes of Myzrael." } },
-        { id = "h-31-iridescent-shards", turnin = 642, object = 2701, at = { 1417, 84.31, 30.95 },
+        { id = "h-31-iridescent-shards", turnin = 642, at = { 1417, 84.31, 30.95 },
           note = { ru = "Ущелье Сухоусов: Радужные осколки (землекопы и геодезисты 36-38 рядом). «Связывающие камни» не "
                        .. "берите: у камней элементали 38-39.",
                    en = "Drywhisker Gorge: the Iridescent Shards (Diggers and Surveyors 36-38 around). Skip Stones of "
@@ -358,14 +358,14 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Hammerfall, second visit (level 33-34)
         ------------------------------------------------------------------
-        { turnin = 672, accept = 674, npc = 2706, at = { 1417, 74.72, 36.29 },
+        { id = "h31-q672-turnin", turnin = 672, accept = 674, npc = 2706, at = { 1417, 74.72, 36.29 },
           note = { ru = "Тор'ган: амулет — к Гор'мулю.", en = "Tor'gan: the amulet goes to Gor'mul." } },
-        { turnin = 674, accept = 675, npc = 2792, at = { 1417, 72.64, 33.93 },
+        { id = "h31-q674-turnin", turnin = 674, accept = 675, npc = 2792, at = { 1417, 72.64, 33.93 },
           note = { ru = "Гор'муль.", en = "Gor'mul." } },
-        { turnin = 677, accept = 678, npc = 2771, at = { 1417, 74.24, 33.92 },
+        { id = "h31-q677-turnin", turnin = 677, accept = 678, npc = 2771, at = { 1417, 74.24, 33.92 },
           note = { ru = "Драм Желчный: следующее «К оружию!» — громилы и волхвы Тяжелого Кулака у ящеров на юге.",
                    en = "Drum Fel: the next Call to Arms - Boulderfist Brutes and Magi next to the raptors in the south." } },
-        { turnin = 675, accept = 701, npc = 2706, at = { 1417, 74.72, 36.29 },
+        { id = "h31-q675-turnin", turnin = 675, accept = 701, npc = 2706, at = { 1417, 74.72, 36.29 },
           note = { ru = "Тор'ган: «Коварство ящера» — 12 сердец плотоглотов.",
                    en = "Tor'gan: Guile of the Raptor - 12 Fleshstalker hearts." } },
         { id = "h33-victor-97539", turnin = 97539, npc = 12920, at = { 1417, 73.41, 36.89 },
@@ -374,7 +374,7 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Arathi loop B: Fleshstalkers + Boulderfist Brutes -> Northfold Manor -> hearth (level 34)
         ------------------------------------------------------------------
-        { complete = { 701, 678 }, at = { 1417, 52.18, 74.14 },
+        { id = "h31-q701-complete", complete = { 701, 678 }, at = { 1417, 52.18, 74.14 },
           note = { ru = "На юго-запад: плотоглоты нагорья (36-37) — 12 сердец; рядом 10 громил (35-36) и 4 волхва "
                        .. "(36-37) Тяжелого Кулака.",
                    en = "South-west: Highland Fleshstalkers (36-37) - 12 hearts; next to them 10 Boulderfist Brutes "
@@ -384,7 +384,7 @@ AdventureGuide.AddLibrarySegment({
                        .. "элементали 38-39.",
                    en = "North-west past the Boulderfist camp. Keep away from the Stone of Inner Binding (to the "
                        .. "south): 38-39 elementals." } },
-        { complete = 671, at = { 1417, 32.27, 28.66 },
+        { id = "h31-q671-complete", complete = 671, at = { 1417, 32.27, 28.66 },
           note = { ru = "Поместье на северо-западе: Синдикат (30-33) — 10 амулетов кровавого камня.",
                    en = "The manor in the north-west: the Syndicate (30-33) - 10 Bloodstone Amulets." } },
         { id = "h33-hearth-hammerfall", hearth = "Hammerfall", at = { 1417, 73.84, 32.46 },
@@ -394,11 +394,11 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Hammerfall, last visit (level 34)
         ------------------------------------------------------------------
-        { turnin = 678, npc = 2771, at = { 1417, 74.24, 33.92 },
+        { id = "h31-q678-turnin", turnin = 678, npc = 2771, at = { 1417, 74.24, 33.92 },
           note = { ru = "Драм Желчный. Следующее «К оружию!» (40) не берите.", en = "Drum Fel. Skip the next Call to Arms (40)." } },
-        { turnin = { 701, 671 }, accept = 702, npc = 2706, at = { 1417, 74.72, 36.29 },
+        { id = "h31-q701-turnin", turnin = { 701, 671 }, accept = 702, npc = 2706, at = { 1417, 74.72, 36.29 },
           note = { ru = "Тор'ган. «Зловещая магия» (40, элита) не берите.", en = "Tor'gan. Skip the next Foul Magics (40, elite)." } },
-        { turnin = 702, accept = 847, npc = 2792, at = { 1417, 72.64, 33.93 },
+        { id = "h31-q702-turnin", turnin = 702, accept = 847, npc = 2792, at = { 1417, 72.64, 33.93 },
           note = { ru = "Гор'муль.", en = "Gor'mul." } },
         { id = "h-34-hammerfall-end", turnin = 847, npc = 2706, at = { 1417, 74.72, 36.29 },
           note = { ru = "Тор'ган. Эликсир 513 и головы 1164 сдадите в Подгороде.",

@@ -31,17 +31,7 @@ ns.ADDON = ADDON or "AdventureGuide"
 --      core 0.3.0: level sync, gray-quest skipping, unreachable-step rules, delayed automation (no route API change)
 --      core 0.3.1: audit fixes (skip undo, fp window, auto sync at login, bgDone), UI polish (no route API change)
 --   2  core 0.4.0: + AddLibraryInsert, route aliases, class reward table
---      core 0.5.0: renamed FastesBoooy -> Adventure Atlas (globals, folders, slash commands; no route API change);
---                  + AddKnowledge for the bundled knowledge data (Core/Knowledge.lua; guarded by presence)
---      core 0.5.1: version only (the guides were reworked step by step)
---      core 0.6.0: narrative mode (Core/Narrative.lua): goals with aspect bars, "where now", the professions
---                  aspect, finds and hints (no route API change)
---      core 0.6.1: DB snapshot 2026-11-21 (client 1.60.1.71037), routes follow the new quest chains;
---                  Skyborne pet quest 94007; in-game observation log (Core/Telemetry.lua,
---                  /ag telemetry, the AdventureGuideTelemetry SavedVariable); the BiS view of the
---                  adventure tab and the "what to craft" recipe hints of professions;
---                  renamed Adventure Atlas -> Adventure Guide (SavedVariables are migrated)
---                  Skyborne pet quest 94007 (no route API change)
+--      core 0.5.x-0.6.x: content and UI revisions (no route API change)
 -- A module guards with `if (AdventureGuide.API_MINOR or 0) < 1 then ... return end` (an older core
 -- has no API_MINOR at all) or, file by file, with `if not AdventureGuide.AddLibraryInsert then return end`,
 -- see docs/ROUTE_FORMAT.md "Версия ядра".
@@ -305,7 +295,6 @@ end
 
 ns.DEFAULTS = {
     db = {
-        dbVersion = 1,
         settings = {
             automation = true,      -- master switch for quest automation
             autoAccept = true,
@@ -325,7 +314,6 @@ ns.DEFAULTS = {
             levelSync = "ask",      -- level sync (Core/Engine.lua): "ask" (suggest a jump), "auto" (jump), "off"
             levelSyncMargin = 2,    -- a segment is outleveled at level >= segment.levels[2] + margin (0..5)
             skipGray = true,        -- accepts of gray (trivial) route quests count as done (chains kept)
-            telemetry = true,       -- in-game observation log (Core/Telemetry.lua, /ag telemetry)
         },
         frames = {
             -- top-anchored (UI/StepFrame.lua keeps the top edge, so the buttons do not move with the height)
@@ -336,9 +324,6 @@ ns.DEFAULTS = {
         xpLogLevel = {},   -- [questID] = player level when xpLog[questID] was recorded
     },
     cdb = {
-        mode = "speedrun", -- "speedrun" (route engine) | "narrative" (goals, Core/Narrative.lua; no route)
-        marks = {},        -- [questID] = "done" | "skip": narrative goal check boxes ("did it myself" /
-                           -- "not interested"); the player's choices, kept by /ag reset
         -- route = "<route id>" | nil (nil = automatic selection)
         manual = {},       -- [stepId] = true: step marked done with "Next"
         skipped = {},      -- [stepId] = true: step skipped
@@ -432,15 +417,6 @@ ns.cdb = fill({}, ns.DEFAULTS.cdb)
 ns.dbReady = false
 
 function ns:InitDB()
-    if type(AdventureGuideDB) ~= "table" and type(AdventureAtlasDB) == "table" then
-        AdventureGuideDB = AdventureAtlasDB
-    end
-    if type(AdventureGuideCharDB) ~= "table" and type(AdventureAtlasCharDB) == "table" then
-        AdventureGuideCharDB = AdventureAtlasCharDB
-    end
-    if type(AdventureGuideTelemetry) ~= "table" and type(AdventureAtlasTelemetry) == "table" then
-        AdventureGuideTelemetry = AdventureAtlasTelemetry
-    end
     if type(AdventureGuideDB) ~= "table" then AdventureGuideDB = {} end
     if type(AdventureGuideCharDB) ~= "table" then AdventureGuideCharDB = {} end
     fill(AdventureGuideDB, ns.DEFAULTS.db)
@@ -454,20 +430,10 @@ function ns:InitDB()
     -- level sync records (Core/Engine.lua validates their content against the active route)
     if cdb.syncFloor ~= nil and type(cdb.syncFloor) ~= "table" then cdb.syncFloor = nil end
     if cdb.syncDismissed ~= nil and type(cdb.syncDismissed) ~= "table" then cdb.syncDismissed = nil end
-    -- narrative mode (Core/Narrative.lua): fill() resets a non-table marks, not the entries
-    if cdb.mode ~= "narrative" then cdb.mode = "speedrun" end
-    for q, v in pairs(cdb.marks) do
-        if type(q) ~= "number" or (v ~= "done" and v ~= "skip") then cdb.marks[q] = nil end
-    end
     ns.db = AdventureGuideDB
     ns.cdb = AdventureGuideCharDB
     ns.dbReady = true
     ns:Fire("DB_READY")
-end
-
---- Is this character in narrative mode (goals instead of a route, Core/Narrative.lua)?
-function ns.IsNarrative()
-    return ns.cdb.mode == "narrative"
 end
 
 local function onAddonLoaded(event, name)

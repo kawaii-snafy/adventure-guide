@@ -234,7 +234,7 @@ insert({
                        .. "станет видно воплощение земли.",
                    en = "Canaga: turn in the hooves. She gives you the Earth Sapta: drink it by the stone south of the "
                        .. "Den to see the manifestation." } },
-        { id = "sha-dur-manifestation", turnin = 1517, accept = 1518, npc = 5891, at = EARTH_DUR, use = 6635,
+        { id = "sha-dur-manifestation", turnin = 1517, accept = 1518, npc = 5891, at = EARTH_DUR,
           note = { ru = "Около 260 м на юг от Логова: выпейте Земляную сапту и поговорите с малым воплощением земли.",
                    en = "About 260 yards south of the Den: drink the Earth Sapta and talk to the Minor Manifestation "
                        .. "of Earth." } },
@@ -334,7 +334,7 @@ insert({
                        .. "тогда станет видно воплощение земли.",
                    en = "The Seer: turn in the salves. He gives you the Earth Sapta: drink it by the stone east of the "
                        .. "camp to see the manifestation." } },
-        { id = "sha-mul-manifestation", turnin = 1520, accept = 1521, npc = 5891, at = EARTH_MUL, use = 6635,
+        { id = "sha-mul-manifestation", turnin = 1520, accept = 1521, npc = 5891, at = EARTH_MUL,
           note = { ru = "Около 500 м на восток, у дороги к ущелью: выпейте Земляную сапту и поговорите с малым "
                        .. "воплощением земли.",
                    en = "About 500 yards east, by the way to the ravine: drink the Earth Sapta and talk to the Minor "
@@ -419,7 +419,7 @@ local function fireChain(p, breadcrumb, nextStop)
           note = { ru = "Выпейте сапту: у жаровни появится малое воплощение огня. Убейте его — Тлеющий уголёк.",
                    en = "Drink the Sapta: a Minor Manifestation of Fire appears at the brazier. Kill it for the "
                        .. "Glowing Ember." } },
-        { id = p .. "-brazier", turnin = 1526, accept = 1527, object = 61934, at = DORMANT_BRAZIER,
+        { id = p .. "-brazier", turnin = 1526, accept = 1527, at = DORMANT_BRAZIER,
           note = { ru = "Положите уголёк в жаровню Спящего Пламени и возьмите следующее задание у неё же.",
                    en = "Put the ember into the Brazier of the Dormant Flame and take the next quest from it." } },
         { id = p .. "-kranal-2", turnin = 1527, npc = 5907, at = KRANAL,
@@ -489,7 +489,7 @@ insert({
                        .. "востоку от деревни.",
                    en = "Boro: turn in the signet, level 4 training. He gives you the Earth Sapta: drink it by the "
                        .. "stone east of the village." } },
-        { id = "sha-zep-manifestation", turnin = 92467, accept = 92468, npc = 251166, at = EARTH_ZEP, use = 6635,
+        { id = "sha-zep-manifestation", turnin = 92467, accept = 92468, npc = 251166, at = EARTH_ZEP,
           note = { ru = "На восток от Тендала: выпейте Земляную сапту и поговорите с малым воплощением земли.",
                    en = "East of Thendal: drink the Earth Sapta and talk to the Minor Manifestation of Earth." } },
         { id = "sha-zep-92468", turnin = 92468, npc = 251374, at = BORO,
@@ -706,7 +706,7 @@ insert({
           note = { ru = "Необязательно: Брайн, около 250 м на запад от Ганна. Наполните бурдюк у водопоя рядом.",
                    en = "Optional: Brine, about 250 yards west of Gann. Fill the waterskin at the watering hole next "
                        .. "to her." } },
-        { id = "sha-watering-hole", complete = 1535, optional = true, object = 107046, at = WATERING_HOLE,
+        { id = "sha-watering-hole", complete = 1535, optional = true, at = WATERING_HOLE,
           note = { ru = "Водопой Иглогривых рядом с Брайн: наполните бурый бурдюк.",
                    en = "The Quilboar Watering Hole next to Brine: fill the brown waterskin." } },
         { id = "sha-brine-2", turnin = 1535, optional = true, npc = 5899, at = BRINE,

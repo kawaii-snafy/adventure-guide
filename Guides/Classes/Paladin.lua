@@ -116,7 +116,6 @@ insert({
           note = { ru = "Сарвис (или Элрет рядом) даёт и письмо паладина: «Трудный путь».",
                    en = "Sarvis (or Elreth next to him) also has the paladin's letter: A Difficult Path." } },
         { id = "pal-tir-aramis", turnin = 98601, accept = 90902, npc = 244808, at = { 1420, 31.1, 66.41 },
-          use = 282423,
           note = { ru = "Прочитайте свиток (кнопка предмета) и поговорите с Арамисом — тренером паладинов "
                        .. "в церкви.",
                    en = "Read the Consecrated Scroll (item button), then talk to Aramis Hammerhand, "
@@ -550,7 +549,7 @@ insert({
           at = { 1421, 45.81, 41.88 },
           note = { ru = "Страж смерти Балдрен рядом — «Незавидная участь» (остров Фенрис).",
                    en = "Deathguard Baldren nearby - A Grim Fate (Fenris Isle)." } },
-        { id = "pal-22-remains", turnin = 91860, accept = 91861, object = 566037, optional = true,
+        { id = "pal-22-remains", turnin = 91860, accept = 91861, optional = true,
           at = { 1421, 65.02, 34.10 },
           note = { ru = "На восток к озеру и вплавь на остров Фенрис: обугленные останки на юге острова — «В крепость "
                        .. "Фенриса».",

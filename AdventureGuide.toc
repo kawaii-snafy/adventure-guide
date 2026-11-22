@@ -1,14 +1,14 @@
 ## Interface: 16001
 ## Title: |cff33ff99Adventure|r |cffffd100Guide|r
-## Notes: Adventure Guide for World of Warcraft: Forever (leveling routes, quest automation, navigation, narrative goals and knowledge base).
-## Notes-ruRU: Путеводитель для World of Warcraft: Forever (маршруты прокачки, автоматизация квестов, навигация, цели и база знаний).
+## Notes: Adventure Guide for World of Warcraft: Forever (efficient leveling routes, quest automation and navigation).
+## Notes-ruRU: Путеводитель для World of Warcraft: Forever (эффективные маршруты прокачки, автоматизация квестов и навигация).
 ## Author: Adventure Guide contributors
 ## Version: 0.6.1
 ## Category: Quests
 ## Category-ruRU: Задания
 ## IconTexture: Interface\Icons\INV_Scroll_04
-## SavedVariables: AdventureGuideDB, AdventureGuideTelemetry, AdventureAtlasDB, AdventureAtlasTelemetry
-## SavedVariablesPerCharacter: AdventureGuideCharDB, AdventureAtlasCharDB
+## SavedVariables: AdventureGuideDB
+## SavedVariablesPerCharacter: AdventureGuideCharDB
 ## X-License: GPL-3.0-or-later
 ## Dependencies: QuestieDB
 ## X-QuestieDB-Contract: 4
@@ -27,14 +27,9 @@ Core\Engine.lua
 Core\Automation.lua
 Core\Waypoint.lua
 Core\QuestieDB.lua
-Core\Knowledge.lua
-Core\Narrative.lua
-Core\Telemetry.lua
 UI\StepFrame.lua
 UI\Arrow.lua
 UI\Options.lua
-Data\Content.lua
-Guides\Data.lua
 Guides\Segments\Tirisfal\01_Deathknell.lua
 Guides\Segments\Tirisfal\02_Tirisfal.lua
 Guides\Segments\Zephras\01_Zephras_1_9.lua

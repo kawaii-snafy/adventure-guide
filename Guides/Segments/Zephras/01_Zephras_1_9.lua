@@ -120,7 +120,7 @@ AdventureGuide.AddLibrarySegment({
               ru = "Yala Windwatcher к северу от королевы.",
               en = "Yala Windwatcher north of the queen.",
           } },
-        { id = "sd01-skysight", complete = 92598, object = 460001, at = { 2521, 48.28, 20.62 },
+        { id = "sd01-skysight", complete = 92598, at = { 2521, 48.28, 20.62 },
           note = {
               ru = "У Elemental Convergence примените «Небесное зрение». Заряд у средоточия "
                   .. "на 1 ч удваивает его бонус к скорости - кастуйте его на бегу "
@@ -237,7 +237,7 @@ AdventureGuide.AddLibrarySegment({
                   .. "here - it is on cooldown and is next bound in Valanaar.",
           } },
         { id = "sd01-raan", turnin = 96638, accept = 96101, npc = 263664, at = { 2521, 41.66, 44.80 } },
-        { id = "sd01-campfire", complete = 96101, object = 460003, at = { 2521, 41.73, 44.78 },
+        { id = "sd01-campfire", complete = 96101, at = { 2521, 41.73, 44.78 },
           note = {
               ru = "Сядьте (/sit) у костра Raan и ждите бафа «Усиленный отдых» (~1 мин).",
               en = "Sit (/sit) at Raan's campfire until you get the Boosted Rest buff (~1 min).",
@@ -315,7 +315,7 @@ AdventureGuide.AddLibrarySegment({
         { id = "sd01-teeri-2", turnin = 93319, npc = 251906, at = { 2521, 44.46, 44.96 } },
         { id = "sd01-indari-2", turnin = 92515, npc = 251993, at = { 2521, 44.68, 44.52 } },
         { id = "sd01-illaya-3", turnin = 94411, npc = 251902, at = { 2521, 43.51, 44.77 } },
-        { id = "sd01-wanted", accept = 93318, object = 610954, at = { 2521, 43.38, 45.84 },
+        { id = "sd01-wanted", accept = 93318, at = { 2521, 43.38, 45.84 },
           note = {
               ru = "Доска объявлений: «Разыскивается: Vulgara».",
               en = "Bounty board: WANTED: Vulgara.",
@@ -400,7 +400,7 @@ AdventureGuide.AddLibrarySegment({
               ru = "Peacekeeper Vaaniel у западной башни.",
               en = "Peacekeeper Vaaniel at the western watchtower.",
           } },
-        { id = "sd01-last-request", complete = 93927, use = 254871, at = { 2521, 41.2, 63.8 },
+        { id = "sd01-last-request", complete = 93927, at = { 2521, 41.2, 63.8 },
           note = {
               ru = "Записка рядом (прочитайте её), перо и перстень - на телах к "
                   .. "юго-западу, "

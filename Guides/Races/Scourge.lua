@@ -70,7 +70,7 @@ AdventureGuide.AddLibraryInsert({
               ru = "Кор'гелд в лавке алхимика Йелмака на Волоке.",
               en = "Kor'geld in Yelmak's alchemy shop in the Drag.",
           } },
-        { id = "und-org-cattails", complete = 97242, object = { 661093, 661092 }, at = { 1454, 69.4, 30.7 },
+        { id = "und-org-cattails", complete = 97242, at = { 1454, 69.4, 30.7 },
           note = {
               ru = "Аллея Чести: 2 пучка рогоза и 4 побега острой травы у ручьёв.",
               en = "Valley of Honor: 2 Handfuls of Cattails and 4 Speargrass Cuttings along the streams.",
@@ -92,7 +92,7 @@ AdventureGuide.AddLibraryInsert({
                        .. "двух следующих шагах.",
                    en = "Optional: Thra next to her - 8 Smooth Boulders. Few rocks and lots of competition: not interested - press "
                        .. "Forward on this and the next two steps." } },
-        { id = "und-org-boulders", complete = 97326, optional = true, object = { 661446, 661448, 661449 }, at = { 1454, 43.2, 33.6 },
+        { id = "und-org-boulders", complete = 97326, optional = true, at = { 1454, 43.2, 33.6 },
           note = {
               ru = "8 гладких валунов (оранжевые камни на земле) к юго-востоку. Камней мало и много "
                   .. "конкурентов - бросьте задание (гайд сам пропустит этот и следующий шаг).",

@@ -107,7 +107,7 @@ AdventureGuide.AddLibrarySegment({
           note = { ru = "Прибытие к башне в Тирисфальских лесах. Дальше в Руины Лордерона и на лифте вниз в Подгород.",
                    en = "Arrival at the Tirisfal Glades tower. Then into the Ruins of Lordaeron and down a lift into "
                        .. "Undercity." } },
-        { accept = 232, npc = 5204, at = { 1458, 50.14, 67.97 },
+        { id = "h41-q232-accept", accept = 232, npc = 5204, at = { 1458, 50.14, 67.97 },
           note = { ru = "Квартал аптекарей: аптекарь Зинг - «Посылка для аптекаря Зинг» (заказ Алессандро Луке).",
                    en = "The Apothecarium: Apothecary Zinge - Errand for Apothecary Zinge (the order goes to "
                        .. "Alessandro Luca)." } },
@@ -129,7 +129,7 @@ AdventureGuide.AddLibrarySegment({
                        .. "Алого ордена». Без группы - дальше (шаги пропустятся сами).",
                    en = "Optional, if you have a group for the Scarlet Monastery: Varimathras right there - Into The "
                        .. "Scarlet Monastery. No group: go on (these steps skip themselves)." } },
-        { complete = 1048, optional = true, at = { 1420, 82.60, 33.80 },
+        { id = "h41-q1048-complete", complete = 1048, optional = true, at = { 1420, 82.60, 33.80 },
           note = { ru = "Монастырь Алого ордена (Тирисфаль, 82.6, 33.8): псарь Локси (Библиотека), воитель Герод "
                        .. "(Оружейная), командир Могрейн и инквизитор Вайтмейн (Собор).",
                    en = "Scarlet Monastery (Tirisfal 82.6, 33.8): Houndmaster Loksey (Library), Herod (Armory), "
@@ -143,39 +143,39 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Tarren Mill -> Alterac Mountains (Baron Vardus, Lord Aliden Perenolde) -> Tarren Mill (41)
         ------------------------------------------------------------------
-        { turnin = 495, npc = 2278, at = { 1424, 62.63, 20.65 },
+        { id = "h41-q495-turnin", turnin = 495, npc = 2278, at = { 1424, 62.63, 20.65 },
           note = { ru = "Мелизара в Мельнице Таррен.", en = "Melisara in Tarren Mill." } },
-        { accept = 518, npc = 2278, optional = true, at = { 1424, 62.63, 20.65 },
+        { id = "h41-q518-accept", accept = 518, npc = 2278, optional = true, at = { 1424, 62.63, 20.65 },
           note = { ru = "По желанию: следующая «Корона Воли» - 14 извергов из клана Раздробленного Хребта (элита 36-37, "
                        .. "на 41 медленно в одиночку). Дальше по цепочке - элитные вожди огров, её не берите.",
                    en = "Optional: the next Crown of Will - 14 Crushridge Maulers (elites 36-37, slow solo at 41). The "
                        .. "rest of the chain is elite ogre chiefs - do not take it." } },
-        { accept = 507, npc = 2229, optional = true, at = { 1424, 63.24, 20.66 },
+        { id = "h41-q507-accept", accept = 507, npc = 2229, optional = true, at = { 1424, 63.24, 20.66 },
           note = { ru = "Если в прошлый раз освободили Гол'дира («Наследие Блэкмура» сдано): Круск - «Лорд Алиден "
                        .. "Перенольд». Иначе Круск его не даст - эти шаги пропустятся сами.",
                    en = "If you freed Gol'dir last time (Blackmoore's Legacy turned in): Krusk - Lord Aliden Perenolde. "
                        .. "Otherwise Krusk does not offer it - these steps skip themselves." } },
-        { accept = 566, object = 1763, at = { 1424, 62.60, 20.80 },
+        { id = "h41-q566-accept", accept = 566, at = { 1424, 62.60, 20.80 },
           note = { ru = "Объявление рядом: «РАЗЫСКИВАЕТСЯ: Барон Вардус».", en = "The poster next to him: WANTED: Baron Vardus." } },
-        { complete = 566, at = { 1416, 56.28, 26.70 },
+        { id = "h41-q566-complete", complete = 566, at = { 1416, 56.28, 26.70 },
           note = { ru = "На север в Альтеракские горы: барон Вардус (40) ходит по дороге на север от Странбрада - "
                        .. "голова.",
                    en = "North into the Alterac Mountains: Baron Vardus (40) walks the road north of Strahnbrad - his "
                        .. "head." } },
-        { complete = 507, optional = true, at = { 1416, 39.32, 14.58 },
+        { id = "h41-q507-complete", complete = 507, optional = true, at = { 1416, 39.32, 14.58 },
           note = { ru = "Дальше на северо-запад зоны: лорд Алиден Перенольд (41), рядом с ним стоит Элиза.",
                    en = "On to the north-west of the zone: Lord Aliden Perenolde (41), Elysa stands next to him." } },
-        { turnin = 507, accept = 508, npc = 2317, optional = true, at = { 1416, 39.30, 14.31 },
+        { id = "h41-q507-turnin", turnin = 507, accept = 508, npc = 2317, optional = true, at = { 1416, 39.30, 14.31 },
           note = { ru = "Элиза рядом: «Подарок Тареты» (ожерелье).", en = "Elysa next to him: Taretha's Gift (the necklace)." } },
-        { complete = 518, optional = true, at = { 1416, 39.40, 42.00 },
+        { id = "h41-q518-complete", complete = 518, optional = true, at = { 1416, 39.40, 42.00 },
           note = { ru = "По желанию, на обратном пути: лагерь огров Раздробленного Хребта (на юг) - 14 извергов (элита).",
                    en = "Optional, on the way back: Crushridge Hold (to the south) - 14 Crushridge Maulers (elite)." } },
-        { turnin = 566, npc = 2215, at = { 1424, 62.33, 20.45 },
+        { id = "h41-q566-turnin", turnin = 566, npc = 2215, at = { 1424, 62.33, 20.45 },
           note = { ru = "Мельница Таррен: верховный палач Дарталия.", en = "Tarren Mill: High Executor Darthalia." } },
-        { turnin = 508, npc = 2229, optional = true, at = { 1424, 63.24, 20.66 },
+        { id = "h41-q508-turnin", turnin = 508, npc = 2229, optional = true, at = { 1424, 63.24, 20.66 },
           note = { ru = "На юго-восток в Мельницу Таррен: Круск (ожерелье Тареты).",
                    en = "South-east to Tarren Mill: Krusk (Taretha's necklace)." } },
-        { turnin = 518, npc = 2278, optional = true, at = { 1424, 62.63, 20.65 },
+        { id = "h41-q518-turnin", turnin = 518, npc = 2278, optional = true, at = { 1424, 62.63, 20.65 },
           note = { ru = "Мелизара. Продолжение (элитные вожди) не берите.",
                    en = "Melisara. Skip the follow-up (elite chiefs)." } },
         { id = "h41-fly-hammerfall", fly = "Hammerfall", npc = 2851, at = { 1417, 73.02, 32.70 },
@@ -189,29 +189,29 @@ AdventureGuide.AddLibrarySegment({
                        .. "«Настоящая угроза») - на элитных мобов, их пропускаем. Выезжайте на восток.",
                    en = "Hammerfall: its remaining quests (the Stromgarde sigils, Foul Magics, Call to Arms, The Real "
                        .. "Threat) need elite kills - skipped. Ride out to the east." } },
-        { id = "h41-iridescent-shards", accept = 651, object = 2701, at = { 1417, 84.31, 30.95 },
+        { id = "h41-iridescent-shards", accept = 651, at = { 1417, 84.31, 30.95 },
           note = { ru = "Радужные осколки к востоку (там же сдавали «Пойманную принцессу»): «Связывающие камни» - ключи с "
                        .. "трёх связывающих камней, сдача у внутреннего связывающего камня по пути на юг.",
                    en = "The Iridescent Shards to the east (where The Princess Trapped was turned in): Stones of Binding "
                        .. "- the keys from three binding stones, turned in at the Stone of Inner Binding on the way "
                        .. "south." } },
-        { complete = { [651] = { 2 } }, object = 2691, at = { 1417, 66.70, 29.70 },
+        { id = "h41-q651-complete", complete = { [651] = { 2 } }, at = { 1417, 66.70, 29.70 },
           note = { ru = "Восточный связывающий камень (к западу от Павшего Молота): резной ключ. Вокруг изгои 38-39. "
                        .. "Элитный Фозрук (42) ходит между всеми связывающими камнями - осмотритесь, прежде чем брать.",
                    en = "The Stone of East Binding (west of Hammerfall): the Cresting Key. Exiles 38-39 around. The "
                        .. "elite Fozruk (42) patrols between all the binding stones - check before you loot." } },
-        { id = "h41-arathi-center", complete = { [651] = { 3 } }, object = 2690, at = { 1417, 52.00, 50.70 },
+        { id = "h41-arathi-center", complete = { [651] = { 3 } }, at = { 1417, 52.00, 50.70 },
           note = { ru = "На юго-запад к внешнему связывающему камню (восточнее Опорного пункта Альянса - к стражникам не "
                        .. "подходите): громовой ключ. Фозрук (элита 42) проходит рядом - осмотритесь, прежде чем брать.",
                    en = "South-west to the Stone of Outer Binding (east of the Alliance Refuge Pointe - keep away from "
                        .. "its guards): the Thundering Key. Fozruk (elite 42) patrols past it - check before you "
                        .. "loot." } },
-        { complete = { [651] = { 1 } }, object = 2689, at = { 1417, 25.50, 30.10 },
+        { id = "h41-q651-complete-2", complete = { [651] = { 1 } }, at = { 1417, 25.50, 30.10 },
           note = { ru = "На северо-запад к западному связывающему камню: огненный ключ (вокруг изгои 38-39). Фозрук "
                        .. "(элита 42) проходит вплотную к камню - осмотритесь, прежде чем брать.",
                    en = "North-west to the Stone of West Binding: the Burning Key (Exiles 38-39 around). Fozruk (elite "
                        .. "42) patrols right past the stone - check before you loot." } },
-        { id = "h-41-stone-of-inner", turnin = 651, object = 2702, at = { 1417, 36.23, 57.38 },
+        { id = "h-41-stone-of-inner", turnin = 651, at = { 1417, 36.23, 57.38 },
           note = { ru = "На юг к внутреннему связывающему камню: сдайте ключи. Тенан (элитный великан, 42) бродит у "
                        .. "камней, и Фозрук (элита 42) тоже проходит рядом - подходите, когда оба далеко. «Разбить "
                        .. "ключ-камень» (элитный Фозрук) не берите.",
@@ -227,21 +227,21 @@ AdventureGuide.AddLibrarySegment({
                    en = "Faldir's Cove, the goblin camp: Lolo the Lookout - Land Ho!" } },
         { id = "h-41-trollbane-s-tomb", turnin = 663, npc = 2610, at = { 1417, 32.28, 81.38 },
           note = { ru = "Мураш О'Брин.", en = "Shakes O'Breen." } },
-        { accept = 662, npc = 2767, at = { 1417, 32.80, 81.48 },
+        { id = "h41-q662-accept", accept = 662, npc = 2767, at = { 1417, 32.80, 81.48 },
           note = { ru = "Первый помощник Нилзликс: «Поиски на глубине» - карты и журналы с двух затонувших кораблей.",
                    en = "First Mate Nilzlix: Deep Sea Salvage - the charts and logs of the two wrecks." } },
-        { accept = 664, npc = 2769, at = { 1417, 34.00, 80.80 },
+        { id = "h41-q664-accept", accept = 664, npc = 2769, at = { 1417, 34.00, 80.80 },
           note = { ru = "Капитан Стальные Нервы: «Затонувшие печали» - 10 налетчиков и 3 колдуньи Пронзающего Гребня.",
                    en = "Captain Steelgut: Drowned Sorrows - 10 Daggerspine Raiders and 3 Daggerspine Sorceresses." } },
-        { accept = 665, complete = 665, npc = 2768, at = { 1417, 33.87, 80.55 },
+        { id = "h41-q665-accept", accept = 665, complete = 665, npc = 2768, at = { 1417, 33.87, 80.55 },
           note = { ru = "Профессор Физзлторп: «Утонувшее сокровище» - проводите его к пещере и обратно (нападут "
                        .. "мстительные волноплески, 40).",
                    en = "Professor Phizzlethorpe: Sunken Treasure - escort him to the cave and back (Vengeful Surges, "
                        .. "40, attack)." } },
-        { turnin = 665, accept = 666, npc = 2774, at = { 1417, 33.86, 80.45 },
+        { id = "h41-q665-turnin", turnin = 665, accept = 666, npc = 2774, at = { 1417, 33.86, 80.45 },
           note = { ru = "Доктор Драксельмер: следующее «Утонувшее сокровище» - очки Ловца сокровищ.",
                    en = "Doctor Draxlegauge: the next Sunken Treasure - the Goggles of Gem Hunting." } },
-        { id = "h-41-arathi-highlands-field", complete = { [662] = { 1, 2 } }, object = { 2707, 2709 },
+        { id = "h-41-arathi-highlands-field", complete = { [662] = { 1, 2 } },
           at = { 1417, 23.22, 84.80 },
           note = { ru = "На запад, под воду: восточный корабль («Девичья Блажь») - карты и судовой журнал. Вокруг "
                        .. "кораблей наги Пронзающего Гребня (38-40): по пути бейте их для «Затонувших печалей», доберёте "
@@ -249,10 +249,10 @@ AdventureGuide.AddLibrarySegment({
                    en = "West, underwater: the eastern wreck (Maiden's Folly) - the charts and the log. Daggerspine naga "
                        .. "(38-40) swim around the wrecks: kill them on the way for Drowned Sorrows, finish them after "
                        .. "the gems." } },
-        { complete = { [662] = { 3, 4 } }, object = { 2708, 2710 }, at = { 1417, 20.56, 85.36 },
+        { id = "h41-q662-complete", complete = { [662] = { 3, 4 } }, at = { 1417, 20.56, 85.36 },
           note = { ru = "Западный корабль («Дух Серебряного бора») - карты и судовой журнал.",
                    en = "The western wreck (Spirit of Silverpine) - the charts and the log." } },
-        { complete = 666, object = 2712, use = 4491, at = { 1417, 22.78, 88.17 },
+        { id = "h41-q666-complete", complete = 666, at = { 1417, 22.78, 88.17 },
           note = { ru = "Наденьте очки Ловца сокровищ (кнопка): окаменевшие эльфийские самоцветы видны на миникарте - "
                        .. "10 самоцветов на дне. Потом снова наденьте свой шлем.",
                    en = "Put on the Goggles of Gem Hunting (button): the Calcified Elven Gems show on the minimap - 10 "
@@ -264,11 +264,11 @@ AdventureGuide.AddLibrarySegment({
                    en = "Before you swim back: the Daggerspine naga around the wrecks - finish 10 Raiders and 3 "
                        .. "Sorceresses (38-40). Still short of 15 Silk Cloth for Caught! (Searing Gorge, 43): loot it "
                        .. "from these naga." } },
-        { turnin = 662, npc = 2767, at = { 1417, 32.80, 81.48 },
+        { id = "h41-q662-turnin", turnin = 662, npc = 2767, at = { 1417, 32.80, 81.48 },
           note = { ru = "Обратно в бухту: Нилзликс.", en = "Back to the cove: Nilzlix." } },
-        { turnin = 664, npc = 2769, at = { 1417, 34.00, 80.80 },
+        { id = "h41-q664-turnin", turnin = 664, npc = 2769, at = { 1417, 34.00, 80.80 },
           note = { ru = "Капитан Стальные Нервы.", en = "Captain Steelgut." } },
-        { turnin = 666, accept = 668, npc = 2774, at = { 1417, 33.86, 80.45 },
+        { id = "h41-q666-turnin", turnin = 666, accept = 668, npc = 2774, at = { 1417, 33.86, 80.45 },
           note = { ru = "Драксельмер: сдайте самоцветы и очки.", en = "Draxlegauge: hand in the gems and the goggles." } },
         { id = "h-41-hammerfall", turnin = 668, accept = 669, npc = 2610, at = { 1417, 32.28, 81.38 },
           note = { ru = "Мураш О'Брин: «Утонувшее сокровище» - образец самоцвета командиру флота Морскому Рогу в "
@@ -308,14 +308,14 @@ AdventureGuide.AddLibrarySegment({
                    en = "Badlands: south along the road past the dig sites (elite Shadowforge dwarves around Uldaman - "
                        .. "stay on the road) to the goblin camp at the crossroads: Rigglefuzz - Barbecued Buzzard "
                        .. "Wings." } },
-        { turnin = 1106, accept = 1108, npc = 4618, at = { 1418, 42.22, 52.69 },
+        { id = "h41-q1106-turnin", turnin = 1106, accept = 1108, npc = 4618, at = { 1418, 42.22, 52.69 },
           note = { ru = "Мартек Изгнанник в 5 ярдах от Ригглфазза: письмо Физзла (из Тысячи Игл); возьмите «Индурий» - "
                        .. "10 чешуек индурия.",
                    en = "Martek the Exiled, 5 yards from Rigglefuzz: Fizzle's letter (from Thousand Needles); take "
                        .. "Indurium - 10 Indurium Flakes." } },
         -- Optional group content: Uldaman (41-51), entrance 680 yards north of Rigglefuzz, by the road the route came
         -- down; back at Rigglefuzz the Power Stones are turned in on the way to the troggs.
-        { accept = 2418, npc = 2817, optional = true, at = { 1418, 42.39, 52.93 },
+        { id = "h41-q2418-accept", accept = 2418, npc = 2817, optional = true, at = { 1418, 42.39, 52.93 },
           note = { ru = "По желанию, если собрали группу в Ульдаман: у Ригглфазза же - «Камни Силы». Без группы - дальше "
                        .. "(шаги пропустятся сами).",
                    en = "Optional, if you have a group for Uldaman: Rigglefuzz again - Power Stones. No group: go on "
@@ -325,15 +325,15 @@ AdventureGuide.AddLibrarySegment({
                        .. "(элита) у входа и внутри.",
                    en = "Uldaman (north along the road, entrance 44.6, 12.1): the Power Stones drop from the Shadowforge "
                        .. "dwarves (elite) at the entrance and inside." } },
-        { turnin = 2418, npc = 2817, optional = true, at = { 1418, 42.39, 52.93 },
+        { id = "h41-q2418-turnin", turnin = 2418, npc = 2817, optional = true, at = { 1418, 42.39, 52.93 },
           note = { ru = "Если были в Ульдамане: обратно к Ригглфаззу - камни Силы.",
                    en = "If you ran Uldaman: back to Rigglefuzz - the Power Stones." } },
-        { complete = 1108, at = { 1418, 50.08, 68.32 },
+        { id = "h41-q1108-complete", complete = 1108, at = { 1418, 50.08, 68.32 },
           note = { ru = "На юго-восток (~300 ярдов): костоломы (39-40) и шаманы (40-41) Каменного Свода у скал - 10 "
                        .. "чешуек индурия.",
                    en = "South-east (~300 yards): Stonevault Bonesnappers (39-40) and Shamans (40-41) by the rocks - 10 "
                        .. "Indurium Flakes." } },
-        { turnin = 1108, accept = 1137, npc = 4618, at = { 1418, 42.22, 52.69 },
+        { id = "h41-q1108-turnin", turnin = 1108, accept = 1137, npc = 4618, at = { 1418, 42.22, 52.69 },
           note = { ru = "Обратно к Мартеку: возьмите «Новости для Физзла» (Мерцающая равнина, по пути в Танарис, h-46).",
                    en = "Back to Martek: take News for Fizzle (Shimmering Flats, on the way to Tanaris, h-46)." } },
         { id = "h-41-lotwil-veriatus-lucien", accept = 710, npc = 2921, at = { 1418, 25.95, 44.87 },
@@ -343,12 +343,12 @@ AdventureGuide.AddLibrarySegment({
                    en = "West along the road: Lotwil Veriatus - Study of the Elements: Rock. Skip Coolant Heads "
                        .. "Prevail, Gyro... What? and Stone Is Better than Cloth (they need alchemy, engineering and "
                        .. "blacksmithing items)." } },
-        { complete = 710, at = { 1418, 21.13, 45.46 },
+        { id = "h41-q710-complete", complete = 710, at = { 1418, 21.13, 45.46 },
           note = { ru = "Сразу западнее лагеря: младшие каменные элементали (37-39) - 10 маленьких осколков камня.",
                    en = "Just west of the camp: Lesser Rock Elementals (37-39) - 10 Small Stone Shards." } },
-        { turnin = 710, accept = 711, npc = 2921, at = { 1418, 25.95, 44.87 },
+        { id = "h41-q710-turnin", turnin = 710, accept = 711, npc = 2921, at = { 1418, 25.95, 44.87 },
           note = { ru = "Лотвиль.", en = "Lotwil." } },
-        { complete = 711, at = { 1418, 14.46, 34.50 },
+        { id = "h41-q711-complete", complete = 711, at = { 1418, 14.46, 34.50 },
           note = { ru = "На северо-запад: каменные элементали (39-40) - 3 больших куска камня.",
                    en = "North-west: Rock Elementals (39-40) - 3 Large Stone Slabs." } },
         { id = "h-42-kargath-arrive", fp = "Kargath", npc = 2861, at = { 1418, 3.99, 44.78 },
@@ -357,17 +357,17 @@ AdventureGuide.AddLibrarySegment({
         { id = "h42-sethearth-kargath", sethearth = "Kargath", npc = 9356, at = { 1418, 2.82, 45.86 },
           note = { ru = "Хозяин таверны Шул'кар: камень возвращения - в Каргат.",
                    en = "Innkeeper Shul'kar: bind your hearthstone to Kargath." } },
-        { accept = 782, npc = 1068, at = { 1418, 2.91, 45.60 },
+        { id = "h41-q782-accept", accept = 782, npc = 1068, at = { 1418, 2.91, 45.60 },
           note = { ru = "Горн: «Разорванные союзы» - Знак Земли с главаря То'груна (огры Гнилобрюхов на юго-западе; "
                        .. "То'грун патрулирует юг зоны - бейте, где встретите).",
                    en = "Gorn: Broken Alliances - the Sign of the Earth from Boss Tho'grun (Dustbelcher ogres to the "
                        .. "south-west; he patrols the southern Badlands - kill him wherever you meet him)." } },
-        { accept = 2258, npc = 6868, at = { 1418, 2.42, 46.06 },
+        { id = "h41-q2258-accept", accept = 2258, npc = 6868, at = { 1418, 2.42, 46.06 },
           note = { ru = "Джаркал Замшелый Клык: «Пробежка по Бесплодным землям» - 5 вторых желудков канюка, 10 клыков "
                        .. "скального койота, 5 осколков каменного элементаля.",
                    en = "Jarkal Mossmeld: Badlands Reagent Run - 5 Buzzard Gizzards, 10 Crag Coyote Fangs, 5 Rock "
                        .. "Elemental Shards." } },
-        { accept = { 1419, 1420 }, npc = 5394, at = { 1418, 6.49, 47.20 },
+        { id = "h41-q1419-accept", accept = { 1419, 1420 }, npc = 5394, at = { 1418, 6.49, 47.20 },
           note = { ru = "Ника Алый Шрам: «Койоты-воры» (30 челюстей) и «Донесение Хелгруму» (в Каменор, Болото Печали "
                        .. "- следующий сегмент).",
                    en = "Neeka Bloodscar: Coyote Thieves (30 jawbones) and Report to Helgrum (Stonard, Swamp of "
@@ -376,7 +376,7 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Badlands 2: Lotwil, the south-west loop, level gate (42-44)
         ------------------------------------------------------------------
-        { turnin = 711, accept = 712, npc = 2921, at = { 1418, 25.95, 44.87 },
+        { id = "h41-q711-turnin", turnin = 711, accept = 712, npc = 2921, at = { 1418, 25.95, 44.87 },
           note = { ru = "Обратно на восток к Лотвилю.", en = "Back east to Lotwil." } },
         { id = "h-41-badlands-field-loop", complete = { [1419] = { 1 }, [703] = { 1 }, [2258] = { 1, 2 } },
           at = { 1418, 23.88, 63.47 },
@@ -388,14 +388,14 @@ AdventureGuide.AddLibrarySegment({
                        .. "gizzards and 4 buzzard wings. On the way: Boss Tho'grun (41-42) walks the southern Badlands "
                        .. "(the ogre camp, the south road to ~61,70, past Rigglefuzz, back along y~57) - meet him, kill "
                        .. "him there (the Sign of the Earth; otherwise at the ogre camp below)." } },
-        { complete = { [712] = { 1 }, [2258] = { 3 } }, at = { 1418, 3.98, 79.90 },
+        { id = "h41-q712-complete", complete = { [712] = { 1 }, [2258] = { 3 } }, at = { 1418, 3.98, 79.90 },
           note = { ru = "На юго-запад мимо лагеря огров Гнилобрюхов к западному краю: большие каменные элементали "
                        .. "(42-44) - 5 наручей Камня и 5 осколков каменного элементаля. Главарь То'грун в лагере - "
                        .. "убейте его по пути.",
                    en = "South-west past the Dustbelcher ogre camp to the west edge: Greater Rock Elementals (42-44) - "
                        .. "5 Bracers of Rock Binding and 5 Rock Elemental Shards. Boss Tho'grun in the camp: kill him "
                        .. "on the way." } },
-        { complete = 782, at = { 1418, 12.62, 75.49 },
+        { id = "h41-q782-complete", complete = 782, at = { 1418, 12.62, 75.49 },
           note = { ru = "Лагерь огров Гнилобрюхов (40-43): главарь То'грун - Знак Земли. Он не стоит на месте: ходит по "
                        .. "кругу (~3000 ярдов, ~20 мин) - из лагеря на восток вдоль южной дороги (y 72-78) до ~61,70, на "
                        .. "северо-запад мимо Ригглфазза (42,53), на запад по y~57 и обратно в лагерь с севера (11.5,69). "
@@ -419,12 +419,12 @@ AdventureGuide.AddLibrarySegment({
                        .. "Uldaman (entrance in the north of the zone)." } },
         { id = "h-41-theldurin-the-lost", turnin = 703, npc = 2817, at = { 1418, 42.39, 52.93 },
           note = { ru = "На восток к Ригглфаззу.", en = "East to Rigglefuzz." } },
-        { turnin = 712, npc = 2921, at = { 1418, 25.95, 44.87 },
+        { id = "h41-q712-turnin", turnin = 712, npc = 2921, at = { 1418, 25.95, 44.87 },
           note = { ru = "Лотвиль. «Это будет непросто» не откроется (нужен «Гиро...чего?»).",
                    en = "Lotwil. This Is Going to Be Hard does not open (it needs Gyro... What?)." } },
-        { turnin = 1419, npc = 5394, at = { 1418, 6.49, 47.20 },
+        { id = "h41-q1419-turnin", turnin = 1419, npc = 5394, at = { 1418, 6.49, 47.20 },
           note = { ru = "Каргат: Ника.", en = "Kargath: Neeka." } },
-        { turnin = 782, npc = 1068, at = { 1418, 2.91, 45.60 },
+        { id = "h41-q782-turnin", turnin = 782, npc = 1068, at = { 1418, 2.91, 45.60 },
           note = { ru = "Горн. Следующие «Разорванные союзы» (50, элитные) не берите.",
                    en = "Gorn. Skip the next Broken Alliances (50, elites)." } },
         { id = "h-44-kargath-end", turnin = 2258, npc = 6868, at = { 1418, 2.42, 46.06 },
@@ -434,15 +434,15 @@ AdventureGuide.AddLibrarySegment({
         ------------------------------------------------------------------
         -- Searing Gorge next door: Caught! (43-44), then back to Kargath for the flight (next segment)
         ------------------------------------------------------------------
-        { id = "h43-caught", accept = 4449, object = 173265, at = { 1427, 65.59, 62.17 },
+        { id = "h43-caught", accept = 4449, at = { 1427, 65.59, 62.17 },
           note = { ru = "Из Каргата на запад по каньону в Тлеющее ущелье (550 ярдов): деревянная уборная у раскопок - "
                        .. "«Попался!». Нужно 15 отрезов шелка: не продавайте шелк, собранный с гуманоидов.",
                    en = "From Kargath west through the canyon into the Searing Gorge (550 yards): the Wooden Outhouse by "
                        .. "the dig site - Caught! It needs 15 Silk Cloth: keep the silk looted from humanoids." } },
-        { complete = 4449, at = { 1427, 63.30, 60.60 },
+        { id = "h41-q4449-complete", complete = 4449, at = { 1427, 63.30, 60.60 },
           note = { ru = "Вокруг раскопок: 8 геологов из клана Черного Железа (43-44).",
                    en = "Around the dig site: 8 Dark Iron Geologists (43-44)." } },
-        { turnin = 4449, object = 173265, at = { 1427, 65.59, 62.17 },
+        { id = "h41-q4449-turnin", turnin = 4449, at = { 1427, 65.59, 62.17 },
           note = { ru = "Уборная: сдайте шелк. «Учетную книгу из Танариса» не берите (её вещи в трёх зонах). Обратно "
                        .. "по каньону в Каргат - к распорядителю полётов.",
                    en = "The outhouse: hand in the silk. Skip Ledger from Tanaris (its items are spread over three "

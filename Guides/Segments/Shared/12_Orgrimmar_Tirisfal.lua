@@ -62,7 +62,7 @@ AdventureGuide.AddLibrarySegment({
               ru = "Кор'гелд в лавке алхимика Йелмака на Волоке.",
               en = "Kor'geld in Yelmak's alchemy shop in the Drag.",
           } },
-        { id = "h12-cattails", complete = 97242, object = { 661093, 661092 }, at = { 1454, 69.4, 30.7 },
+        { id = "h12-cattails", complete = 97242, at = { 1454, 69.4, 30.7 },
           note = {
               ru = "Аллея Чести: 2 пучка рогоза и 4 побега острой травы у ручьёв.",
               en = "Valley of Honor: 2 Handfuls of Cattails and 4 Speargrass Cuttings along the streams.",
@@ -84,7 +84,7 @@ AdventureGuide.AddLibrarySegment({
                        .. "двух следующих шагах.",
                    en = "Optional: Thra next to her - 8 Smooth Boulders. Few rocks and lots of competition: not interested - press "
                        .. "Forward on this and the next two steps." } },
-        { id = "h12-boulders", complete = 97326, optional = true, object = { 661446, 661448, 661449 }, at = { 1454, 43.2, 33.6 },
+        { id = "h12-boulders", complete = 97326, optional = true, at = { 1454, 43.2, 33.6 },
           note = {
               ru = "8 гладких валунов (оранжевые камни на земле) к юго-востоку. Камней мало и много "
                   .. "конкурентов - бросьте задание (гайд сам пропустит этот и следующий шаг).",
@@ -128,7 +128,7 @@ AdventureGuide.AddLibrarySegment({
               ru = "Хадрик Харлсон у входа в Подгород (к юго-востоку от Брилла).",
               en = "Hadric Harlson near the Undercity entrance (south-east of Brill).",
           } },
-        { id = "h12-cult-camp", complete = { 96897, 96898 }, object = 656366, at = { 1420, 68.0, 63.6 },
+        { id = "h12-cult-camp", complete = { 96897, 96898 }, at = { 1420, 68.0, 63.6 },
           note = {
               ru = "Лагерь культа восточнее: по 8 тёмных неофитов и тёмных силовиков, 12 осколков "
                   .. "(с них и кристаллы на земле). Силовик бьёт мгновенно на 50-70.",

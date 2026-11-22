@@ -271,7 +271,7 @@ insert({
     race = { "Orc", "Troll" },
     steps = {
         -- CONFIRM: the Troll can do 1501 / 1504 (see wlk-ganrul)
-        { id = "wlk-tablet", complete = 1501, object = 58595, at = STASH,
+        { id = "wlk-tablet", complete = 1501, at = STASH,
           note = { ru = "От Ринага на северо-восток к Черепу-Скале (рядом с башней дирижаблей): в пещере тайник "
                        .. "Пылающего Клинка — скрижаль Верги. Культисты 10-12: бес впереди, «Порча» на каждого.",
                    en = "From Rhinag north-east to Skull Rock (next to the zeppelin tower): the Burning Blade Stash in "
@@ -279,7 +279,7 @@ insert({
         { id = "wlk-ganrul-2", turnin = 1501, accept = 1504, npc = 5875, at = GANRUL, ok = "db-override-unverified",
           note = { ru = "Обратно в Оргриммар через главные ворота, к Ган'рулу в Расселину Теней: «Связывание».",
                    en = "Back into Orgrimmar through the main gate, to Gan'rul in the Cleft of Shadow: The Binding." } },
-        { id = "wlk-binding", complete = 1504, use = 7464, at = ORG_CIRCLE,
+        { id = "wlk-binding", complete = 1504, at = ORG_CIRCLE,
           note = { ru = "Круг призыва в глубине Расселины (49,4, 50,0): используйте «Глифы призыва» и одолейте "
                        .. "Демона Бездны (полное здоровье и мана перед боем).",
                    en = "The summoning circle deep in the Cleft (49.4, 50.0): use the Glyphs of Summoning and defeat "
@@ -421,7 +421,7 @@ insert({
     class = "WARLOCK",
     race = "Scourge",
     steps = {
-        { id = "wlk-tir-grimoire", complete = 1473, object = 37098, at = CHEST,
+        { id = "wlk-tir-grimoire", complete = 1473, at = CHEST,
           note = { ru = "Из Подгорода на запад к дому у руин (51,1, 67,6): сундук Перрина — гримуар Эгалина. Потом на "
                        .. "юг к дороге в Серебряный бор.",
                    en = "From the Undercity west to the house by the ruins (51.1, 67.6): Perrine's Chest - Egalin's "
@@ -437,7 +437,7 @@ insert({
         { id = "wlk-tir-carendin-2", turnin = 1473, accept = 1471, npc = 5675, at = CARENDIN,
           note = { ru = "Квартал Магов: Карендин Халгар — «Связывание».",
                    en = "The Magic Quarter: Carendin Halgar - The Binding." } },
-        { id = "wlk-tir-binding", complete = 1471, use = 6284, at = UC_CIRCLE,
+        { id = "wlk-tir-binding", complete = 1471, at = UC_CIRCLE,
           note = { ru = "Круг призыва рядом (86,6, 27,1): используйте «Руны призыва» и одолейте Демона Бездны (полное "
                        .. "здоровье и мана перед боем).",
                    en = "The summoning circle close by (86.6, 27.1): use the Runes of Summoning and defeat the "
@@ -547,7 +547,7 @@ insert({
         { id = "wlk-31-carendin", turnin = 65593, accept = 65597, npc = 5675, at = CARENDIN,
           note = { ru = "Квартал Магов: Карендин Халгар — сердца, «Связывание».",
                    en = "The Magic Quarter: Carendin Halgar - the hearts, The Binding." } },
-        { id = "wlk-31-binding", complete = 65597, use = 190181, at = UC_CIRCLE,
+        { id = "wlk-31-binding", complete = 65597, at = UC_CIRCLE,
           note = { ru = "Круг призыва рядом: используйте «Сердца влюблённых» и одолейте инкуба.",
                    en = "The summoning circle close by: use the Lovers' Hearts and defeat the Incubus." } },
         { id = "wlk-31-incubus", turnin = 65597, npc = 5675, at = CARENDIN,
@@ -615,7 +615,7 @@ insert({
         -- portal (the DB snapshot lists their summon points as spawns, with no count), so the walk does not finish
         -- h39-mannoroc-portals and this step is not forwarded. The spirit after the portals would walk the ~270 yd
         -- between the north edge and the portals twice.
-        { id = "wlk-38-spirit", complete = 4962, optional = true, use = 12647, at = MANA_EATERS, ok = "skip-ahead",
+        { id = "wlk-38-spirit", complete = 4962, optional = true, at = MANA_EATERS, ok = "skip-ahead",
           note = { ru = "Северный край Поля Маннорок: пожиратели маны — дух гончей (рубин Фелхаса на убитого).",
                    en = "The north edge of the Mannoroc Coven: Mana Eaters - the felhound spirit (the Felhas Ruby on "
                        .. "a slain one)." } },

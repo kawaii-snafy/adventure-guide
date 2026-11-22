@@ -145,7 +145,7 @@ AdventureGuide.AddLibrarySegment({
         { id = "dur01-leave", turnin = 794, accept = 805, npc = 3145, at = { 1411, 42.85, 69.15 },
           note = { ru = "Зуреета: сдайте медальон, возьмите отчёт в деревню Сен'джин.",
                    en = "Zureetha: turn in the medallion and take the report to Sen'jin Village." } },
-        { id = "dur01-journal", accept = 96652, object = 654925, at = { 1411, 42.80, 69.10 },
+        { id = "dur01-journal", accept = 96652, at = { 1411, 42.80, 69.10 },
           note = { ru = "Рядом на земле - Потерянный дневник: из него задание для лагеря к югу от Колючего Холма.",
                    en = "The Lost Journal on the ground next to her: it starts a quest for the camp south of Razor "
                        .. "Hill." } },

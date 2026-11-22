@@ -301,7 +301,7 @@ insert({
     class = "MAGE",
     race = "Scourge",
     steps = {
-        { id = "mag-tir-snapdragons", complete = 1882, object = 102985, at = SNAPDRAGONS,
+        { id = "mag-tir-snapdragons", complete = 1882, at = SNAPDRAGONS,
           note = { ru = "Львиный зев Бальнира — цветы у дома фермы (77,4, 61,9).",
                    en = "Balnir Snapdragons - the flowers by the farmhouse (77.4, 61.9)." } },
     },

@@ -458,7 +458,7 @@ insert({
         { id = "war-zep-letter", accept = 92532, npc = 251361, at = { 2521, 42.05, 23.49 },
           note = { ru = "Rorian даёт и классовое задание воина: «Путь воина» (The Warrior's Path).",
                    en = "Rorian also gives the warrior class quest: The Warrior's Path." } },
-        { id = "war-zep-ren", turnin = 92532, use = 282419, npc = 251964, at = REN,
+        { id = "war-zep-ren", turnin = 92532, npc = 251964, at = REN,
           note = { ru = "Прочитайте письмо из сумки (кнопка предмета), затем поговорите с Blademaster Ren — тренером "
                        .. "воинов рядом с Rorian.",
                    en = "Read the letter from your bags (item button), then talk to Blademaster Ren, the warrior "
@@ -603,7 +603,7 @@ insert({
           note = { ru = "Тун'грим Огнегляд стоит у дороги на юго-запад: «Forged Steel» — украденный железный сундук.",
                    en = "Thun'grim Firegaze stands by the road to the south-west: Forged Steel - the Stolen Iron "
                        .. "Chest." } },
-        { id = "war-1503-chest", complete = 1503, object = 58369, at = { 1413, 55.05, 26.65 },
+        { id = "war-1503-chest", complete = 1503, at = { 1413, 55.05, 26.65 },
           note = { ru = "Сундук на северо-западе от Тун'грима (~350 м): заберите стальные слитки.",
                    en = "The chest north-west of Thun'grim (~350 yd): loot the Forged Steel Bars." } },
         -- CONFIRM: the reward list of 1503 (and of 1822): then the class reward table can name the indexes

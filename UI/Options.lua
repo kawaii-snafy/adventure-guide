@@ -777,7 +777,7 @@ end
 local function printHelp()
     out(L.UI_HELP_HEADER)
     for _, k in ipairs({ "show", "lock", "resetpos", "next", "sync", "reset", "routes", "route",
-        "mode", "config", "delay", "status", "xp", "telemetry", "debug" }) do
+        "config", "delay", "status", "xp", "debug" }) do
         out(L["UI_HELP_" .. k])
     end
 end
@@ -836,9 +836,7 @@ local function printStatus()
     out(format(L.UI_STATUS_VERSION_FMT, versionString(), api))
     local E = ns.Engine
     local route = E and E:GetRoute()
-    if ns.IsNarrative() then
-        out(L.UI_STATUS_MODE_NARRATIVE)
-    elseif not route then
+    if not route then
         out(L.UI_STATUS_NO_ROUTE)
     else
         out(format(L.UI_STATUS_ROUTE_FMT, UI.Text(route.title) or "", tostring(route.id)))
@@ -854,9 +852,7 @@ local function printStatus()
         if type(bg) == "table" and #bg > 0 then out(format(L.UI_STATUS_BG_FMT, #bg)) end
     end
     local auto
-    if ns.IsNarrative() then
-        auto = L.UI_NAR_AUTO_OFF -- no route: Automation:CanAct rests
-    elseif not S().automation then
+    if not S().automation then
         auto = L.UI_OFF
     elseif ns.Automation and ns.Automation.IsSuspended and ns.Automation:IsSuspended() then
         auto = L.UI_PAUSED
@@ -879,31 +875,6 @@ local COMMANDS = {}
 
 COMMANDS.help = printHelp
 COMMANDS["?"] = printHelp
--- /ag telemetry: the in-game observation log (Core/Telemetry.lua; data stays in SavedVariables)
-COMMANDS.telemetry = function(arg)
-    local T = ns.Telemetry
-    if not T then
-        out("telemetry: core module missing")
-        return
-    end
-    arg = (arg or ""):lower()
-    if arg == "on" or arg == "off" then
-        UI.SetSetting("telemetry", arg == "on")
-        out(format(L.UI_TELEMETRY_STATE_FMT, arg))
-        if arg == "on" and ReloadUI and not T:Armed() then ReloadUI() end -- arm the events now
-    elseif arg == "wipe" then
-        T:Wipe()
-        out(L.UI_TELEMETRY_WIPED)
-    else
-        local marker, offers, logq, details, turnedIn = T:Status()
-        if marker == "no-data" then
-            out(L.UI_TELEMETRY_EMPTY)
-        else
-            out(format(L.UI_TELEMETRY_STATUS_FMT, tostring(offers), tostring(logq),
-                tostring(details), tostring(turnedIn)))
-        end
-    end
-end
 COMMANDS.show = function()
     UI.SetGuideHidden(false)
     out(L.UI_SHOWN)
@@ -928,27 +899,16 @@ end
 COMMANDS.resetpos = function()
     if UI.ResetPositions() then out(L.UI_POS_RESET) end
 end
--- the window's buttons: "Back" = Engine:Prev, "Forward" = Engine:Forward (UI.Forward);
--- next / skip keep their own meaning (mark the step done / skipped)
--- The route commands below need the engine and a mode with a route (narrative mode has none: say so).
-local function needRouteMode()
-    if not needEngine() then return false end
-    if ns.IsNarrative() then
-        out(L.UI_NAR_NO_ROUTE)
-        return false
-    end
-    return true
-end
 
-COMMANDS.next = function() if needRouteMode() then ns.Engine:Next() end end
-COMMANDS.prev = function() if needRouteMode() then UI.Back() end end
+COMMANDS.next = function() if needEngine() then ns.Engine:Next() end end
+COMMANDS.prev = function() if needEngine() then UI.Back() end end
 COMMANDS.back = COMMANDS.prev
-COMMANDS.forward = function() if needRouteMode() then UI.Forward() end end
-COMMANDS.skip = function() if needRouteMode() then ns.Engine:Skip() end end
+COMMANDS.forward = function() if needEngine() then UI.Forward() end end
+COMMANDS.skip = function() if needEngine() then ns.Engine:Skip() end end
 -- /ag sync: jump to the segment that fits the level (the engine prints the jump; also in "off"
 -- mode or after "Stay": the player asks for it); /ag sync undo: back to where the jump started
 COMMANDS.sync = function(arg)
-    if not needRouteMode() then return end
+    if not needEngine() then return end
     if not UI.HasSync() then
         out(L.UI_SYNC_UNAVAILABLE)
         return
@@ -987,26 +947,10 @@ COMMANDS.route = function(arg)
     local ok = ns.Engine:SetRoute(route.id)
     Options:Refresh()
     local title = UI.Text(route.title) or tostring(route.id)
-    -- the engine announces a route change itself; confirm only when nothing changed (narrative mode: the
-    -- choice is saved for speedrun mode)
-    if ok ~= false and ns.IsNarrative() then
-        out(format(L.UI_ROUTE_SAVED_FMT, title))
-    elseif ok ~= false and ns.Engine:GetRoute() == before then
+    -- the engine announces a route change itself; confirm only when nothing changed
+    if ok ~= false and ns.Engine:GetRoute() == before then
         out(format(L.UI_ROUTE_SET_FMT, title))
     end
-end
--- /ag mode [speedrun | narrative]: the leveling mode of this character (no argument: the other one);
--- Narrative:SetMode prints the change (or the unknown mode), the engine announces the route; the current mode
--- again prints it
-COMMANDS.mode = function(arg)
-    local N = ns.Narrative
-    arg = (arg or ""):lower()
-    if arg == "" then arg = N:GetMode() == "narrative" and "speedrun" or "narrative" end
-    if arg == N:GetMode() then
-        out(arg == "narrative" and L.UI_STATUS_MODE_NARRATIVE or L.UI_STATUS_MODE_SPEEDRUN)
-        return
-    end
-    N:SetMode(arg)
 end
 COMMANDS.config = function() Options:Open() end
 COMMANDS.options = COMMANDS.config
@@ -1083,7 +1027,6 @@ end
 
 SLASH_ADVENTUREGUIDE1 = "/ag"
 SLASH_ADVENTUREGUIDE2 = "/guide"
-SLASH_ADVENTUREGUIDE3 = "/aa"
 SlashCmdList.ADVENTUREGUIDE = function(msg) Options:HandleSlash(msg) end
 
 ---------------------------------------------------------------------------
@@ -1097,7 +1040,6 @@ end
 -- Folders replaced by the single AdventureGuide addon, including the former separate guide/data modules.
 -- An old core left enabled runs a second guide window and quest automation next to ours, so say it once.
 local OBSOLETE_MODULES = {
-    "AdventureAtlas", "AdventureAtlas_Guides", "AdventureAtlas_Knowledge",
     "AdventureGuide_Guides", "AdventureGuide_Knowledge",
     "FastesBoooy", "FastesBoooy_Guides",
     "FastesBoooy_Horde", "FastesBoooy_UndeadPaladin", "FastesBoooy_SkyborneDruid",
