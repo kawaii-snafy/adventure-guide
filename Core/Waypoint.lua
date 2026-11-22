@@ -25,7 +25,8 @@
 --
 -- settings.blizzWaypoint: also place Blizzard's user waypoint on the target
 -- (+ super-track => Blizzard's own on-screen arrow); only a waypoint placed by
--- the addon is ever cleared.
+-- the addon is ever cleared. A custom target (SetCustom below) always gets the
+-- waypoint: it is the player's explicit click, the setting gates route steps only.
 --
 -- A target chosen by the player (Waypoint:SetCustom: "lead me" in the knowledge base) takes the
 -- place of the route step until the player arrives (CUSTOM_RADIUS yards; a chat line says so) or
@@ -105,10 +106,11 @@ function Waypoint:ClearPlaced()
     end
 end
 
--- Place / clear the Blizzard user waypoint according to settings.blizzWaypoint.
+-- Place / clear the Blizzard user waypoint: always for a target the player chose (the map marker of
+-- a "lead me" click), for route steps according to settings.blizzWaypoint.
 function Waypoint:SyncBlizz(target)
     local C = ns.Compat
-    if settings().blizzWaypoint and target then
+    if target and (target.step.custom or settings().blizzWaypoint) then
         local p = self.placed
         if p and p.map == target.map and p.x == target.x and p.y == target.y then return end
         if self.failed == target.step then return end

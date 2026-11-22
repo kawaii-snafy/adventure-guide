@@ -3,12 +3,13 @@
 -- The "Knowledge base" tab of the atlas window (UI/Atlas.lua builds and refreshes it through
 -- ns.AtlasKnowledge.build / .refresh). Top to bottom:
 --   filters     search box (quest name or zone), level range, "for my character", "hide done",
---               "new in Forever", the number of matches
+--               the number of matches
 --   list        the matching quests (ns.Knowledge:Search), a virtual list: ROWS pooled rows over the
---               results, mouse wheel and a slider scroll it; a click selects a quest
+--               results, mouse wheel and a slider scroll it; a click selects a quest and points the
+--               arrow (plus the Blizzard map marker) at it — the end while the quest is in the log,
+--               else the start (ns.Waypoint:SetCustom)
 --   card        the selected quest on parchment: level, zone, required level, XP, status, who starts / ends it,
---               the chain around it, and "Lead me" (the arrow to the start, or to the end while the
---               quest is in the log: ns.Waypoint:SetCustom)
+--               the chain around it, and "Lead me"/"Stop" (the same target, as a toggle)
 -- Data/Content.lua registers while the addon loads and Core/QuestieDB.lua builds the quest records from
 -- LibQuestieDB; ns.Knowledge:Load checks that it succeeded. The check boxes are
 -- saved in ns.db.knowledge; the search text and the levels last for the session.
@@ -125,6 +126,8 @@ end
 -- list
 ---------------------------------------------------------------------------
 
+local leadQuest -- forward: set below leadTarget; a row click selects and leads in one action
+
 local function selectQuest(page, id)
     page.selected = id
     KB.refresh(page)
@@ -152,7 +155,10 @@ local function buildRow(page, i)
     name:SetJustifyH("LEFT")
     name:SetWordWrap(false)
     row.mark, row.level, row.zone, row.name = mark, level, zone, name
-    row:SetScript("OnClick", function(self) selectQuest(page, self.questID) end)
+    row:SetScript("OnClick", function(self)
+        selectQuest(page, self.questID)
+        if self.questID then leadQuest(self.questID) end
+    end)
     return row
 end
 
@@ -364,19 +370,28 @@ function KB.renderCard(page)
     page.leadButton:SetEnabled(leading or (map ~= nil and status ~= "done"))
 end
 
---- "Lead me" / "Stop": set or clear the arrow's target for the selected quest.
-function KB.lead(page)
+--- Point the arrow (and the Blizzard map marker) at the quest's place: the end while the quest is in
+-- the log, else the start. No toggle: a row click always (re)leads, "Stop" is the card button's job.
+leadQuest = function(id)
     local K, W = ns.Knowledge, ns.Waypoint
-    local id = page.selected
     local q = id and K:Get(id)
     if not q then return end
-    local custom = W:GetCustom()
+    local status = K:Status(id)
+    if status == "done" then return end
+    local map, x, y, text = leadTarget(q, status)
+    if not map then return end
+    W:SetCustom(map, x, y, format("%s: %s", K:Title(id), text), id)
+end
+
+--- "Lead me" / "Stop": set or clear the arrow's target for the selected quest.
+function KB.lead(page)
+    local id = page.selected
+    if not (id and ns.Knowledge:Get(id)) then return end
+    local custom = ns.Waypoint:GetCustom()
     if custom and custom.ref == id then
-        W:ClearCustom()
+        ns.Waypoint:ClearCustom()
     else
-        local map, x, y, text = leadTarget(q, K:Status(id))
-        if not map then return end
-        W:SetCustom(map, x, y, format("%s: %s", K:Title(id), text), id)
+        leadQuest(id)
     end
     -- the atlas refreshes on WAYPOINT_CUSTOM
 end
