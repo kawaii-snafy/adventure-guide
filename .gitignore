@@ -1,5 +1,0 @@
-/dist/
-/.cache/
-*.swp
-.DS_Store
-luacov.*.out

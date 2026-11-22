@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: Adventure Guide: Knowledge
+## Notes: Knowledge base data for Adventure Guide: the quests of World of Warcraft: Forever. Loaded when the atlas tab opens.
+## Notes-ruRU: Данные базы знаний Adventure Guide: квесты World of Warcraft: Forever. Загружается при открытии вкладки атласа.
+## Dependencies: AdventureGuide
+## LoadOnDemand: 1
+## X-AdventureGuide-Module: data
+## Version: 0.6.1
+
+Quests.lua
