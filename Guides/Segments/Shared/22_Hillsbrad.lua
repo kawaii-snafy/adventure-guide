@@ -192,7 +192,7 @@ AdventureGuide.AddLibrarySegment({
                    en = "Hand in the soul at the stone and take The Offering of Blood." } },
         -- Since the 2026-11-21 snapshot 95885 has real objectives: summon/kill the Tortured Soul (20,
         -- rank 1) right at the stone, then use it there
-        { id = "h22-offering-stone-3", complete = 95885, turnin = 95885, object = 645153, at = { 1421, 58.19, 69.83 },
+        { id = "h22-offering-stone-3", complete = 95885, turnin = 95885, at = { 1421, 58.19, 69.83 },
           note = { ru = "Используйте душу у камня, убейте Терзаемую душу (20) и сдайте задание.",
                    en = "Use the soul at the stone, kill the Tortured Soul (20) and hand the quest in." } },
         { id = "h22-go-hillsbrad", go = true, radius = 40, at = { 1421, 67.14, 79.06 },
